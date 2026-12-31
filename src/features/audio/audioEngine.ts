@@ -25,6 +25,10 @@ const AMBIENCE: Readonly<Partial<Record<StageId, readonly (readonly [string, num
   pantano: [['grillos', 0.6], ['mar', 0.25]], club: [['gente', 0.25], ['aves', 0.35]], barco: [['mar', 0.8], ['viento', 0.6]], calle: [['lluvia', 0.6], ['gente', 0.5]], escalera: [['viento', 0.8]], pasillo: [['viento', 0.35]], compuerta: [['mar', 1]], boveda: [['viento', 0.3]],
 };
 const CROWDED: ReadonlySet<StageId> = new Set<StageId>(['bangkok', 'gimnasio', 'palestra', 'roda', 'arena', 'tatami', 'pantano', 'calle', 'club']);
+/** Los diálogos están grabados más bajo que la música y que los gritos de la pelea: aquí se ponen por encima. */
+const LINE_GAIN = 2;
+/** Cuánto queda de la música mientras alguien habla. */
+const LINE_DUCK = 0.35;
 const FADE = 0.7;
 const MAX_VOICES = 26;
 /** Las cuatro de una pelea: la del lugar, la última ronda, el remate y la victoria. */
@@ -405,9 +409,9 @@ export class AudioEngine {
   shout(id: CharacterId, key: string, side: 0 | 1 = 0, options?: PlayOptions): void { void this.speak(side === 0 ? 'a' : 'b', 'v-pelea', `${id}-${key}`, options); }
   /** Diálogo de la historia. Resuelve con la duración para mover la boca y avanzar solo. */
   async line(chronicle: string, key: string): Promise<number> {
-    const seconds = await this.speak('escena', `v-${chronicle}`, key);
+    const seconds = await this.speak('escena', `v-${chronicle}`, key, { gain: LINE_GAIN });
     // La música deja sitio a quien habla.
-    if (seconds > 0) this.dip(0.5, Math.max(0.2, seconds - 0.2));
+    if (seconds > 0) this.dip(LINE_DUCK, Math.max(0.2, seconds - 0.2));
     return seconds;
   }
   /** Qué tan abierta va la boca ahora mismo, 0..1; null si no suena ninguna voz de la escena. */
