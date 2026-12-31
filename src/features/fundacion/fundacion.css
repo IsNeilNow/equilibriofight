@@ -1,0 +1,29 @@
+/* Fundación Equilibrio: hoja de papel sobre el club */
+.found { flex: 1; min-height: 0; display: grid; grid-template-rows: auto 1fr auto; gap: 12px; position: relative; isolation: isolate; }
+.found::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(rgba(10, 8, 30, .5), rgba(10, 8, 30, .72)), var(--club); background-size: cover; background-position: center; }
+/* El fondo del club llena la pantalla: el encabezado, con «Volver», va siempre encima. */
+.screen:has(.found) > .screen__head { position: relative; z-index: 2; }
+.found__exit { justify-self: center; }
+.found__tabs { justify-content: center; }
+.found__sheet { width: min(1120px, 100%); margin: 0 auto; padding: clamp(20px, 3vw, 40px); overflow-y: auto; align-self: start; max-height: 100%; background: #f6ecd6; color: #1c1420; border: 5px solid var(--tinta-c); border-radius: 14px 8px 16px 9px / 9px 16px 8px 14px; box-shadow: 9px 11px 0 rgba(8, 6, 26, .6); font-size: clamp(18px, 1.5vw, 23px); animation: entra-abajo .28s ease-out; }
+.found__sheet h2 { font-size: clamp(22px, 2.1vw, 32px); color: #a81c2c; margin-bottom: 6px; }
+.found__sheet p + p, .found__sheet p + h2, .found__sheet p + div { margin-top: 14px; }
+.found__motto { font: 400 clamp(30px, 4.6vw, 64px)/1.05 var(--titulo); color: #a81c2c; margin-bottom: 18px; }
+.found__sheet dl { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 24px; } .found__sheet dt { font: 400 24px/1.1 var(--titulo); color: #2a6ad8; margin-bottom: 4px; } .found__sheet dd { margin: 0; }
+.found__split { display: grid; grid-template-columns: minmax(220px, 5fr) 7fr; gap: clamp(18px, 3vw, 44px); align-items: center; }
+.found__emblem svg { width: 100%; max-height: 46vh; display: block; filter: drop-shadow(5px 6px 0 rgba(28, 20, 32, .22)); }
+.found__paths { width: min(460px, 100%); display: block; margin: 14px 0 0; } .found__paths path { fill: none; stroke-width: 9; stroke-linecap: round; stroke-dasharray: 420; animation: found-traza .7s ease-out both; } .found__in { stroke: #d3121e; } .found__out { stroke: #2f9a5a; animation-delay: .5s !important; } @keyframes found-traza { from { stroke-dashoffset: 420; } }
+.found__game { font-weight: 700; color: #2f6a42; }
+.found__symbols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; text-align: center; } .found__symbols .found__emblem svg { height: 30vh; }
+.spin { border: 0; background: none; width: 100%; padding: 0; font-weight: 700; color: #1c1420; } .spin span { display: block; min-height: 1.4em; font-size: 17px; } .spin:focus-visible { outline: 0; } .spin:focus-visible span { text-decoration: underline 3px #d3121e; }
+.found__pyramid { display: flex; flex-direction: column; align-items: center; gap: 5px; } .found__pyramid li { width: var(--ancho); } .found__pyramid button { width: 100%; min-height: 58px; border: 4px solid var(--tinta-c); background: var(--nivel); color: #17121c; font: 400 clamp(15px, 1.5vw, 21px)/1 var(--titulo); clip-path: polygon(6% 0, 94% 0, 100% 100%, 0 100%); transition: transform .12s, filter .12s; } .found__pyramid button[aria-pressed='true'] { transform: scale(1.06); filter: brightness(1.12) saturate(1.2); } .found__pyramid button:focus-visible { outline: 0; text-decoration: underline 3px; }
+.found__counting { display: grid; grid-template-columns: 1fr 1fr; gap: 34px; } .found__count { display: grid; grid-template-columns: 1fr 1fr; gap: 4px 18px; margin-top: 10px; } .found__count li { display: grid; grid-template-columns: 26px 64px 1fr; align-items: baseline; border-bottom: 2px solid rgba(28, 20, 32, .16); padding: 3px 0; } .found__count b { font-size: 25px; } .found__count small { color: #a81c2c; font-weight: 700; }
+.found__acts { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px 30px; }
+@media (max-width: 860px) { .found__split, .found__symbols, .found__counting, .found__acts, .found__sheet dl { grid-template-columns: 1fr; } .found__emblem svg, .found__symbols .found__emblem svg { height: 26vh; } }
+@media (prefers-reduced-motion: reduce) { .found__sheet, .found__paths path { animation: none; } }
+
+/* Peleadores bloqueados */
+.roster button[data-locked='true'] .select-icon { filter: brightness(.16) saturate(0) contrast(1.2); } .roster__lock { position: absolute; inset: 0; display: grid; place-items: center; color: var(--oro); filter: drop-shadow(2px 3px 0 var(--tinta-c)); } .roster__lock .icon { stroke-width: 2.8; } .roster button[data-locked='true']:is(:hover, :focus-visible) .roster__lock { animation: found-tiembla .3s linear; } @keyframes found-tiembla { 25% { transform: rotate(-9deg); } 75% { transform: rotate(9deg); } }
+.select__shade { position: absolute; left: 9%; top: 6%; width: 76%; height: 84%; object-fit: contain; object-position: center bottom; filter: brightness(0) drop-shadow(0 0 2px #8f86c8) drop-shadow(0 0 14px rgba(140, 120, 230, .5)); } .select__card[data-side='der'] .select__shade { transform: scaleX(-1); } .select__padlock { position: absolute; inset: 0; display: grid; place-items: center; color: var(--oro); filter: drop-shadow(4px 5px 0 var(--tinta-c)); }
+.lockbar { position: relative; height: 30px; margin: 8px 0; border: 4px solid var(--tinta-c); border-radius: 8px 4px 9px 5px; background: #241c3a; overflow: hidden; } .lockbar i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(#ffe07c, #f5a51d); } .lockbar b { position: relative; display: grid; place-items: center; height: 100%; color: #fff; text-shadow: 1px 1px 0 #0d0c12, -1px 1px 0 #0d0c12, 1px -1px 0 #0d0c12, -1px -1px 0 #0d0c12, 0 2px 3px #0d0c12; }
+.chronicle[data-locked='true'] .chronicle__art img { filter: brightness(.08) drop-shadow(0 0 2px #8f86c8); }

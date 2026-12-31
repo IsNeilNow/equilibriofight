@@ -1,0 +1,41 @@
+/* Medalla de tinta: sirve para el aviso y para la lista de logros */
+.medalla { display: block; width: 58px; aspect-ratio: 1; border-radius: 50% 46% 52% 48%; border: 5px solid var(--tinta-c); background: radial-gradient(circle at 34% 28%, #fff3bd 0 8%, transparent 26%), conic-gradient(from 20deg, #ffd12b, #f39a1a, #ffe07c, #e2820c, #ffd12b); position: relative; box-shadow: 3px 4px 0 rgba(0, 0, 0, .45); }
+.medalla::after { content: ''; position: absolute; inset: 21%; border-radius: 50%; background: radial-gradient(circle at 50% 25%, #fff6dc 0 24%, transparent 25%), radial-gradient(circle at 50% 75%, #17111a 0 24%, transparent 25%), linear-gradient(90deg, #17111a 50%, #fff6dc 50%); border: 3px solid var(--tinta-c); }
+
+.aviso { position: fixed; z-index: 60; left: 50%; top: 8px; translate: -50% 0; display: flex; align-items: center; gap: 13px; padding: 5px 24px 6px 9px; background: #1d1726; border: 4px solid var(--tinta-c); border-radius: 14px 6px 16px 7px / 7px 16px 6px 14px; box-shadow: 0 0 0 3px var(--oro), 0 14px 30px rgba(0, 0, 0, .55); animation: aviso-llega .42s cubic-bezier(.2, 1.4, .4, 1) both; pointer-events: none; max-width: min(620px, 92vw); }
+.aviso[data-leaving='true'] { animation: aviso-sale .38s ease-in both; }
+.aviso[data-oculto='true'] { box-shadow: 0 0 0 3px #b98cff, 0 14px 30px rgba(0, 0, 0, .55); } .aviso[data-oculto='true'] .medalla { filter: hue-rotate(215deg) saturate(1.1); }
+.aviso .medalla { flex: none; width: 46px; border-width: 4px; } .aviso div { display: grid; grid-template-columns: auto auto; column-gap: 12px; align-items: baseline; justify-content: start; }
+.aviso small { color: var(--oro); font-weight: 700; font-size: 16px; } .aviso[data-oculto='true'] small { color: #cdb0ff; }
+.aviso strong { font: 400 clamp(20px, 1.8vw, 28px)/1.05 var(--titulo); } .aviso span { grid-column: 1 / -1; color: var(--tenue); font-size: 16px; line-height: 1.1; }
+@keyframes aviso-llega { from { transform: translateY(-140%) rotate(-3deg); } } @keyframes aviso-sale { to { transform: translateY(-160%); } }
+
+/* Sala de logros */
+.vitrina { flex: 1; min-height: 0; display: grid; grid-template-rows: auto 1fr; gap: 14px; }
+.vitrina > .tabs { display: flex; gap: 8px; flex-wrap: wrap; } .vitrina > .tabs button { font-size: 22px; padding: 6px 20px; } .vitrina > .tabs small { opacity: .75; margin-left: 6px; font-weight: 600; }
+.vitrina > ul, .vitrina__logros { overflow-y: auto; min-height: 0; padding: 4px 6px 12px 4px; scrollbar-width: thin; scrollbar-color: #6b5a45 transparent; }
+.vitrina__finales { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; align-content: start; }
+.vitrina__finales > li { display: grid; gap: 5px; align-content: start; }
+.vitrina__finales figure { position: relative; margin: 0; height: 150px; overflow: hidden; border: 4px solid var(--tinta-c); border-radius: 12px 5px 3px 3px; background: #17121f center / cover; box-shadow: inset 0 -4px 0 var(--aura); }
+.vitrina__finales figure img { position: absolute; right: 4px; bottom: 0; height: 100%; object-fit: contain; } .vitrina__finales figure img[data-mundo='true'] { inset: 0; width: 100%; object-fit: cover; object-position: 50% 26%; }
+.vitrina__finales li[data-on='false'] figure { background: radial-gradient(circle at 78% 40%, #4b3f6b, #221b33 62%); } .vitrina__finales li[data-on='false'] figure img { filter: brightness(0) opacity(.72); }
+.vitrina__finales figcaption { position: absolute; inset: auto 0 0; display: grid; padding: 30px 14px 8px; background: linear-gradient(0deg, rgba(11, 9, 16, .94), transparent); } .vitrina__finales figcaption strong { font: 400 26px/1 var(--titulo); text-shadow: var(--contorno); } .vitrina__finales figcaption span { color: var(--aura); font-size: 18px; line-height: 1.1; }
+.vitrina__finales button { display: grid; grid-template-columns: 34px 1fr auto; align-items: center; gap: 10px; min-height: 50px; padding: 4px 12px; text-align: left; background: #2a2338; border: 3px solid var(--tinta-c); border-radius: 4px; }
+.vitrina__finales button b { font: 400 22px/1 var(--titulo); color: var(--rango, var(--oro)); text-align: center; } .vitrina__finales button span { display: grid; line-height: 1.08; font-weight: 600; } .vitrina__finales button small { color: var(--tenue); font-size: 16px; font-weight: 500; }
+.vitrina__finales button:disabled { background: #1a1623; color: #8d84a0; } .vitrina__finales button:disabled b { color: #6c6480; } .vitrina__finales button:not(:disabled):is(:hover, :focus-visible) { background: #a5231f; outline: 0; }
+.vitrina__torres button { grid-template-columns: 34px 1fr auto; }
+[data-rango='0'] { --rango: #7fd0ff; } [data-rango='1'] { --rango: #ffd12b; } [data-rango='2'] { --rango: #ff6b5e; }
+.vitrina__cartas { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 14px; align-content: start; }
+.vitrina__cartas button { position: relative; width: 100%; height: 250px; overflow: hidden; display: grid; align-content: end; justify-items: start; text-align: left; border: 4px solid var(--tinta-c); border-radius: 12px 5px 14px 6px; background: #17121f center / cover; } .vitrina__cartas button::after { content: ''; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(11, 9, 16, .95) 0 20%, transparent 62%); }
+.vitrina__cartas img { position: absolute; inset: 6px 0 0; margin: auto; height: 94%; object-fit: contain; } .vitrina__cartas button:disabled { background: radial-gradient(circle at 50% 34%, #4b3f6b, #221b33 72%); } .vitrina__cartas button:disabled img { filter: brightness(0) opacity(.72); }
+.vitrina__cartas strong, .vitrina__cartas span { position: relative; z-index: 1; padding: 0 14px; } .vitrina__cartas strong { font: 400 26px/1.02 var(--titulo); text-shadow: var(--contorno); } .vitrina__cartas span { color: var(--aura); padding-bottom: 10px; display: inline-flex; gap: 6px; align-items: center; } .vitrina__cartas button:disabled span { color: var(--tenue); }
+.vitrina__cartas button:not(:disabled):is(:hover, :focus-visible) { outline: 0; box-shadow: 0 0 0 4px var(--aura); }
+.vitrina__logros { display: grid; gap: 22px; align-content: start; } .vitrina__logros h2 { font-size: 30px; color: var(--oro); margin-bottom: 8px; } .vitrina__logros h2 small { font: 600 19px var(--texto); color: var(--tenue); margin-left: 8px; }
+.vitrina__logros ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); gap: 10px; }
+.vitrina__logros button { width: 100%; height: 100%; display: grid; grid-template-columns: 58px 1fr; gap: 14px; align-items: center; text-align: left; padding: 10px 14px; background: #1d1829; border: 3px solid var(--tinta-c); border-radius: 10px 4px 12px 5px; cursor: default; }
+.vitrina__logros button > span { display: grid; line-height: 1.15; } .vitrina__logros strong { font: 400 22px/1.05 var(--titulo); } .vitrina__logros small { color: var(--tenue); font-size: 18px; font-weight: 500; } .vitrina__logros em { font-style: normal; color: var(--oro); font-size: 16px; }
+.vitrina__logros li[data-on='true'] button { background: linear-gradient(100deg, #4d3413, #251c30 70%); box-shadow: inset 0 0 0 2px rgba(255, 209, 43, .45); }
+.vitrina__logros li[data-on='false'] .medalla { filter: grayscale(1) brightness(.34); } .vitrina__logros li[data-on='false'] strong { color: #b7adc6; }
+.vitrina__logros li[data-oculto='true'][data-on='true'] .medalla { filter: hue-rotate(215deg); }
+.logro__barra { position: relative; height: 18px; margin-top: 5px; border: 2px solid var(--tinta-c); border-radius: 6px; background: #0f0c15; overflow: hidden; } .logro__barra i { position: absolute; inset: 0 auto 0 0; background: linear-gradient(#ffb84d, #d8621b); } .logro__barra b { position: absolute; inset: 0; display: grid; place-items: center; font-size: 14px; line-height: 1; text-shadow: 0 1px 2px #000, 0 0 3px #000; }
+@media (prefers-reduced-motion: reduce) { .aviso { animation: none; } }

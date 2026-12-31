@@ -1,0 +1,13 @@
+* text=auto eol=lf
+*.webp binary
+*.mp3 binary
+*.ttf binary
+# Paquetes de dibujos: 10-30 MB en base64, sin comparar línea a línea
+public/arte/*.js -text -diff
+# Se guardan tal cual: el sistema los necesita con sus propios finales de línea
+*.bat text eol=crlf
+*.sh text eol=lf
+*.command text eol=lf
+public/sonido/*.js -text -diff
+public/arte/fondos/*.js -text -diff
+JUGAR.html -text -diff

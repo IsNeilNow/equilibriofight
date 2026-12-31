@@ -1,0 +1,100 @@
+=== 5 | La trajinera voladora | tope:mono | ¿Cuándo descansa la que anima la fiesta?
+[lugar muelle noche petalos]
+[musica arena]
+[pon ajolote 0]
+[camara lejos]
+> Soñó que su trajinera volaba y que en cada piso de nubes había una fiesta distinta. Y en todas, la necesitaban.
+@Una nube(alegre): ¡Cuéntanos otro!
+ajolote(alegre): ¡Va! ¿Qué le dijo un pez a otro pez?
+@Una nube: ¡Nada!
+ajolote(harto): ...Ya se lo sabían.
+[camara cara ajolote]
+[silencio]
+> Le dolía la cara de sonreír. No se le ocurría dónde ponerla mientras tanto.
+--- cima
+[lugar roda noche chispas]
+[pon ajolote -1.2]
+[pon mono 1.2]
+[camara dos]
+mono(alegre): ¡Comadre! ¡Te toca!
+ajolote(pena): Compadre... ¿y si hoy no?
+[gag disco]
+mono(sorpresa): ¿Se puede?
+ajolote(duda): No sé. Nunca he preguntado.
+--- final
+[lugar muelle amanecer petalos]
+[musica recuerdo]
+[pon ajolote 0]
+[camara cerca ajolote]
+> Despertó en domingo. Colgó un letrero en la taquilla: «Hoy no hay función. La estrella está viendo pasar el agua».
+> Llegaron igual. Se sentaron en la orilla, calladitos, a verla con ella.
+ajolote(amor): ...Mira nada más. Lleno total.
+=== 9 | El mercado de las máscaras | tope:gato | ¿Cuál es la que no te puedes quitar?
+[lugar arena noche chispas]
+[musica muelle]
+[pon ajolote 0]
+[camara lejos]
+> Nueve pisos de puestos y en todos vendían máscaras. La de «Estoy bien, gracias». La de «No es nada». La de «Ahorita se me pasa».
+ajolote(alegre): ¡Ay, esta la tengo! ¡Y esta! ¡Y esta también!
+@La vendedora(calma): Son las que más se gastan. ¿Y la rosa, seño, a cómo la da?
+[camara cara ajolote]
+ajolote(serio): Esa no se vende.
+@La vendedora: No le pregunté por la de tela.
+--- cima
+[lugar dojang noche nieve]
+[pon ajolote -1.2]
+[pon gato 1.2]
+[camara dos]
+gato(serio): Aquí arriba no hay público.
+ajolote(picaro): Estás tú, chula.
+gato: Yo no te estoy viendo la máscara.
+[silencio]
+[camara cara ajolote]
+ajolote(pena): ...Qué incómoda eres.
+--- final
+[lugar muelle amanecer petalos]
+[musica esperanza]
+[pon ajolote 0]
+[camara cerca ajolote]
+> Al otro día una clienta le preguntó cómo estaba.
+ajolote(alegre): ¡Muy bien, grac...!
+[silencio]
+ajolote(pena): Cansada. Ando cansada, doña Lucha.
+@Doña Lucha(calma): Ay, mija. Siéntese. Yo le cuido las flores.
+> Se le hizo rarísimo. Se le hizo muy bonito. Se sentó.
+=== 11 | La tercera caída | tope:oso | ¿Y si no te levantas?
+[lugar arena tinta]
+[musica tension]
+[pon ajolote 0]
+[camara bajo ajolote]
+> En esta torre cada piso era una lona, y en cada lona se caía. Y se levantaba. Y la siguiente era tantito más dura.
+@Público(grita): ¡LEVÁNTATE! ¡LEVÁNTATE!
+[camara cara ajolote]
+ajolote(alegre): ¡Ya voy! ¡Ya voy!
+> En el décimo piso gritaban igual de fuerte. Se dio cuenta de que nunca le habían preguntado si quería.
+--- cima
+[lugar arena tinta]
+[musica acabalo]
+[pon ajolote -1.2]
+[pon eco=ajolote 1.2 sombra "La que se quedó en la lona"]
+[camara dos]
+eco: Está fresquito aquí abajo.
+[silencio]
+[camara cara ajolote]
+ajolote(triste): Se ve cómodo.
+eco: Quédate tantito.
+ajolote(amor): Hazte para allá. Tantito, nada más. Y luego nos paramos las dos.
+--- final
+[lugar arena amanecer]
+[musica esperanza]
+[pon ajolote 0 herido]
+[cae ajolote]
+[camara suelo]
+> Se quedó acostada en la lona. Un minuto. Dos. El público, que es muy listo, se fue callando.
+> Nadie contó hasta tres.
+[silencio]
+[camara cara ajolote]
+ajolote(calma): ...Ya. Ahora sí.
+[levanta ajolote]
+[sonido desbloquea]
+> Despertó en el piso de la trajinera, bien descansada. Se levantó porque quiso. Se sintió completamente distinto.

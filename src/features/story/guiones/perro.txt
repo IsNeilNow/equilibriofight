@@ -1,0 +1,591 @@
+=== ORIGEN | La manada de la banqueta · Zac, antes de los guantes
+[lugar calle noche lluvia]
+[musica recuerdo]
+[pon chico=perro -0.5 chico "Zac, cachorro"]
+[pon pulga=perro 0.7 chico tono:30 "Pulga"]
+[camara lejos]
+> Zac no fue a la escuela. La escuela le quedaba enfrente de la banqueta donde dormía, y desde ahí se aprendió los números: por los camiones.
+[camara dos]
+pulga(alegre): ¿Qué hay de cenar, Zac?
+chico(orgullo): Medio pan. Y te apuesto tu mitad a que cacho esta moneda con los ojos cerrados.
+pulga(duda): ¿Y si pierdes?
+chico(orgullo): Yo nunca pierdo.
+[objeto moneda "Tin. Tin. Tin. Se fue por la coladera."]
+[gag trombon]
+chico(pena): ...Ten. Cómetelo todo. Yo ya cené.
+[quita]
+[camara cara chico]
+[lamina perro origen]
+> No había cenado. En la banqueta eran seis cachorros. Él no era el más grande ni el más listo. Era el que se ponía del lado de afuera cuando llovía.
+[objeto cascabel "Un cascabel. Pulga lo traía en el collar."]
+> Pulga era el más chico. Le pusieron un cascabel para no perderlo. Mientras sonara, todos podían dormir.
+[quita]
+[negro]
+[lugar calle noche nieve]
+[musica tension]
+[pon chico=perro 0 chico "Zac"]
+[camara cerca chico]
+> Una noche de enero, el cascabel empezó a sonar muy seguido. Pulga estaba temblando.
+@Pulga: Tengo frío, Zac.
+chico(miedo): Es calentura. Aguántame. Orita vuelvo con la medicina.
+> Juntó las monedas de los seis. Le faltaba la mitad. Y en el callejón de atrás había una pelea con apuestas.
+[camara cara chico]
+chico(serio): Doble o nada. Me apuesto a mí.
+[lugar gimnasio noche chispas]
+[musica gimnasio]
+[pon chico=perro -0.8 chico herido "Zac"]
+[pon grande=oso 1 grande canas "Un grandulón"]
+[camara dos]
+[ataca chico grande hp encaja]
+[tiembla]
+> Le llevaba cuarenta kilos. Zac se cayó nueve veces. A la décima se cayó el otro.
+[cae grande]
+[sonido campana]
+chico(grita): ¡GANÉ! ¡¿QUIÉN TIENE MI DINERO?!
+[silencio]
+[camara cara chico]
+> Nadie. El de las apuestas se había ido en el tercer asalto.
+[negro]
+[lugar calle amanecer nieve]
+[musica tristeza]
+[pon chico=perro 0 chico herido "Zac"]
+[camara lejos]
+> Corrió hasta que se le acabó la calle. En la banqueta ya no había nadie. Solo el cascabel, a media nieve.
+[objeto cascabel "Ya no sonaba."]
+chico(llora): ¿Pulga?
+[silencio]
+> Buscó tres inviernos. Tocó en todas las puertas, por si alguien lo había recogido. De ahí le quedó la costumbre de tocar puertas. Y la de apostar todo a la izquierda, a ver si algún día le devolvían lo que perdió.
+[quita]
+[titulo "Zac"]
+
+=== Siete puertas | Una calle con lluvia, hace años
+[motivo "Le apostó a La Muerte Rosa la renta del mes a que la tumba con pura izquierda. No tiene la renta." "Quiere que Zac vaya al torneo. Y conoce un modo de convencerlo: decirle que no puede."]
+[lugar bangkok recuerdo lluvia]
+[musica gimnasio]
+[pon chico=perro -0.8 chico "Zac, cachorro"]
+@Primera academia: ¿Y tu filosofía?
+[signo chico duda]
+chico(duda): ¿Mi qué?
+[sonido puerta]
+@Segunda academia: Te falta filosofía.
+[sonido puerta]
+@Tercera academia: Vuelve cuando entiendas el vacío.
+chico(enojo): ¡Tengo el estómago vacío!
+[gag redoble]
+[sonido puerta]
+> Cuarta. Quinta. Sexta. En la séptima ni le abrieron: le pasaron un papelito por debajo.
+[objeto papel "«Le falta filosofía.»"]
+chico(triste): ...Hasta se tomaron la molestia de escribirlo.
+[quita]
+[lugar gimnasio noche chispas]
+[titulo "Años después, en una azotea"]
+[pon perro -1.1]
+[hace perro lp]
+[hace perro hp]
+[sonido campana]
+perro(harto): Izquierda. Derecha. Izquierda. Y la renta, que también pega.
+[entra ajolote 1.4]
+ajolote(alegre): ¡Campeón! ¡Te traigo la oportunidad de tu vida!
+perro(harto): La semana pasada la oportunidad de mi vida era vender licuadoras.
+ajolote(orgullo): ¡Y vendimos una!
+perro(harto): Me la compré yo.
+[gag trombon]
+ajolote(duda): ¿Y la renta?
+perro(pena): Se la aposté a un caballo.
+ajolote(sorpresa): ¿Y perdió?
+perro(harto): Era caballo de exposición. Se paró a saludar.
+[gag redoble]
+[objeto carta "Torneo del Equilibrio. El que gane escribe cómo amanece el mundo. Se admite a cualquiera que llegue."]
+[camara cara perro]
+perro(sorpresa): ...«A cualquiera que llegue».
+[quita]
+ajolote: Mira la letra chiquita: no piden diploma. Pero hay que calentar, ¿no?
+[camara dos]
+perro(grita): ¡Suena la campana, pez!
+ajolote(grita): ¡SOY ANFIBIO!
+[signo perro gota]
+--- ajolote gimnasio
+[lugar gimnasio noche chispas]
+[pon perro -0.8]
+[pon ajolote 0.9 herido]
+ajolote(picaro): Izquierda, derecha, izquierda... ¿No tienes otra?
+perro(orgullo): No la he necesitado.
+ajolote: ¿Y si te preguntan la filosofía?
+perro: Que me pregunten en el quinto asalto.
+> Empacó dos calcetines, un pan y los guantes. Dejó la llave del gimnasio debajo de una maceta sin planta.
+
+=== El examen | Dojang de la nieve
+[motivo "Es la octava puerta de su vida. Si no se la abren, quiere que sea por malo y no por tonto." "Lucy no pregunta filosofías. Pregunta con los pies, y quiere ver qué contesta."]
+[lugar dojang atardecer nieve]
+[musica dojang]
+[pon gato 1.1]
+[entra perro -1.5]
+perro: Ocho. Esta es la puerta número ocho.
+gato: No es una puerta. Es una entrada.
+perro: ¿Cuál es la diferencia?
+gato: Que no se cierra.
+[camara cara perro]
+perro(miedo): ...No me gusta. ¿Dónde está la trampa?
+gato: Hay que quitarse los zapatos.
+[gag disco]
+perro(grita): ¡LO SABÍA!
+[zukon gato]
+gato(harto): ...Nadie me había tirado sin tocarme.
+[camara dos]
+gato: Antes de entrar: enséñame lo que sabes.
+perro: ¿Y si no te gusta?
+gato: Te enseño lo que sé yo.
+--- gato dojang
+[lugar dojang noche nieve]
+[pon perro -0.8]
+[pon gato 0.9 herido]
+gato: Pegas como si la puerta siguiera cerrada.
+perro: Es que nunca se sabe. ¿Y todos esos libros? ¿Ya los leíste?
+gato: Casi todos.
+perro(sorpresa): ¿Y a poco traen algo adentro?
+[gag grillos]
+gato(picaro): Gente. Te caerían bien.
+gato: ¿Cenaste?
+perro(sorpresa): ...¿Eso es parte del examen?
+gato(picaro): Es la pregunta más importante.
+> Hubo sopa. Zac lavó los platos sin que nadie se lo pidiera y no supo dónde poner las manos.
+
+=== Montaña rusa | Palestra de Olimpia
+[motivo "Nadie lo abraza desde que era cachorro. Prefiere mil golpes a uno de esos." "Adán extraña a sus hijos. Reconoce a un cachorro perdido cuando lo tiene enfrente, aunque traiga guantes."]
+[lugar palestra dia polvo]
+[musica palestra]
+[pon oso 1.2]
+[entra perro -1.5]
+perro: Oye, grandote. ¿Aquí se puede pegar en la cara?
+oso(serio): No.
+perro: ¿En la panza?
+oso: No.
+perro: ¿Patadas?
+[espera 0.6]
+oso: No.
+perro(grita): ¿¡ENTONCES QUÉ SE PUEDE!?
+[gag grillos]
+[camara cara oso]
+oso(alegre): Abrazar.
+[fondo flores oso]
+[signo perro alma]
+[camara cara perro]
+[fondo nada]
+perro(miedo): ...A mí no me abraza nadie.
+[camara dos]
+oso: Hoy sí.
+--- oso palestra gigante
+[lugar palestra atardecer polvo]
+[pon perro -0.7 herido]
+[pon oso 0.8 herido]
+perro(enojo): Suéltame ya.
+oso: No.
+perro: Ya acabó la pelea, mano.
+oso(amor): Lo sé.
+[camara cara perro]
+[silencio]
+> Pasó un minuto. Luego otro. Nadie lo había abrazado desde antes de la primera puerta.
+perro(llora): ...Si le cuentas a alguien, te rompo el hocico.
+oso(calma): No se puede pegar en la cara.
+[gag redoble]
+
+=== Huesos y arroz | Bangkok
+[motivo "Hoy es el peor día del año para Kure. Zac no sabe consolar, pero sabe cansar a la gente." "La sombra se come lo que siente. Si no se cansa hasta caer, esta noche viene por él."]
+[lugar bangkok noche lluvia]
+[musica bangkok]
+[pon cuervo 1.2]
+[entra perro -1.4]
+perro(alegre): ¡Pajarito! ¿Hay arroz?
+cuervo(harto): Vete. Hoy no.
+perro: Uy, qué genio. ¿Quién se murió?
+[silencio]
+[camara cara cuervo]
+cuervo: Hoy hace diez años.
+[camara cara perro]
+perro(pena): ...Perdón. Soy un bruto.
+[musica bangkok]
+[camara dos]
+cuervo: La sombra va a venir esta noche. Viene cada año. Se come lo que siento.
+perro: ¿Y qué hacemos?
+cuervo: No sentir.
+perro: Nah. Eso me sale fatal. Yo sé hacer otra cosa: cansarte hasta que te duermas parado.
+[vineta cuervo:mirada perro:grito cuervo:grito "¡ÓRALE, PAJARITO!"]
+--- cuervo bangkok unico
+[lugar bangkok amanecer lluvia]
+[pon perro -0.8 herido]
+[pon cuervo 0.8 herido]
+cuervo(sorpresa): No vino.
+perro(picaro): Le dio flojera. Está lloviendo.
+cuervo: Es el primer año que no viene.
+perro: Pues el otro me hablas y nos volvemos a dar en la torre.
+[camara cara cuervo]
+cuervo: ...Hay arroz.
+perro(rie): ¡Eso sí es filosofía!
+
+=== Doble turno | La estepa
+[motivo "Quiere que lo sigan. Nunca ha sido jefe de nada más que de una banqueta." "Marc apostó a que el perro se pierde. Tatti dice que aquí la que manda es ella."]
+[lugar estepa dia polvo]
+[musica estepa]
+[pon caballo 1]
+[pon mono 2.2]
+[entra perro -1.5]
+caballo(orgullo): O sea, tu postura me ofende.
+perro(alegre): ¡Gracias!
+[gag grillos]
+caballo(harto): No era un cumplido.
+mono(picaro): Te lo traduzco, perrito: dice que te paras como refrigerador.
+perro(orgullo): De dos puertas.
+[gag redoble]
+perro: ¿Ustedes dos son pareja de comedia?
+[camara cara caballo]
+caballo(harto): Nos perdimos. Y traigo tacones. Él dijo que conocía el camino.
+mono(alegre): ¡Y lo conozco! Es ese en el que estamos perdidos. ¿Cuál es la prisa?
+[signo caballo nube]
+[camara dos]
+perro: Hacemos una apuesta. Les gano y me siguen. Yo siempre llego.
+caballo(harto): Yo no sigo a nadie. A mí me siguen.
+mono: ¿Aunque no sepas adónde, perrito?
+perro(orgullo): Sobre todo entonces.
+--- mono+caballo estepa
+[lugar estepa atardecer polvo]
+[pon perro -1]
+[pon caballo 0.8 herido]
+[pon mono 1.9 herido]
+mono: Bueno, jefe. ¿Para dónde?
+perro: Para allá.
+caballo: ¿Por qué para allá?
+perro: Porque para acá ya fuimos.
+[gag grillos]
+[silencio]
+caballo(sorpresa): Es... o sea, tiene razón. Qué horror.
+[camara cara perro]
+perro(orgullo): ¿Ven? Y sin diploma.
+
+=== La cuarta puerta | Patio del Tai Chi
+[motivo "Pam Pam lo vio llorar bajo la lluvia y no le abrió. Eso Zac no lo ha podido soltar." "Pam Pam ya no se perdona la ventana. Quiere abrir la puerta, aunque sea para que le peguen."]
+[lugar templo dia petalos]
+[musica templo]
+[pon panda 0.9]
+[entra perro -1.5]
+[camara cara perro]
+perro(serio): Yo conozco este lugar.
+[camara dos]
+panda: Sí. Fue la cuarta.
+perro: Usted estaba ahí. Con su té. Me vio por la ventana.
+panda(pena): Te vi.
+perro(grita): ¡Estaba lloviendo!
+[silencio]
+[camara cara panda]
+panda: Me dije que alguien más te abriría. Me lo he dicho cada noche desde entonces. No funciona.
+[musica templo]
+[camara dos]
+perro: ¿Y qué quiere? ¿Que lo perdone?
+panda: No. Quiero abrirte. Aunque sea para que me pegues adentro.
+--- panda templo furia
+[lugar templo atardecer petalos]
+[pon perro -0.8 herido]
+[pon panda 0.8 herido]
+perro: Oiga... ¿qué era eso de la filosofía? De verdad. Nunca me explicaron.
+panda: Es preguntarse por qué hace uno las cosas.
+perro(duda): ¿Nomás?
+panda: Nomás.
+[camara cara perro]
+perro: Yo pego para que me abran.
+[silencio]
+perro(triste): Una vez toqué todas las puertas de una ciudad. Buscaba a un chiquito con un cascabel.
+panda(serio): ¿Lo encontraste?
+perro: No. Pero aprendí a tocar fuerte.
+panda: Ahí la tienes. Siempre la tuviste.
+[objeto te "El té sabía a pasto. Se lo tomó todo."]
+
+=== La octava puerta | El callejón
+[motivo "Su sombra se quedó en la banqueta, esperando a Pulga. No se vale dejarla ahí." "Es el cachorro al que le cerraron siete puertas. Quiere que Zac deje de hacerse el que ya no le duele."]
+[lugar gimnasio tinta lluvia]
+[musica acabalo]
+[pon perro -1.3]
+[pon eco=perro 1.4 sombra "El de afuera"]
+eco: ¿Y tu filosofía?
+perro(harto): Ah, no. Otro.
+eco: Te falta. Te falta. Te falta. Te van a cerrar esta también.
+perro: ¿Tú eres los siete papelitos o qué?
+eco: Soy el que se quedó en la banqueta. Tú entraste a comer sopa y me dejaste aquí.
+[camara cara perro]
+[silencio]
+perro(sorpresa): ...Híjole. Tienes razón.
+eco(sorpresa): ¿Qué?
+[camara dos]
+perro: Te dejé afuera. Ven. Vamos a pelear y luego entras. Hay arroz, sopa y tacos.
+[aura perro]
+perro(grita): ¡PERO PRIMERO TE GANO!
+--- perro~ gimnasio luz:tinta
+[lugar gimnasio amanecer chispas]
+[musica gimnasio]
+[pon perro 0 herido]
+[camara cerca perro]
+> La sombra no se deshizo. Se le pegó a los pies, chiquita, como la de cualquiera.
+perro: Eso. Límpiate las patas.
+
+=== El quinto asalto | La casa de la marea
+[motivo "El Maestro es dueño del edificio donde duermen veinte chamacos. Si Zac pierde, los sacan a la calle." "Maestro Andre le mandó la invitación a propósito. Quiere saber si el perro de las siete puertas llegaba."]
+[lugar calle noche lluvia]
+[musica tristeza]
+[pon perro 0]
+[objeto carta "«Desalojo. Tiene quince días.» El sello decía: Casa de la Marea."]
+[camara cara perro]
+perro(sorpresa): ...El casero es el viejo.
+[silencio]
+@Un chamaco: ¿Nos vamos a tener que ir, profe?
+perro: Nadie se va a ningún lado. Váyanse a dormir. Y cierren bien, que se mete el agua.
+[quita]
+[camara bajo perro]
+perro: Siete me cerraron la puerta. Este me quiere quitar la única que abrí.
+[musica gimnasio]
+[ataca perro perro hp]
+perro(grita): ¡Subo la izquierda, viejo! ¡La izquierda y la renta!
+[negro]
+[viaja perro pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.4]
+[entra perro -1.4]
+pulpo: Dime, muchacho: ¿cuál es tu doctrina?
+perro(orgullo): Izquierda, derecha, izquierda.
+pulpo: Eso no es una doctrina.
+perro: Pregúnteme otra vez en el quinto asalto.
+[camara cara pulpo]
+pulpo: Las siete academias me mandaron tu nombre, ¿sabías? Para advertirme.
+perro: ¿Y qué les dijo?
+pulpo: Que pusieran en la invitación: «a cualquiera que llegue».
+[camara cara perro]
+perro(sorpresa): ...¿Lo puso por mí?
+pulpo(grita): ¡Lo puse para ver si llegabas! ¡Guardia arriba!
+--- pulpo tatami +1
+[lugar tatami amanecer]
+[pon perro -0.8 herido]
+[pon pulpo 0.9 herido]
+> El Maestro no se levantó a la cuenta de diez. Zac contó hasta veinte, por si acaso.
+pulpo: Ganaste, muchacho. Te toca la última hoja. Lo que pongas ahí, amanece cierto.
+perro(duda): ¿Lo que sea? ¿Aunque tenga faltas?
+pulpo(harto): Aunque tenga faltas.
+[camara cara perro]
+> No tuvo que pensarlo. Llevaba toda la vida con la frase lista.
+[escribe perro "Que nadie me buelba a serrar una puerta"]
+
+=== FIN I | El emperador de las puertas
+[mundo perro "Zac Primero, emperador de todas las puertas"]
+[lugar palestra oro chispas]
+[musica victoria]
+[pon perro 0]
+[camara bajo perro]
+@Anunciador(grita): ¡DE PIE TODOS! ¡SU MAJESTAD ZAC PRIMERO, EMPERADOR DE TODAS LAS PUERTAS!
+perro(orgullo): Siéntense, siéntense. Bueno, no. Párense otra vez. Qué bonito se siente.
+> Tenía siete palacios, uno por academia. Apostaba todas las tardes, y todas las tardes ganaba.
+[entra panda 1.5]
+[camara dos]
+perro(alegre): Te apuesto el palacio a que cae cara.
+[objeto moneda "Cayó cruz."]
+panda(miedo): Ganó otra vez, majestad.
+perro(duda): ...Pero si cayó cruz.
+panda(miedo): Qué cara tan bonita tiene esa cruz, majestad.
+[gag grillos]
+[quita]
+[sale panda]
+[lugar calle noche lluvia]
+[musica tristeza]
+[pon perro -0.6]
+[camara lejos]
+> Mandó abrir todas las puertas del mundo, a ver si detrás de alguna sonaba un cascabel. Las abrieron todas. Detrás de cada una había alguien haciéndole una reverencia.
+[camara cara perro]
+perro(triste): ¿Y Pulga?
+@Anunciador(calma): ¿Quién, majestad?
+[silencio]
+> Había pedido que nadie le cerrara una puerta. No pidió que hubiera alguien adentro.
+[camara lejos]
+> Zac Primero reinó cincuenta años. En las noches de lluvia salía sin corona y se sentaba en la banqueta, del lado de afuera. Por si acaso.
+[titulo "Final I: El deseo"]
+
+=== FIN II | La octava puerta
+[mundo perro "Zac Primero, emperador de todas las puertas"]
+[lugar palestra oro chispas]
+[musica victoria]
+[pon perro 0]
+[camara bajo perro]
+@Anunciador(grita): ¡DE PIE TODOS! ¡SU MAJESTAD ZAC PRIMERO, EMPERADOR DE TODAS LAS PUERTAS!
+perro(orgullo): Siéntense, siéntense. Bueno, no. Párense otra vez. Qué bonito se siente.
+> Tenía siete palacios, uno por academia. Los siete maestros le servían la sopa.
+[entra panda 1.5]
+[camara dos]
+panda(miedo): ¿Está rica, majestad?
+perro(harto): Le falta filosofía.
+panda(miedo): Tiene razón, majestad. Siempre la tiene.
+[gag redoble]
+perro(alegre): Oye, ¿y si entrenamos? Ándale, pégame.
+[ataca perro panda lp cae]
+perro(sorpresa): ¡Pero si ni te toqué!
+panda(miedo): ¡Qué golpe tan profundo, majestad!
+[gag grillos]
+[camara cara perro]
+perro(triste): ...Aquí nadie me va a decir que suba la izquierda.
+[lugar calle noche lluvia]
+[musica tristeza]
+[pon perro 1]
+[pon chico=panda -1 chico tono:60 "Un chamaco"]
+> Una noche salió a caminar. Su palacio tenía murallas, guardias y una puerta enorme. Estaba cerrada.
+perro(duda): ¿Qué haces afuera? Está lloviendo.
+chico(triste): No me dejaron entrar. Dicen que me falta corona.
+[silencio]
+[camara cara perro]
+> La octava puerta la había puesto él.
+perro(triste): No manches. Me volví academia.
+[camara dos]
+perro(calma): Ten, detenme la corona. Y hazte tantito para atrás.
+[ataca perro perro hp]
+[sonido bone]
+[tiembla]
+[destello]
+[lugar tatami amanecer]
+[musica tatami]
+[pon perro -0.8 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+pulpo: Quinto asalto. ¿Cuál es tu doctrina?
+[camara cara perro]
+perro(orgullo): Que nadie se quede afuera.
+[silencio]
+pulpo: Escríbela.
+perro(pena): Ya escribí una vez y me salió un palacio. Esta mejor la hago.
+[objeto pergamino "Vendió la caja. Regaló el papel."]
+[negro]
+[lugar gimnasio atardecer chispas]
+[musica victoria]
+[pon perro 0]
+> Con lo de la caja compró el gimnasio de la azotea. Lo primero que hizo fue tirar la cerradura.
+[entra oso -2.4]
+[entra cuervo 2]
+[entra chico=panda -1.2 chico tono:60 "Un chamaco"]
+chico: Señor, yo no sé nada de filosofía.
+[camara cara perro]
+perro(alegre): ¿Cenaste?
+chico: No.
+perro(rie): Pues ahí está. Primera lección.
+[lugar club atardecer]
+[musica esperanza]
+[pon perro 0]
+[pon chico=panda -1.3 chico tono:60 "Un chamaco"]
+[pon gato 1.6]
+[camara lejos]
+> Los sábados los lleva al club de la cobra en la pared. Junto al mural hay una pirámide de colores.
+chico: ¿Por qué el equilibrio está hasta arriba, profe?
+perro: Porque no te puedes subir de un brinco. Mira: abajo está el bienestar. Que estés sano. Que hayas cenado.
+[camara cara perro]
+perro: Luego la familia. Luego la escuela. Luego el trabajo. Y ya cuando todo eso aguanta... arriba te cabe un pie.
+chico: ¿Nomás uno?
+perro: Por eso se llama equilibrio.
+[camara cara gato]
+gato(picaro): ¿Quién te explicó eso?
+[camara cara perro]
+perro(orgullo): Lo leí en la pared, flaca. Fueron siete academias pidiéndome filosofía y estaba ahí pintada.
+[objeto carta "«Del débil, fuerte. Del fuerte, noble.»"]
+perro: Primero te hacen fuerte. Y luego te preguntan para qué.
+[quita]
+[lugar gimnasio atardecer chispas]
+[musica victoria]
+[pon perro 0]
+[pon oso -2.4]
+[pon cuervo 2]
+[objeto guante "Unos guantes chicos, usados, remendados con hilo rojo."]
+cuervo: Yo sirvo el arroz.
+oso: Yo abrazo.
+perro(grita): ¡NADIE PREGUNTÓ, OSO!
+[signo oso corazon]
+cuervo(harto): Ya, déjate. Te toca los jueves.
+[gag redoble]
+[quita]
+[camara lejos]
+> El cartel de la entrada está escrito a mano y tiene dos faltas de ortografía: «Aquí se biene a pegar vien».
+[titulo "Zac: fin"]
+[negro]
+[lugar gimnasio noche lluvia]
+[musica tension]
+[pon perro 0]
+[camara cerca perro]
+[objeto papel "Un papelito, en el piso, donde antes estaba la puerta."]
+perro(harto): No manches. ¿Otro? Si ya ni puerta tenemos.
+> Decía: «Te falta una». Las letras se escurrieron por la escalera antes de que terminara de leerlas.
+[quita]
+perro(duda): ...¿Una qué?
+[titulo "La marea recuerda"]
+
+=== FIN III | Cascabel
+[lugar tatami amanecer]
+[musica tatami]
+[pon perro -0.8 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+pulpo: El pincel, muchacho. Lo que escribas, amanece cierto.
+perro(duda): ¿Puedo traer a alguien de regreso?
+[silencio]
+pulpo(serio): Puedes escribir a alguien igualito. Que se ría igual. Que te diga lo mismo.
+[camara cara perro]
+perro(triste): Ah. Una copia.
+> Le dio vueltas al pincel, como se le dan vueltas a una moneda. Era la apuesta más fácil de su vida.
+perro(harto): Nah. Ya no le voy a apostar a él. Con una vez tuve.
+[negro]
+[lugar gimnasio atardecer chispas]
+[musica gimnasio]
+[pon perro -1]
+[camara lejos]
+> Volvió a la azotea sin premio y sin un peso. Debía tres meses de renta. Y alguien había pagado seis.
+[objeto carta "«Pagado. Para el profe que deja la puerta abierta.»"]
+perro(duda): ¿Quién fue?
+[quita]
+@Un chamaco: Un señor, profe. Dice que si aquí duermen niños de la calle. Que él fue uno.
+[camara cara perro]
+[silencio]
+[sonido desbloquea]
+> Abajo, en la escalera, sonó algo. Tin. Tin. Tin.
+[signo perro alerta]
+[camara dos]
+[entra pulga=perro 1.4 tono:30 "Un hombre de traje"]
+pulga(pena): Buenas. Disculpe el ruido. Es una maña que tengo. Traigo cascabel desde que era cachorro.
+[camara cara perro]
+perro(miedo): ...¿Por qué?
+[camara cara pulga]
+pulga: Para que mi hermano me encontrara. Tuve calentura una noche, y una señora me recogió de la banqueta. Me llevó al hospital de la otra ciudad. Cuando pude volver, ya no estaban.
+[silencio]
+pulga: Fui a todas las perreras. Me decían: «aquí vino uno a preguntar lo mismo. Olía a pan».
+[camara cara perro]
+perro(llora): Yo aposté tu medicina.
+[silencio]
+pulga(sorpresa): ...¿Zac?
+perro(llora): La aposté. Gané, Pulga, te juro que gané, pero se fueron con el dinero y llegué tarde. Llegué bien tarde.
+[camara dos]
+pulga(llora): Veinte años tarde, menso.
+[va pulga -0.2]
+[fondo flores]
+[silencio]
+[lamina perro verdad]
+> Zac pensaba que un abrazo era cosa de osos.
+[fondo nada]
+perro(llora): Te debo medio pan.
+pulga(rie): Me debes una moneda. Dijiste que la cachabas con los ojos cerrados.
+[negro]
+[lugar gimnasio noche chispas]
+[musica victoria]
+[pon perro 0]
+[pon pulga=perro 1.3 tono:30 "Pulga"]
+[pon chico=panda -1.3 chico tono:60 "Un chamaco"]
+[camara lejos]
+> Ahora son veintiún chamacos y dos profes. Uno enseña la izquierda. El otro, los números.
+chico(duda): Profe, ¿por qué hay un cascabel en la puerta, si nunca se cierra?
+[camara cara perro]
+perro(calma): Para saber cuándo llegan. Y porque así todos podemos dormir.
+[objeto moneda "Zac cerró los ojos. La aventó. La cachó."]
+[camara cara pulga]
+pulga(sorpresa): ¡No es cierto!
+[camara cara perro]
+perro(orgullo): Te dije. Yo nunca pierdo.
+[quita]
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "Zac: fin"]

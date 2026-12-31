@@ -1,0 +1,58 @@
+=== FIN | La última hoja
+[lugar abismo recuerdo burbujas]
+[musica recuerdo]
+[camara lejos]
+> Antes de que hubiera un torneo, hubo una isla. Cuarenta maestros, cuarenta maneras de ponerse de pie, y un solo alumno que preguntaba demasiado.
+[lamina pulpo origen]
+> Una noche, el mar se la tragó completa. El alumno llegó tarde, con un sombrero en la mano.
+[negro]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 0]
+[camara lejos]
+> Juró que nunca más se perdería nada. Caminó mil años, buscó a los que sabían pelear y escribió todo lo que sabían. A lo que escribió le dicen el Pergamino del Origen. A él, Maestro Andre.
+[objeto pergamino "Mil doscientas técnicas. Ninguna perdida."]
+> Nadie le avisó lo que le pasa a algo cuando lo guardas con demasiada fuerza.
+[quita]
+[silencio]
+[objeto tinta "Debajo del Pergamino."]
+> Deja de respirar. Se pudre. Y un día, le da hambre.
+[quita]
+> Ya nada más quedaba una hoja en blanco. La última. Lo que se escriba en ella, amanece cierto.
+[negro]
+> Piensa qué escribirías tú.
+[musica tension]
+[objeto carta "Torneo del Equilibrio. Se admite a cualquiera que llegue."]
+> Llegaron de todas partes. Dijeron que venían por la gloria. Casi todos mintieron.
+[lamina gato origen]
+> Vino una a la que siempre le dijeron que se iba a romper.
+[lamina perro origen]
+> Uno que apuesta todo lo que trae, menos a los suyos.
+[lamina cuervo origen]
+> Uno que lleva la cuenta de lo que le deben, y las cuentas no le salen.
+[lamina panda origen]
+> Uno que sabe exactamente cuánta fuerza tiene. Por eso casi nunca se mueve.
+[lamina caballo origen]
+> Una a la que todos miran, y que no se puede ver en el espejo.
+[lamina oso origen]
+> Uno que carga una bolsa de cosas que no son suyas.
+[lamina mono origen]
+> Uno que no deja de bailar, por si alguien le pregunta cómo está.
+[lamina tigre origen]
+> Uno que cumplió una orden.
+[lamina ajolote origen]
+> Una que hace reír a todo el mundo, y que todavía no suelta la cuerda.
+[lamina rana origen]
+> Y uno que quería ser como el sol, hasta la noche en que faltó la cena.
+[negro]
+[lugar tatami amanecer petalos]
+[musica esperanza]
+[pon pulpo 1.4]
+[pon gato -1.4]
+[camara lejos]
+> Pegar lo aprende cualquiera. Lo difícil es saber qué vas a hacer cuando ganes.
+[objeto hoja "La última hoja. En blanco."]
+> Esta es la historia de once que se cayeron. Y de lo que hizo cada uno para volver a ponerse de pie.
+[quita]
+[titulo "Equilibrio Fight"]
+[espera 1]

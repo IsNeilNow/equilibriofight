@@ -1,0 +1,523 @@
+=== El consejo | La casa de la marea
+[motivo "Lucy quiere quemar el Pergamino para que deje de comerse a la gente. A su maestra ya casi se la acaba." "Para Kure, quemarlo es volver a quemar a los suyos. Y ese fuego ya lo vio una vez."]
+[lugar pasillo noche lluvia]
+[musica tension]
+[viaja gato pasillo]
+> Once veces alguien ganó el torneo y escribió un mundo. Once veces lo borró. Y el mundo, que ya no sabía cómo amanecer, volvió a empezar aquí.
+> Once cartas. Once puertas. Todas daban al mismo pasillo.
+[lugar tatami noche lluvia]
+[musica tatami]
+[pon pulpo 0]
+[pon gato -2.6]
+[pon cuervo -1.7]
+[pon panda 1.7]
+[pon rana 2.7]
+[camara lejos]
+pulpo: Esta noche el Pergamino está completo. Quien escriba la última hoja, rehace el mundo. Antes de que alguien la toque, quiero oírlo de su boca. ¿Por qué pelean?
+[camara cara gato]
+gato(serio): Mi maestra inventó una patada. La escribió ahí. Al día siguiente la había olvidado. Ayer olvidó mi nombre.
+[camara cara cuervo]
+cuervo(serio): Cinco nombres. Ya los dije en voz alta. Ahora quiero que me contesten.
+[camara cara panda]
+panda: Yo escribí la mitad de esa cosa. Vengo a borrarla.
+[camara cara rana]
+rana: Mi pueblo está debajo del agua y la llave está ahí adentro.
+[lugar tatami noche lluvia]
+[pon perro -2.4]
+[pon oso -1]
+[pon ajolote 0.7]
+[pon mono 2.2]
+[camara cara perro]
+perro(pena): Yo tengo veinte chamacos y un recibo de renta. No me vean así. También es un motivo.
+[camara cara ajolote]
+ajolote: Un canal muerto. Y una deuda con el agua.
+[camara cara oso]
+oso(pena): Yo... quiero regresar a mi casa. Y no me sale.
+[camara cara mono]
+mono(alegre): Yo vine porque hay música.
+[camara dos]
+> Nadie la oía.
+[gag grillos]
+[lugar tatami noche lluvia]
+[musica traicion]
+[pon tigre -2]
+[pon caballo -0.8]
+[pon gato 0.8]
+[pon cuervo 2]
+caballo(orgullo): O sea, es facilísimo. Lo rompemos y cada quien recupera lo suyo. Yo organizo.
+cuervo: Si lo rompes, los nombres se rompen con él.
+gato: Los nombres no están ahí. Están en ti.
+[camara cara cuervo]
+cuervo: Eso lo dice alguien que todavía tiene a quién preguntarle.
+[silencio]
+[ataca cuervo gato lp bloquea]
+[camara dos]
+cuervo(grita): ¡No voy a dejar que lo quemes!
+--- gato: cuervo tatami
+[lugar tatami noche lluvia]
+[musica tension]
+[pon gato -0.8]
+[pon cuervo 0.9 herido]
+[pon pulpo 2.4 atras]
+gato: No quería pelear contigo.
+cuervo: Yo sí. Así no tengo que contestarte.
+pulpo: Basta. Tienen hasta que baje la marea. Júntense con quien piense igual. Y cuídense del que no piensa nada.
+[titulo "Los que rompen. Los que guardan."]
+
+=== Cartas sin firma | El barco
+[motivo "No escoge bandos: escoge gente. Y alguien le acaba de gritar que se baje del barco." "Zac necesita saber de qué lado está el más fuerte de todos antes de que los demás empiecen a pegarse."]
+[lugar barco atardecer]
+[musica muelle]
+[camara lejos]
+[pon oso -1]
+[pon tigre 0.6]
+> Lucy, Tatti, Neil y Pam Pam querían romperlo. Kure, Zac, Ryder y La Muerte Rosa querían usarlo una sola vez. Adán no contestó.
+tigre(serio): Adán. Necesito saber con quién cuento. ¿De qué lado estás?
+oso(amor): Del de ellos.
+[objeto familia "Una foto de cuatro. Las orillas ya están gastadas."]
+[camara cara tigre]
+tigre: ¿Hace cuánto no los ves?
+oso(pena): Nueve inviernos.
+[quita]
+tigre(calma): Mi abuela dejó una lámpara prendida doce años. Los tuyos también. Te lo firmo.
+[entra ajolote 2]
+[camara dos]
+ajolote(alegre): ¡Mi sargento! ¿Tú sabes quién me escribe? Llevo ciento doce cartas. Todas con olor a pino.
+[objeto carta "«Hoy usted ganó. Mi hija hubiera aplaudido fuerte. Rompí la silla. Perdón.» Sin firma."]
+tigre(serio): Esa información es clasificada.
+[camara cara oso]
+> Adán miró el mar con muchísima atención.
+[signo oso gota]
+[quita]
+[camara cara ajolote]
+ajolote(amor): Nadie me había escrito sin pedirme que me quitara la máscara. Las guardo todas. Si encuentro al que las manda, le firmo una silla.
+[sale ajolote]
+[camara dos]
+tigre: Dile.
+oso(miedo): No. Si hablo de una, se me salen las otras.
+tigre(duda): ¿Cuáles otras?
+oso(triste): Las que no he mandado.
+[entra perro 2]
+[camara dos]
+[musica gimnasio]
+perro: Bueno, ya estuvo. O se suben al bando o se bajan del barco, grandote.
+oso(orgullo): No escojo bandos. Escojo gente.
+perro: ¡Pues escoge más rápido!
+[ataca perro oso hp]
+[camara cara oso]
+oso(risa): Eso me dio cosquillas.
+[signo perro vena]
+--- oso: perro barco viento
+[lugar barco noche]
+[musica muelle]
+[pon oso -0.8]
+[pon perro 0.9 herido]
+perro(duda): Oye. Hueles a pino.
+[gag disco]
+oso: ...
+perro(rie): ¡No me digas! ¡Ciento doce!
+oso(miedo): Baja la voz.
+perro(duda): ¿Y por qué a ella?
+[camara cara oso]
+oso(pena): Practico. Bruna tiene su cartel arriba de la cama. Con la señora máscara no me da miedo escribir.
+[camara cara perro]
+perro(pena): ¿Y a Bruna, cuántas le has mandado?
+[silencio]
+oso(triste): Ninguna.
+[camara dos]
+perro(serio): Tranquilo, grandote. Las puertas y los secretos son mi especialidad.
+[silencio]
+> Zac cumplió esa promesa. Fue la otra la que rompió.
+
+=== Siete llaves, un precio | El barrio
+[motivo "Zac entregó el camino a la bóveda. Su hermana estuvo un año dormida en esa tinta." "Lo hizo para que veinte chamacos no durmieran en la calle. Lo volvería a hacer, y por eso le duele."]
+[lugar calle noche lluvia]
+[musica tension]
+[pon perro 0]
+[camara cara perro]
+@Hombre sin ojos: Siete academias te cerraron la puerta. Aquí hay siete llaves. Todas tuyas.
+perro: ¿Y qué quiere a cambio?
+@Hombre sin ojos: Una cosita. ¿Dónde duerme el Pergamino?
+[silencio]
+@Hombre sin ojos: Tus alumnos desalojan mañana, Zac. ¿Dónde van a entrenar? ¿En la lluvia? ¿Como tú?
+[camara lejos]
+> Se quedó parado un rato largo. Llovía igual que aquella vez.
+perro(triste): ...Tercer pasillo. Detrás de los faroles.
+[negro]
+[lugar calle noche lluvia]
+[musica traicion]
+[pon perro 1]
+[corre caballo -1]
+caballo(enojo): Dime que no fuiste tú. Es una orden.
+perro: ¿Yo qué?
+caballo: La bóveda está abierta. Solo cinco sabíamos el camino. Cuatro estaban conmigo.
+[camara cara perro]
+perro: ...
+caballo(grita): ¡Mi hermana estuvo dormida un año en esa tinta! ¡UN AÑO!
+perro: ¡Y mis chamacos iban a dormir en la calle!
+[camara dos]
+caballo: Me lo hubieras dicho.
+perro: ¿Para qué? Nadie abre, flaca. Nunca abre nadie.
+[ataca caballo perro hk]
+[camara cara caballo]
+caballo: ¡YO HABRÍA ABIERTO!
+--- caballo: perro calle furia
+[lugar calle noche lluvia]
+[musica tristeza]
+[pon caballo -0.8]
+[pon perro 0.9 herido]
+[cae perro]
+perro: Ya. No me levantes. Aquí estoy bien.
+[camara cara perro]
+perro(triste): Abrí las siete puertas, ¿sabes? Hace rato. Están vacías. No hay nadie adentro de ninguna.
+[camara cara caballo]
+> Tatti pudo irse. Era la más rápida de todos.
+[levanta perro]
+caballo(serio): Levántate. Vamos a arreglarlo. Y no te estoy preguntando.
+perro: ¿Por qué?
+caballo(pena): Porque yo una vez mentí en público y no me quedé a decirlo. Tú sí te quedaste.
+
+=== El ritmo equivocado | El pasillo de los faroles
+[motivo "Ese no es Marc. El de verdad lleva nueve días perdido y nadie más se dio cuenta." "La sombra ya tiene lo que quería. Nada más le estorba un viejo que sabe contar tazas."]
+[lugar pasillo tinta]
+[musica tension]
+[pon panda -1]
+[pon mono 1.1]
+[camara dos]
+panda(picaro): Marc, muchacho. ¿Quieres té?
+mono(alegre): ¡Claro que sí, abuelo!
+[objeto te "La taza se quedó llena."]
+panda: Llevas tres días sin tomártelo.
+[quita]
+mono: Es que está caliente.
+panda: Tú soplas. Haces ruido con todo. Desde el barco aplaudes a tiempo.
+[silencio]
+[camara cara mono]
+mono: ¿Y eso qué tiene?
+[camara cara panda]
+panda(serio): Que Marc no ha aplaudido a tiempo en su vida.
+[tiembla]
+[musica traicion]
+[camara bajo mono]
+[aura mono]
+mono: Qué lástima, abuelo. Me caía bien.
+[camara lejos]
+> El farol más cercano se apagó. Luego el siguiente. Luego todos.
+panda(grita): ¿DÓNDE ESTÁ EL MUCHACHO?
+mono(rie): Durmiendo. Tiene un ritmo precioso. Lo oigo desde aquí: pum, pum... pausa.
+--- panda: mono~ pasillo luz:tinta furia
+[lugar pasillo tinta]
+[musica tension]
+[pon panda 0 herido]
+> La sombra se fue entre las tablas, con el Pergamino bajo el brazo.
+[entra gato -1.6]
+[entra tigre 1.6]
+gato: ¿Qué pasó?
+panda: Hay que contar otra vez a los amigos.
+tigre: ¿Desde cuándo no era él?
+[camara cara gato]
+gato: En Bahía le dije que su sombra caminaba un paso atrás.
+gato(triste): Lo vi. Y me fui.
+
+=== Lo que ofrece la tinta | La bóveda
+[motivo "Le ofrecieron oír la voz de su hermana. Sabe que es mentira y no puede soltar el pincel." "Lucy se quedó una vez viendo cómo un amigo se perdía. No piensa quedarse viendo otra vez."]
+[lugar boveda tinta]
+[musica abismo]
+[viaja cuervo boveda]
+[pon cuervo -0.6]
+[camara lejos]
+> Mil años de técnicas, enrolladas hasta el techo. En el centro, una sola hoja en blanco.
+[pon eco=mono 1.4 sombra "La sombra de Marc"]
+eco: Escribe un nombre y te devuelvo otro. Es justo. Ya sabes cómo funciona.
+cuervo: ¿Cualquiera?
+eco: Mali. Diecinueve años tendría. ¿Quieres oír su voz?
+[silencio]
+@Voz de Mali: ¿Kla? ¿Ya es hora de cenar?
+[camara cara cuervo]
+cuervo(triste): ...
+eco: Solo falta con qué pagarla.
+[entra gato -2.6]
+[camara dos]
+eco: Mira. Qué puntual.
+gato: Kure. No es ella.
+[camara cara cuervo]
+cuervo: Lo sé.
+gato: Entonces suelta el pincel.
+cuervo: Lo sé, y de todos modos tengo muchas ganas de cenar.
+[musica traicion]
+[ataca cuervo gato fhk]
+cuervo(grita): ¡Quítate, Lucy!
+--- cuervo: gato boveda furia
+[lugar boveda tinta]
+[musica tristeza]
+[pon cuervo 0.4]
+[pon gato -0.8 herido]
+[cae gato]
+[camara cara cuervo]
+> Tenía el pincel en la mano y el nombre de Lucy en la punta. Se le cayeron los lentes. Los recogió él.
+cuervo: ...
+[levanta gato]
+cuervo: Toma. Se te cayeron.
+[camara cara gato]
+gato: ¿No vas a escribir?
+cuervo: Sí.
+[objeto pergamino "Escribió: «Kure. Perdió la cena. Lavó los platos»."]
+> Era su propio nombre. La tinta no supo cómo cobrarse eso.
+[quita]
+[tiembla]
+[destello]
+[entra rana 2]
+[camara dos]
+[musica tension]
+rana(pena): Perdón. Perdón que interrumpa. ¿Dijeron Mali?
+cuervo(sorpresa): ¿Qué?
+rana: Hace diez años el río nos trajo una niña. Con una cinta roja. No se acordaba de nada, solo de que tenía que lavar los platos.
+[silencio]
+[camara cara cuervo]
+rana: Es la mejor amiga de mi hermana. Ya tiene diecinueve. Come muchísimo.
+[musica esperanza]
+> Kure se sentó en el suelo. No se cayó. Se sentó.
+[titulo "Eran cinco cintas. Una estaba viva."]
+
+=== Hasta que aguante la espalda | La compuerta
+[motivo "El pasador de la compuerta está del otro lado, y a los que la detienen se les están acabando las fuerzas." "La tinta copió a los dos que aguantan la puerta. Si pasan, se ahogan los dos pueblos."]
+[lugar compuerta noche lluvia]
+[musica abismo]
+[pon rana -1.6]
+[pon oso 1.4]
+[pon ajolote 0]
+[camara lejos]
+> La sombra rompió el sello por dentro. La compuerta empezó a doblarse como una hoja.
+rana: ¡No la abran! ¡Todavía hay gente río abajo!
+oso: ¿Cuánto?
+rana: ¡Una hora!
+[camara bajo oso]
+oso(serio): Bueno.
+> Puso la espalda. Neil puso las manos. Por un momento, la puerta tuvo más miedo que ellos.
+[camara cara ajolote]
+ajolote: Falta el pasador. Está del otro lado, debajo del agua. Yo voy.
+oso: No.
+ajolote: ¿Cómo que no?
+[camara cara oso]
+[musica tristeza]
+oso(triste): Si no regresas, ¿a quién le escribo?
+[silencio]
+[camara cara ajolote]
+ajolote(sorpresa): ...¿Pino?
+oso(pena): Sí.
+ajolote: ¿Ciento doce?
+oso: Ciento trece. Traigo una en la bolsa. Se mojó.
+[objeto carta "«Querida Bruna.» Y ya no decía nada más."]
+[camara cara ajolote]
+[silencio]
+ajolote(llora): Esta no es para mí, compadre.
+oso(llora): No.
+[quita]
+[camara dos]
+[gag disco]
+rana(grita): ¡QUÉ BONITO! ¡PESA MUCHO!
+[signo rana alma]
+ajolote(grita): ¡Aguántame la puerta, grandote! ¡Que esa carta la entregas tú, en la mano, y yo voy a ver que lo hagas!
+[salta ajolote 4.5]
+--- ajolote: oso~+rana~ compuerta luz:tinta
+[lugar compuerta amanecer lluvia]
+[musica alianza]
+[pon rana -1.6 herido]
+[pon oso 1.2 herido]
+[camara cara rana]
+rana: Ya cerró. Ya cerró. Suéltala, Adán.
+oso: No.
+rana: Ya puso el pasador.
+oso: Todavía no sale.
+[silencio]
+[camara lejos]
+[entra ajolote 0]
+[camara dos]
+ajolote: Perdí un brazo. No pongas esa cara. Es el que siempre pierdo.
+[camara cara oso]
+> Adán la abrazó. Por primera vez midió cuánto apretaba.
+oso(miedo): ¿Te dolió?
+ajolote(sorpresa): Nadita.
+[silencio]
+ajolote(amor): ¿Ya ves, compadre? Ya sabes. Ya vete a tu casa.
+
+=== El plan del viejo | El fondo
+[motivo "Su amigo quiere encerrarse solo en el fondo del mar para siempre. Otra vez sin avisar." "Maestro Andre cree que cargar solo con la culpa es lo mismo que repararla."]
+[lugar abismo noche]
+[musica tension]
+[pon pulpo 1]
+[entra panda -1.2]
+panda: Lo sabía desde el principio.
+pulpo: ¿Qué cosa?
+panda: Que uno de nosotros no era uno de nosotros. Por eso nos juntó a todos. Quería que la sombra robara el Pergamino.
+[camara cara pulpo]
+[silencio]
+pulpo: Las sombras van detrás del Pergamino. El Pergamino viene conmigo. Yo me siento en el fondo, cierro la puerta por dentro, y se acabó.
+[camara cara panda]
+[musica traicion]
+panda: ¿Y a nosotros cuándo pensaba avisarnos?
+pulpo(pena): Dejé una nota.
+[gag grillos]
+panda(grita): ¡TREINTA AÑOS LE ESCRIBÍ Y USTED ME DEJA UNA NOTA!
+[tiembla]
+[camara dos]
+pulpo: Es lo único que sé hacer bien, amigo. Guardar cosas. Déjame guardar esta.
+panda: No.
+pulpo: Es mi culpa.
+panda: La mitad.
+[ataca pulpo panda hp bloquea]
+pulpo(triste): Quítate, por favor.
+[camara bajo panda]
+panda(picaro): Oblígueme.
+--- panda: pulpo abismo resiste
+[lugar abismo noche]
+[musica tristeza]
+[pon panda -0.8 herido]
+[pon pulpo 0.8 herido]
+pulpo(harto): Estás más gordo. Antes te movía.
+[signo panda vena]
+panda: Es que ahora me estoy agarrando de alguien.
+[camara cara pulpo]
+> Un brazo. Luego otro. Pam Pam había tenido mucho cuidado de tomarle los ocho.
+pulpo: ¿Qué hacemos?
+panda: Lo que nunca hicimos. Pedir ayuda.
+
+=== Pum, pum, pausa | El barco
+[motivo "Nueve días le robaron. Y lo que más le ardió: que su sombra se los pasó trabajando." "La sombra hizo de Marc mejor que Marc. Quiere quedarse con el puesto."]
+[lugar barco tinta]
+[musica bosque]
+> Adentro de una burbuja negra, Marc llevaba nueve días soñando con el mismo tambor.
+[pon mono -0.6 herido]
+[cae mono]
+[camara cara mono]
+@El abuelo: El primer golpe avisa.
+[levanta mono]
+mono: El segundo miente.
+@El abuelo: ¿Y el tercero, chamaco?
+[musica roda]
+[destello]
+[camara bajo mono]
+mono(grita): ¡EL TERCERO ES MÍO!
+[pon eco=mono 1.4 sombra "La sombra de Marc"]
+[camara dos]
+eco: Yo lo hice mejor que tú. Nadie notó la diferencia.
+mono: El abuelo Pam Pam la notó.
+eco: Tardó nueve días.
+[camara cara mono]
+mono: ...Sí. Eso me dolió.
+mono(rie): ¡Pero qué chistoso! ¡Te tuviste que tomar en serio NUEVE DÍAS!
+[ataca mono eco sp3 cae]
+[salta mono 0.6]
+--- mono: mono~ barco contrarreloj
+[lugar barco amanecer]
+[musica alianza]
+[pon mono 0 herido]
+[pon gato -1.4]
+[pon perro 1.4]
+[pon panda 2.6]
+[camara cara gato]
+gato: ¿Eres tú?
+[camara cara mono]
+mono(alegre): ¿Traen comida?
+[gag redoble]
+perro(harto): Es él.
+[camara dos]
+gato: Te vi la sombra en Bahía y no dije nada. Perdóname.
+mono: Ojo rayado, yo la traía pegada y tampoco la vi.
+[camara cara panda]
+panda(duda): ¿Té?
+[hace mono taunt]
+> Sopló tan fuerte que apagó la vela. Los cuatro respiraron.
+
+=== Una sola alianza | La casa de la marea
+[motivo "Mil años de técnicas sin nadie adentro. Es la última oportunidad de pararlo antes de que llegue al mar." "Es todo lo que el Pergamino guardó. No sabe qué quiere. Nada más sabe agarrar."]
+[lugar club noche lluvia]
+[musica tristeza]
+[pon gato 0]
+[pon cuervo -1.4]
+[pon caballo 1.4]
+[pon perro 2.6]
+[camara lejos]
+> Pasaron la noche en el club. Dos bandos, dos esquinas, un solo techo con goteras.
+caballo(harto): Los de aquel lado querían usarlo. Los de este, romperlo. Y yo mandando a todos, como si supiera.
+cuervo: Y ninguno de los dos lados cuidó la puerta.
+[camara cara gato]
+> En la pared, el círculo de las astas. Lucy lo empujó con un dedo.
+gato: Quieto, tiene un lado blanco y un lado negro. Yo podría pelear toda la vida por el mío.
+[camara dos]
+perro: ¿Y girando?
+gato: Gris. No gana ninguno. Pero ya no se le ve la orilla por donde partirlo.
+[camara cara cuervo]
+cuervo: ...No me gusta el gris.
+gato: A nadie. Por eso cuesta.
+[camara dos]
+[musica alianza]
+caballo(serio): Entonces mañana. Los dos lados. La misma puerta. ¿Está bien? ...Lo estoy preguntando.
+[titulo "Los que rompen y los que guardan"]
+[lugar tatami tinta lluvia]
+[musica tension]
+[pon gato 0]
+[pon cuervo -1.2]
+[pon perro 1.2]
+[pon caballo -2.4]
+[pon rana 2.4]
+[camara lejos]
+> Al volver, el tatami estaba mojado. En el centro flotaba el Pergamino, abierto, escribiéndose solo.
+perro: Yo lo perdí. Yo voy primero.
+caballo: Vas a mi lado.
+cuervo: Y yo atrás. Alguien tiene que ver la espalda.
+rana(orgullo): Yo soy la espalda.
+[camara cara gato]
+gato: Ayer éramos dos bandos.
+[camara dos]
+cuervo: Ayer creía que solo se podía recuperar algo quitándoselo a otro.
+[tiembla]
+[musica ultima]
+[pon eco=pulpo 4 sombra grande "Lo que el Pergamino guardó"]
+[camara bajo eco]
+eco: MIL AÑOS. MIL TÉCNICAS. NI UNA SOLA GRACIA.
+[camara cara gato]
+> Lucy se quitó los lentes. Los limpió. Se los volvió a poner.
+gato: Ya te vi.
+--- gato: cuervo~+pulpo~ tatami luz:tinta furia +1
+[lugar tatami amanecer lluvia]
+[musica alianza]
+[pon gato 0 herido]
+[pon cuervo -1.2 herido]
+[pon perro 1.2 herido]
+[objeto hoja "El Pergamino se quedó sin letras."]
+perro(sorpresa): ¿Ya? ¿Ganamos?
+cuervo: Está en blanco.
+gato: Entonces la tinta se fue a otra parte.
+[quita]
+[silencio]
+[camara cara gato]
+> Muy lejos, debajo del agua, algo con once caras abrió veintidós ojos.
+
+=== FIN | La marea sube
+[lugar muelle noche lluvia]
+[musica tristeza]
+[pon cuervo -0.8]
+[pon rana 1.6]
+[camara lejos]
+rana: Llega en el bote de las siete. Ume le explicó todo. O casi todo.
+[camara cara cuervo]
+cuervo(miedo): ¿Y si no se acuerda de mí?
+rana: Te presentas.
+[musica esperanza]
+[camara lejos]
+@Mali: ¿Tú eres el que lava?
+[silencio]
+[camara cara cuervo]
+cuervo(triste): ...Sí. Me toca a mí.
+@Mali(alegre): Qué bueno. Porque yo traigo un hambre.
+> En el muelle, por primera vez en diez años, alguien contó cinco nombres y una voz contestó «presente».
+[negro]
+[lugar abismo tinta]
+[musica abismo]
+[camara lejos]
+[pon eco=gato 0 sombra grande "La Marea"]
+eco: Presente.
+[tiembla]
+eco: Presente. Presente. Presente.
+[titulo "Continúa en: La Marea Negra"]

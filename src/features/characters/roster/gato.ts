@@ -1,0 +1,97 @@
+import * as T from '../../animation/techniques';
+import { BF, DD, FF, HK, HP, LK, LP, QCB, QCB2, QCF, QCF2, buildCombos, buildMoves, down } from '../moveFactory';
+import type { Character } from '../types';
+
+export const gato: Character = {
+  id: 'gato', name: 'Lucy', style: 'Taekwondo',
+  motto: 'El equilibrio se siente, no se mira.',
+  stats: { health: 950, walkSpeed: 0.05, dashSpeed: 0.17, guardRecovery: 0.16, power: 0.99 },
+  palette: { primary: '#3b3f8f', secondary: '#f4f4f4', aura: '#ff3a5c' },
+  moves: buildMoves({
+    normals: {
+      lp: ['Momtong Jirugi', T.cross(0.84, -0.06), { startup: 6 }],
+      hp: ['Sonnal: Filo de Mano', T.cross(0.84, 0.12)],
+      lk: ['Ap Chagi', T.frontKick(1.02, 0.9), { startup: 7 }],
+      hk: ['Dollyo Chagi Alta', T.highKick(1.06, 1.55), { startup: 11 }],
+      fhp: ['Martillo Yunmek', T.hammer()],
+      bhp: ['Dwit Jumok Giratorio', T.backfist()],
+      fhk: ['Naeryo Chagi', T.axeKick(0.9), { level: 'overhead' }],
+      bhk: ['Dwi Chagi', T.backKick(1.16, 1.05), { startup: 12 }],
+      dlp: ['Batangson Bajo', T.lowPunch(0.74)],
+      dhp: ['Patada al Cielo', T.axeKick(0.72)],
+      dlk: ['Yop Chagi Bajo', T.crouchKick(1.0)],
+      dhk: ['Barrida Lunar', T.sweep(1.08)],
+    },
+    aerials: { ap: ['Garra Descendente', T.airPunch()], ak: ['Patada Voladora', T.airKick(1.1, 0.66), { damage: 80 }] },
+    throws: { 'throw-f': ['Agarre y Hachazo', T.grabForward()], 'throw-b': ['Volteo de Luna', T.grabBack()] },
+    enders: [
+      ['Bandal Doble', T.flurry({ x: 1.0, y: 1.3, w: 0.8, h: 1, rot: 0 }), { hits: 2, active: 12, damage: 110 }],
+      ['Huracán 540', T.spinKick(1.14, 1.5)],
+      ['Salto del Equilibrio', T.flyingSideKick(), { drive: [0.04, 0] }],
+    ],
+    specials: [
+      { name: 'Media Luna Ígnea', technique: T.throwWave(), motion: QCF('HK'), shortcut: 'N', effect: { kind: 'proyectil', projectile: 'media-luna', speed: 0.13 }, frames: [15, 4, 24], damage: 90 },
+      { name: 'Ciclón Navaja', technique: T.cycloneKick(3), motion: QCB('HK'), shortcut: 'B', effect: { kind: 'golpe' }, frames: [12, 30, 18], damage: 135, tuning: { hits: 3, drive: [0.075, 0] } },
+      { name: 'Vuelo Rasante', technique: T.flyingSideKick(), motion: FF('HK'), shortcut: 'F', effect: { kind: 'golpe' }, frames: [13, 12, 22], damage: 120, tuning: { drive: [0.15, 0], push: [0.17, 0.1] } },
+      { name: 'Voltereta Solar', technique: T.flipKick(), motion: DD('HK'), shortcut: 'D', effect: { kind: 'golpe' }, frames: [6, 12, 32], damage: 125, tuning: { push: [0.03, 0.27] } },
+      { name: 'Escalera Narabam', technique: T.flurry({ x: 1.0, y: 1.05, w: 0.8, h: 1.2, rot: 0 }), motion: BF('LK'), shortcut: 'DF', effect: { kind: 'golpe' }, frames: [12, 34, 22], damage: 148, tuning: { hits: 4, drive: [0.03, 0] } },
+      { name: 'VIPER: Mordida de Cobra', technique: T.grabForward(), motion: QCB('LP'), shortcut: 'DB', effect: { kind: 'agarre' }, frames: [9, 40, 24], damage: 150 },
+    ],
+    super: { name: 'Ciclón de Mil Cortes', motion: QCF2('HK'), technique: T.cycloneKick(6), hits: 7 },
+    ultimate: { name: 'Equilibrio Absoluto', tagline: 'Mil patadas. Una sola mirada.', technique: T.spinKick(1.1, 1.4), hits: 6 },
+    hidden: {
+      name: 'El Ojo que Todo lo Ve', tagline: 'Ahora sí te miro.', hint: 'Abajo y atrás, dos veces. Cierra con una patada.', motion: QCB2('HK'), technique: T.flyingSideKick(), duration: 326,
+      steps: [
+        { at: 0, attacker: 'gaze', victim: 'dizzy', victimTo: [1.9, 0], camera: 'rostro', caption: 'EL OJO QUE TODO LO VE' },
+        { at: 46, attacker: 'sp3', attackerTo: [0.9, 0], victim: 'hit-high', blood: 35, shake: 0.5, camera: 'cerca', victimTo: [1.0, 0.1] },
+        { at: 74, attacker: 'end2', victim: 'hit-mid', blood: 35, shake: 0.6, xray: true, camera: 'victima' },
+        { at: 104, attacker: 'sp4', victim: 'launched', victimTo: [0.9, 1.7], blood: 45, shake: 0.7, camera: 'bajo' },
+        { at: 146, attacker: 'super', attackerTo: [0.9, 1.1], victim: 'launched', victimTo: [0.9, 0.7], blood: 45, shake: 0.7, camera: 'orbita' },
+        { at: 190, attacker: 'fat1', attackerTo: [0.4, 0.3], victim: 'held', victimTo: [1.5, 0.7], camera: 'normal' },
+        { at: 212, victim: 'hit-high', blood: 50, shake: 0.8, camera: 'cerca' },
+        { at: 248, victim: 'launched', victimTo: [1.4, 1.0], blood: 60, shake: 0.9, camera: 'orbita' },
+        { at: 274, victim: 'whirl', victimTo: [3.0, 0.6], blood: 110, shake: 1.6, xray: true, camera: 'normal' },
+      ],
+    },
+  }),
+  combos: buildCombos([
+    { name: 'Ráfaga del Dojang', inputs: [LP, HP], moveIds: ['lp', 'hp'] },
+    { name: 'Escalera de Patadas', inputs: [LK, LK, HK], moveIds: ['lk', 'hk', 'end1'] },
+    { name: 'Tornado Rojo', inputs: [LP, LK, HK], moveIds: ['lp', 'lk', 'end2'] },
+    { name: 'Órbita Completa', inputs: [LP, HP, LK, HK], moveIds: ['lp', 'hp', 'bhk', 'end3'] },
+    { name: 'Luna Baja', inputs: [down('LK'), HK], moveIds: ['dlk', 'end2'] },
+  ]),
+  fatalities: [
+    {
+      id: 'fatal1', name: 'Patada Estrella', description: 'Se acomoda los lentes, rompe la rodilla y despega: dos vueltas de dragón y una patada estrella directa al cuello.',
+      command: [['D'], ['F'], ['D'], ['HK']], duration: 404,
+      steps: [
+        { at: 0, attacker: 'lentes', victim: 'dizzy', victimTo: [1.3, 0], camera: 'rostro', caption: 'PATADA ESTRELLA' },
+        { at: 72, attacker: 'lk', attackerTo: [0.12, 0], victim: 'hit-belly', victimTo: [1.35, 0], blood: 26, shake: 0.5, camera: 'cerca' },
+        { at: 96, attacker: 'dhk', victim: 'hit-leg', victimTo: [1.3, 0], blood: 45, shake: 0.8, xray: true, camera: 'victima', slow: 0.6 },
+        { at: 130, attacker: 'charge', attackerTo: [0, 0], victim: 'kneel', victimTo: [1.35, 0], camera: 'bajo', caption: 'GIRO DEL DRAGÓN', slow: 1 },
+        { at: 152, attacker: 'fat1', attackerTo: [0.2, 0], camera: 'normal' },
+        { at: 173, victim: 'hit-high', victimTo: [1.3, 0.05], blood: 60, shake: 0.9, camera: 'cerca' },
+        { at: 208, victim: 'launched', victimTo: [1.25, 0.42], blood: 70, shake: 1, camera: 'orbita' },
+        { at: 237, victim: 'hit-high', victimTo: [1.25, 0.4], blood: 60, shake: 1.3, xray: true, camera: 'victima', slow: 0.35 },
+        { at: 247, victim: 'headless', victimTo: [1.55, 0], sever: ['cabeza'], blood: 240, shake: 1.7, camera: 'normal', caption: '¡KIAP!', slow: 0.55 },
+        { at: 276, attacker: 'crouch', attackerTo: [0.2, 0], camera: 'bajo', slow: 1 },
+        { at: 306, attacker: 'lentes', camera: 'cerca' },
+      ],
+    },
+    {
+      id: 'fatal2', name: 'Mil Lunas Rojas', description: 'Tornado de patadas que eleva al rival y un hacha final que abre un cráter.',
+      command: [['F'], ['F'], ['B'], ['LK']], duration: 340,
+      steps: [
+        { at: 0, attacker: 'run', attackerTo: [0.7, 0], victim: 'dizzy', victimTo: [1.0, 0], camera: 'normal', caption: 'MIL LUNAS ROJAS' },
+        { at: 24, attacker: 'sp2', victim: 'hit-high', blood: 30, shake: 0.4, camera: 'cerca', victimTo: [0.9, 0.3] },
+        { at: 80, attacker: 'end1', victim: 'launched', blood: 60, sever: ['antebrazo-b'], shake: 0.5, victimTo: [0.8, 0.8], xray: true },
+        { at: 120, attacker: 'end2', victim: 'launched', blood: 50, shake: 0.6, victimTo: [0.8, 1.5], camera: 'bajo' },
+        { at: 165, attacker: 'sp4', victim: 'launched', blood: 70, sever: ['muslo-a'], victimTo: [0.8, 2.3], camera: 'orbita' },
+        { at: 215, attacker: 'fat2', victim: 'folded', victimTo: [0.85, 0.1], camera: 'normal' },
+        { at: 238, victim: 'down', victimTo: [0.85, -0.12], prop: 'crater', sever: ['cabeza'], blood: 240, shake: 1.4, camera: 'cenital' },
+        { at: 285, attacker: 'victory', victim: 'down', victimTo: [0.85, -0.12], camera: 'lejos' },
+      ],
+    },
+  ],
+};

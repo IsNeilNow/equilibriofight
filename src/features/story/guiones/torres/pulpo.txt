@@ -1,0 +1,97 @@
+=== 5 | El consultorio del mar | tope:oso | ¿Quién escucha al que escucha?
+[lugar tatami noche burbujas]
+[musica tatami]
+[pon pulpo 0]
+[camara lejos]
+> Soñó con una sala de espera de cinco pisos. Un cangrejo repartía fichas.
+@El cangrejo(harto): Ficha uno. ¿Motivo de la consulta?
+pulpo(serio): Yo no soy paciente. Yo soy el que atiende.
+@El cangrejo: Ajá. ¿Y desde cuándo piensa eso?
+[silencio]
+[camara cara pulpo]
+pulpo(sorpresa): ...Interesante.
+--- cima
+[lugar palestra noche nieve]
+[pon pulpo -1.2]
+[pon oso 1.2]
+[camara dos]
+oso(alegre): Hola. Soy su doctor.
+pulpo(duda): ¿Tú? ¿Y cuál es tu método?
+[camara cara oso]
+oso(amor): Me quedo.
+[silencio]
+[camara cara pulpo]
+pulpo(miedo): Eso no está en los libros.
+--- final
+[lugar tatami amanecer]
+[musica recuerdo]
+[pon pulpo 0]
+[camara cerca pulpo]
+> La consulta duró toda la noche. El oso no dijo nada. Roncó dos veces.
+> Al despertar escribió: «Paciente mejoró notablemente. Causa: desconocida. Recomendación: repetir».
+=== 9 | La pregunta que faltaba | tope:caballo | ¿Qué no te atreves a preguntar?
+[lugar abismo dia burbujas]
+[musica recuerdo]
+[pon pulpo 0]
+[camara cara pulpo]
+> En cada piso había una puerta, y en cada puerta una pregunta. Él se las sabía todas.
+pulpo(orgullo): «¿Por qué se ríe la gente?» Para no llorar. «¿Por qué llora?» Para poder reírse. Siguiente.
+> Subió ocho pisos sin detenerse. La novena puerta estaba en blanco.
+pulpo(duda): Aquí falta la pregunta.
+@La puerta: No. Aquí faltas tú.
+--- cima
+[lugar estepa atardecer polvo]
+[pon pulpo -1.2]
+[pon caballo 1.2]
+[camara dos]
+caballo(harto): Maestro, lleva una hora parado viéndome. ¿Qué quiere?
+pulpo(pena): ¿Te caigo bien?
+[gag grillos]
+[camara cara caballo]
+caballo(sorpresa): ¿ESO era?
+pulpo(pena): Llevaba mil años con la duda.
+--- final
+[lugar tatami amanecer]
+[musica esperanza]
+[pon pulpo 0]
+[camara lejos]
+> Despertó de muy buen humor. Se lo preguntó al cangrejo.
+@El cangrejo(harto): La verdad, a ratos.
+[camara cara pulpo]
+pulpo(alegre): Excelente. Es muchísimo más de lo que calculé.
+=== 11 | La isla que sí llegó | tope:panda | ¿Qué harías si hubieras llegado a tiempo?
+[lugar tatami recuerdo burbujas]
+[musica tension]
+[pon pulpo 0]
+[camara lejos]
+> En este sueño llegó temprano. La isla estaba ahí. Los cuarenta maestros estaban cenando.
+@Un maestro de la isla(alegre): ¡Andre! ¡Qué viejo estás! ¡Siéntate!
+[camara cara pulpo]
+pulpo(miedo): Hay que irnos. Viene una ola.
+@Un maestro de la isla(calma): Ya sabemos, muchacho. ¿Quieres sopa?
+[silencio]
+> Subió once pisos buscando a uno, a uno solo, que quisiera irse con él.
+--- cima
+[lugar abismo tinta]
+[musica acabalo]
+[pon pulpo -1.2]
+[pon eco=pulpo 1.2 sombra "El que llega siempre tarde"]
+[camara dos]
+eco: Si corremos, esta vez sí.
+pulpo: Llevamos mil años corriendo.
+eco(llora): ¡Pero esta vez sí!
+[camara cara pulpo]
+[silencio]
+pulpo(amor): Ven acá. Esta vez vamos a cenar con ellos.
+--- final
+[lugar tatami amanecer]
+[musica recuerdo]
+[pon pulpo 0]
+[camara cerca pulpo]
+> Se sentó. Le sirvieron sopa. Estaba un poco salada. Le habían guardado su lugar.
+> No se acuerda de la ola. Se acuerda de la sopa.
+[silencio]
+[camara cara pulpo]
+pulpo(calma): Le faltaba limón.
+[sonido desbloquea]
+> Fue la primera mañana en mil años que no revisó la hora.

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-single/
+*.log
+*.zip
+.env
+.env.*
+.DS_Store
+.vscode/
+__pycache__/
+
+# Temporales de los guiones de arte
+scripts/arte/luchadores/*.so
+scripts/arte/luchadores/juego/
+
+# Se sacan solas de public/arte/imagenes.js y public/arte/fondos (scripts/imagenes.mjs): subirlas sería llevarlas dos veces
+src/assets/**/*.webp

@@ -1,0 +1,38 @@
+/* La sentencia. La oscuridad detrás de los dos y el acercamiento van dentro del dibujo (así no pierden nitidez); aquí, lo que va encima. */
+.sentencia { position: absolute; inset: 0; pointer-events: none; overflow: hidden; }
+.sentencia__sombra { position: absolute; inset: 0; background: radial-gradient(ellipse 74% 82% at 50% 52%, transparent 58%, rgba(5, 3, 8, .62) 88%, rgba(5, 3, 8, .9)); animation: sentencia-llega .7s ease-out backwards; }
+.sentencia__destello { position: absolute; inset: 0; opacity: 0; background: #fff; animation: sentencia-destello .1s linear; }
+@keyframes sentencia-llega { from { opacity: 0; } }
+@keyframes sentencia-destello { 0% { opacity: .72; background: #fff; } 40% { opacity: .5; background: #ff3b34; } 100% { opacity: 0; background: #c4000c; } }
+
+/* Cada golpe sacude el cuadro. Dos nombres para lo mismo: al alternarlos, la sacudida vuelve a empezar. */
+.fight__canvas[data-sacude='a'] { animation: sacude-a .26s linear; } .fight__canvas[data-sacude='b'] { animation: sacude-b .26s linear; }
+.fight__canvas[data-sacude='A'] { animation: sacudon-a .42s linear; } .fight__canvas[data-sacude='B'] { animation: sacudon-b .42s linear; }
+@keyframes sacude-a { 0%, 100% { transform: none; } 18% { transform: translate(-.45vw, .5vh) scale(1.02); } 42% { transform: translate(.4vw, -.4vh) scale(1.02); } 70% { transform: translate(-.2vw, .2vh) scale(1.015); } }
+@keyframes sacude-b { 0%, 100% { transform: none; } 18% { transform: translate(.45vw, .5vh) scale(1.02); } 42% { transform: translate(-.4vw, -.4vh) scale(1.02); } 70% { transform: translate(.2vw, .2vh) scale(1.015); } }
+@keyframes sacudon-a { 0%, 100% { transform: none; } 10% { transform: translate(-1.1vw, 1.2vh) rotate(-.35deg) scale(1.045); } 26% { transform: translate(1vw, -1vh) rotate(.3deg) scale(1.045); } 44% { transform: translate(-.7vw, .7vh) rotate(-.18deg) scale(1.035); } 66% { transform: translate(.4vw, -.3vh) scale(1.02); } 84% { transform: translate(-.15vw, .15vh) scale(1.01); } }
+@keyframes sacudon-b { 0%, 100% { transform: none; } 10% { transform: translate(1.1vw, 1.2vh) rotate(.35deg) scale(1.045); } 26% { transform: translate(-1vw, -1vh) rotate(-.3deg) scale(1.045); } 44% { transform: translate(.7vw, .7vh) rotate(.18deg) scale(1.035); } 66% { transform: translate(-.4vw, -.3vh) scale(1.02); } 84% { transform: translate(.15vw, .15vh) scale(1.01); } }
+
+/* Cómo se llama el remate: del lado de quien lo hace, sobre la franja de abajo. */
+.sentencia__nombre { position: absolute; bottom: 12vh; display: flex; align-items: flex-end; gap: 1.4vw; }
+.sentencia[data-lado='izq'] .sentencia__nombre { left: 3vw; } .sentencia[data-lado='der'] .sentencia__nombre { right: 3vw; flex-direction: row-reverse; }
+.sentencia__nombre .arte { --tinte: var(--hueso); display: block; width: 13vh; height: 30vh; filter: drop-shadow(2px 2px 0 var(--tinta-c)) drop-shadow(-2px -2px 0 var(--tinta-c)) drop-shadow(3px 4px 0 var(--tinta-c)); animation: han .34s cubic-bezier(.2, 1.2, .4, 1) .1s backwards; }
+.sentencia__nombre .arte[data-upright='false'] { width: 30vh; height: 15vh; }
+.sentencia__nombre p { position: relative; isolation: isolate; padding: .16em .9em .2em .5em; white-space: nowrap; font: 400 min(calc(74vw / var(--letras)), 8.5vh)/1.1 var(--pincel); color: #fff1d8; text-shadow: .035em .05em 0 #c80f1a, .07em .1em 0 #14060a; }
+.sentencia__nombre p::before { content: ''; position: absolute; inset: 0; z-index: -1; background: var(--tinta-c); mask: var(--brochazo-a) center / 100% 100% no-repeat; animation: barre .22s cubic-bezier(.3, .1, .2, 1) backwards; }
+.sentencia[data-lado='der'] .sentencia__nombre p { padding: .16em .5em .2em .9em; } .sentencia[data-lado='der'] .sentencia__nombre p::before { scale: -1 1; }
+
+/* El fallo: cae la palabra y se estampa el sello. 판결 es «sentencia» en coreano. */
+.sentencia__fallo { position: absolute; left: 50%; bottom: 10.5vh; translate: -50% 0; display: grid; justify-items: center; font-size: min(12.2vw, 23vh); animation: sentencia-golpea .34s cubic-bezier(.2, .9, .3, 1) .16s backwards; }
+.sentencia__fallo strong { position: relative; isolation: isolate; padding: .12em 1.02em .17em .52em; white-space: nowrap; font: 400 1em/1 var(--pincel); color: #fff1d8; text-shadow: .03em .045em 0 #d3121e, .06em .085em 0 #3c0207, .085em .12em 0 #14060a; }
+.sentencia__fallo strong::before, .sentencia__fallo strong::after { content: ''; position: absolute; inset: 0; mask: var(--brochazo-b) center / 100% 100% no-repeat; animation: barre .24s cubic-bezier(.3, .1, .2, 1) backwards; }
+.sentencia__fallo strong::before { z-index: -1; background: linear-gradient(#b20d18, #6e0209 78%); }
+.sentencia__fallo strong::after { z-index: -2; inset: -.05em -.12em -.08em -.1em; background: var(--tinta-c); mask-image: var(--brochazo-a); }
+.sentencia__fallo img { position: absolute; right: -.02em; top: -.1em; height: 1.36em; rotate: 5deg; filter: drop-shadow(.03em .04em 0 rgba(10, 4, 8, .7)); animation: sella .22s cubic-bezier(.5, 0, .9, .6) .62s backwards; }
+.sentencia__fallo strong b { color: var(--oro); }
+.sentencia__fallo p { margin-top: -.1em; font: 400 .2em/1.2 var(--titulo); color: var(--crema); text-shadow: var(--contorno); } .sentencia__fallo p b { font-weight: 400; color: var(--oro); }
+@keyframes sentencia-golpea { 0% { transform: scale(1.5); } 60% { transform: scale(.97); } 100% { transform: none; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .sentencia *, .sentencia *::before, .sentencia *::after, .fight__canvas[data-sacude] { animation: none !important; }
+}

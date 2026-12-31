@@ -1,0 +1,30 @@
+/* Pantallas de carga. Todo lo que se mueve usa solo `transform` y `opacity`: gira parejo aunque el juego esté ocupado cargando. */
+.carga { display: grid; justify-items: center; align-content: center; color: var(--crema); text-align: center; }
+.carga__aro { --lado: 100%; position: relative; width: var(--lado); aspect-ratio: 1; }
+/* El trazo se descubre dando la vuelta desde donde el pincel tocó el papel. */
+.carga__trazo { position: absolute; inset: 0; mask: conic-gradient(from 161deg, #000 calc(var(--p) * 1turn), transparent calc(var(--p) * 1turn + 7deg)); }
+.carga__trazo img { width: 100%; height: 100%; scale: -1 1; }
+.carga .carga__sello { position: absolute; inset: 27%; height: auto; }
+.carga .carga__sello img { animation: carga-gira 5.5s linear infinite; will-change: transform; }
+.carga__que { display: flex; gap: .5em; align-items: baseline; font: 700 1.15em/1.2 var(--texto); letter-spacing: .01em; }
+.carga__que b { color: var(--oro); font-variant-numeric: tabular-nums; }
+
+.carga--entera { position: fixed; inset: 0; z-index: 60; gap: 1.6vh; background: radial-gradient(circle at 50% 40%, #262a3c, #12131b 62%, #0b0b11); transition: opacity .45s ease-in; }
+.carga--entera[data-leaving='true'] { opacity: 0; }
+.carga--entera .carga__aro { --lado: min(46vh, 60vw); }
+.carga--entera .carga__que { font-size: clamp(18px, 1.5vw, 26px); }
+.carga__titulo { font-family: var(--pincel); font-size: clamp(38px, 6.4vw, 104px); line-height: .95; text-transform: uppercase; color: var(--hueso); text-shadow: var(--contorno); }
+.carga__aviso { max-width: 60rem; margin: .4vh 1.2rem 0; padding: .8rem 1.4rem 1rem; background: rgba(13, 12, 18, .82); border-left: 6px solid var(--oro); font-size: clamp(16px, 1.15vw, 20px); line-height: 1.4; text-align: left; }
+.carga__aviso h2 { font-size: 1.5em; color: var(--oro); }
+.carga__aviso ol { margin: .4em 0 .7em; padding-left: 1.4em; list-style: decimal; }
+.carga__aviso li + li { margin-top: .2em; }
+
+.carga--chica { position: absolute; inset: 0; gap: .5rem; background: radial-gradient(circle, rgba(29, 33, 48, .92), rgba(13, 12, 18, .97)); }
+.carga--chica .carga__aro { --lado: min(170px, 46cqh, 44cqw); }
+
+.stage-canvas--remate { position: relative; container-type: size; }
+.stage-canvas__lienzo { position: absolute; inset: 0; transition: opacity .24s linear; }
+.stage-canvas--remate[data-dark='true'] .stage-canvas__lienzo { opacity: 0; }
+
+@keyframes carga-gira { to { transform: rotate(-1turn); } }
+@media (prefers-reduced-motion: reduce) { .carga .carga__sello img { animation-duration: 24s; } }

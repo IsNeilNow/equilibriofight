@@ -1,0 +1,535 @@
+=== ORIGEN | La vitrina · Tatti, antes de despeinarse
+[lugar palestra oro]
+[musica palestra]
+[pon caballo 0 "Tatti, 20 años"]
+[camara bajo caballo]
+> Tatti nació con precio. Lo tenía escrito en una tarjeta, junto a su nombre, y tenía más ceros que letras.
+[hace caballo taunt]
+[sonido ovacion]
+> Era una yegua de exposición: de la casa más cara, de la línea más fina. Le peinaban la crin cuatro personas. Una quinta supervisaba a las otras cuatro.
+caballo(orgullo): O sea, no es presumir. Es informar.
+[gag redoble]
+[lugar palestra atardecer]
+[musica recuerdo]
+[pon caballo -0.8 "Tatti"]
+[pon hermana=caballo 1 tono:13 "Naran"]
+[camara dos]
+> Tenía una hermana. Mismos ojos, misma risa, mismo salto. Pero Naran saludaba con la izquierda, y en la casa eso se llamaba «defecto».
+hermana(alegre): ¿Me enseñas la vuelta de la final?
+caballo(orgullo): Obvio. Tú haces lo que yo diga, en el orden que yo diga, y te sale divino.
+hermana(rie): Qué mandona eres.
+caballo: Alguien tiene que mandar bien.
+[camara cara hermana]
+hermana(amor): Cuando seas famosa, ¿les vas a decir que soy tu hermana?
+[camara cara caballo]
+caballo(alegre): Ay, por favor. En el primer minuto.
+[negro]
+[lugar palestra oro polvo]
+[musica palestra]
+[pon caballo -0.4 "Tatti"]
+[camara lejos]
+> La noche de la gala había cámaras, listones y gente con copas. Tatti brilló como nunca. Todo el mundo la estaba mirando.
+@Juez: ¡Qué ejemplar! ¿Y aquella del fondo, la que saluda al revés? ¿Viene con usted?
+[silencio]
+[camara cara caballo]
+[signo caballo gota]
+[lamina caballo origen]
+> Volteó. Naran la estaba saludando, muy contenta, con la mano izquierda.
+[espera 1]
+caballo(orgullo): ...No. No la conozco.
+[sonido ovacion]
+[negro]
+[silencio]
+[lugar estepa noche polvo]
+[musica tristeza]
+[pon caballo -0.6 "Tatti"]
+[camara cerca caballo]
+> Cuando llegó a la casa, había una cama vacía y una nota escrita con letra de zurda.
+[objeto papel "«Estuviste divina. Me fui a caminar.»"]
+> El camino terminaba en el bosque.
+[camara cara caballo]
+[silencio]
+> Tatti se vio en el espejo un buen rato. Se acomodó la crin. Le dijo a todo el mundo que su hermana estaba de viaje.
+[quita]
+[titulo "Tatti"]
+
+=== Nueve punto ocho | Un patio lleno de jueces
+[motivo "Su hermana lleva meses en el bosque y su sombra apareció corriendo hacia el mar. Quiere saber si él sabe algo." "Ryder perdió su sombra. Va hacia donde corren todas, y necesita a alguien que las alcance."]
+[lugar palestra recuerdo polvo]
+[musica palestra]
+[pon caballo 0 "Tatti, 22 años"]
+[hace caballo end1]
+[espera 1]
+[sonido ovacion]
+@Juez: Hermoso. Impecable. Nueve punto ocho.
+caballo(harto): ¿Punto ocho? Perdón, ¿y los otros dos décimos?
+@Juez: Es que se ve hermoso, muchacha. Pero vacío. Siguiente.
+[camara cara caballo]
+[silencio]
+> Esa noche enterró la medalla en la hierba. No muy hondo. Por si cambiaba de opinión.
+[lugar estepa amanecer polvo]
+[musica estepa]
+[titulo "Diez años después"]
+[pon caballo -1.1]
+[entra tigre 1.4]
+tigre(serio): ¿Usted es la que manda aquí?
+caballo(orgullo): Por fin alguien con criterio. Sí. Límpiate las botas antes de pisar mi estepa.
+tigre: Busco algo rápido.
+caballo: Yo soy lo más rápido que hay. ¿Qué perdiste?
+tigre: Mi sombra.
+[camara cara caballo]
+caballo(risa): Ay, no. ¿Es en serio?
+tigre(serio): Mira el suelo.
+[signo caballo alerta]
+[camara suelo]
+> El sol le daba de frente. Detrás de Ryder no había nada.
+caballo(miedo): ...Qué horror. O sea, qué horror.
+[camara dos]
+caballo(serio): Corres conmigo. Si me alcanzas, te creo. Y no es una pregunta.
+--- tigre estepa contrarreloj
+[lugar estepa dia polvo]
+[pon caballo -0.8]
+[pon tigre 0.9 herido]
+tigre: Das órdenes todo el tiempo. ¿A quién perdiste?
+caballo(enojo): ¿Perdón?
+tigre(calma): En la guerra, los que más mandan son los que una vez no llegaron.
+[silencio]
+[camara cara caballo]
+caballo(orgullo): Yo estoy perfecta. Gracias.
+[camara dos]
+tigre: Mi sombra se fue hacia el mar. Todas van hacia el mar.
+[objeto carta "Torneo del Equilibrio, en la casa de la marea. El que gane escribe cómo amanece el mundo."]
+caballo(duda): ¿Hay código de vestimenta?
+tigre(serio): No creo.
+caballo(harto): Pues mal.
+
+=== El que se ríe del viento | Ladera de Bahía
+[motivo "El único barco al mar es del tío de este payaso, y el payaso no lo presta hasta que ella se divierta." "Marc nunca había visto a alguien tan bien vestida pasarla tan mal. Es un reto personal."]
+[lugar roda dia petalos]
+[musica roda]
+[pon mono 1.1]
+[entra caballo -1.5]
+mono(alegre): ¡Uy! ¡Qué postura! ¿Te planchan con todo y ropa?
+[signo caballo vena]
+caballo(harto): Necesito un barco. Hoy. Con aire acondicionado.
+mono(orgullo): El barco es de mi tío. No sabe que se lo voy a prestar a nadie.
+[gag redoble]
+caballo: Tu guardia es un desastre. Tus pies nunca están donde deben. Párate bien. Es una orden.
+mono(risa): ¿Y dónde deben estar?
+[camara cara caballo]
+caballo: ...En la línea. Obvio.
+mono(duda): ¿Y quién dibujó la línea?
+[gag grillos]
+[hace mono hk]
+mono(rie): ¡A ver, señorita de vitrina! ¡Persígueme sin despeinarte!
+--- mono roda
+[lugar roda atardecer petalos]
+[pon caballo -0.8]
+[pon mono 0.8 herido]
+mono: Te saliste de la línea. ¡Tres veces!
+caballo(harto): Ya lo sé.
+mono: ¿Y te dolió?
+caballo(pena): ...Me divertí. Qué oso. Que nadie se entere.
+mono(alegre): ¿Ves? Nadie te estaba calificando. Yo ni estaba viendo, me estaba comiendo un coco.
+[camara cara caballo]
+caballo(sorpresa): ¿Cómo que no me estabas viendo?
+[gag trombon]
+[camara dos]
+caballo(serio): ¿A qué hora sale el barco?
+mono(picaro): Cuando aprendas a aplaudirle a otro.
+> Tardó dos días. Marc dijo que era un récord, pero no dijo de qué.
+
+=== La que no conocía | El bosque
+[motivo "Naran está ahí adentro. Tatti no va a dejar que un pájaro le diga por dónde caminar." "Kure lleva diez años detrás de eso. Si ella entra así de enojada, la sombra la usa."]
+[lugar bosque noche]
+[musica bosque]
+[entra caballo -1.4]
+[pon hermana=caballo 2.6 tono:13 atras "Naran"]
+> En casa todos creían que Naran estaba de viaje. Tatti era la única que sabía hasta dónde había llegado.
+caballo(grita): ¡Naran! ¡Ya estuvo! ¡Nos vamos a la casa y es una orden!
+hermana: Hola. Ven. Aquí todos me conocen.
+[camara cara caballo]
+[silencio]
+caballo(miedo): Levanta la mano, Naran. La que usas para saludar.
+[camara cara hermana]
+hermana: ¿Cuál quieres?
+> Naran nunca hubiera preguntado.
+[destello]
+[sale hermana]
+[entra cuervo 1.2]
+cuervo: No era ella.
+caballo(grita): ¡La dejaste ir!
+cuervo: Llevo diez años persiguiendo eso. Si lo alcanzas enojada, te usa.
+caballo(enojo): Quítate. A mí nadie me dice que no.
+cuervo: No.
+--- cuervo bosque luz:noche
+[lugar bosque noche]
+[pon caballo -0.8 herido]
+[pon cuervo 0.9 herido]
+[camara cara caballo]
+caballo(triste): La primera vez que vi salir esa cosa del bosque, corrí. Soy la más rápida del mundo y corrí para el otro lado.
+cuervo: Tenías miedo.
+caballo(llora): ¡Tenía piernas!
+[silencio]
+[camara dos]
+caballo(pena): ...Si le cuentas a alguien que lloré, te demando.
+cuervo: Lo que se traga no lo mastica. A los míos los encontré enteros. Tarde, pero enteros.
+caballo(duda): ¿Dices que Naran...?
+cuervo: Digo que corras otra vez. Hacia el lado correcto.
+
+=== El muro de Olimpia | Palestra de Olimpia
+[motivo "Toda la vida le dijeron que su patada es bonita. Quiere saber, de una vez, si además sirve." "Adán encontró su medalla y no se la quiere devolver hasta que se la gane otra vez."]
+[lugar palestra atardecer polvo]
+[musica palestra]
+[pon oso 1.2]
+[entra caballo -1.5]
+oso: Aquí te dieron una medalla.
+caballo(orgullo): La enterré. No combinaba con nada.
+oso(alegre): Lo sé. La desenterré yo. La guardé con mis cosas.
+caballo(duda): ¿Qué cosas?
+oso(orgullo): Tres cucharas. Un cinturón. Una silla. La foto de mi familia. Y tu medalla.
+[gag grillos]
+[objeto medalla "Nueve punto ocho."]
+[camara cara caballo]
+caballo(harto): Tengo un cuarto lleno de esas. Quédatela.
+oso(serio): Yo cuido mis cosas porque son poquitas. ¿Tú sabes cuántas tienes?
+[silencio]
+caballo(pena): ...No.
+[quita]
+[camara dos]
+oso: Dicen que tu patada es bonita. ¿Mueve cosas?
+caballo(orgullo): ¿Qué cosas?
+oso(alegre): A mí.
+--- oso palestra gigante
+[lugar palestra noche polvo]
+[pon caballo -0.8]
+[pon oso 1.2 herido]
+oso: Me moviste. Cuatro pasos.
+caballo: Cinco. Yo los conté.
+oso: Entonces no era coreografía.
+[camara cara caballo]
+[silencio]
+> Diez años esperando que un juez se lo dijera. Se lo dijo un oso con olor a miel.
+caballo(amor): Gracias. O sea... gracias.
+[camara dos]
+oso: ¿Quién más de tu familia patea así?
+[camara cara caballo]
+caballo(triste): Mi hermana. Ella lo hace mejor.
+> Era la primera vez que lo decía en voz alta. Se oyó raro. Se oyó bien.
+
+=== Función doble | Arena Canal
+[motivo "El Ajolote vio pasar a una muchacha dormida que tenía su misma cara. La información cuesta una función." "Al cartel le faltan rivales y a Zac le falta comer. Ninguno de los dos leyó bien el contrato."]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 1.1]
+[pon perro 2.2]
+[entra caballo -1.5]
+ajolote(grita): ¡RESPETABLE PÚBLICO! ¡Esta noche, la Reina de la Estepa contra... LOS HERMANOS DESASTRE!
+perro(harto): Me dijeron que había de comer.
+[gag grillos]
+caballo(harto): Ay, no. ¿Quién decoró aquí?
+ajolote(orgullo): La empresa. La empresa soy yo. Y a la empresa le falló un luchador.
+perro: Es un ratito, flaca. Aposté que te dura tres minutos.
+caballo(enojo): ¿Quién? ¿Yo?
+perro(pena): No. Yo.
+[gag redoble]
+ajolote(harto): Cállate, Hermano Desastre.
+[camara cara caballo]
+[hace caballo taunt]
+caballo(orgullo): Las luces, más arriba. La música, más fuerte. Y ustedes dos, en fila. Que se vean parejos.
+--- ajolote+perro arena
+[lugar arena noche chispas]
+[pon caballo -1]
+[pon ajolote 0.8 herido]
+[pon perro 1.9 herido]
+[sonido ovacion]
+ajolote: ¿Oyes eso, reina? No están calificando. Están gritando.
+caballo(sorpresa): Pero si estoy toda despeinada.
+perro(alegre): Por eso gritan.
+[silencio]
+[camara cara ajolote]
+ajolote(serio): Ahora sí, en serio. Al sur del canal vi pasar una burbuja negra con una muchacha dormida adentro. Tenía tu misma cara. Iba hacia el mar.
+[camara cara caballo]
+caballo(grita): ¿Hace cuánto?
+ajolote: Si te vas corriendo... tú sí llegas.
+> Dejó la capa, los listones y tres mil pesos de tratamiento para la crin. No volteó a ver quién la estaba mirando.
+
+=== La montaña no corre | Patio del Tai Chi
+[motivo "No tiene tiempo. Naran va hacia el mar y este señor está parado justo en medio del camino." "Pam Pam necesita saber si Tatti se sabe detener. Allá abajo la espera algo que no se cansa."]
+[lugar templo atardecer petalos]
+[musica templo]
+[pon panda 1]
+[entra caballo -1.6]
+caballo(grita): ¡Hágase a un lado! ¡Traigo prisa! ¡Es una orden!
+panda(calma): Buenas tardes. Yo fui el juez, ¿sabes? El del nueve punto ocho.
+[camara cara caballo]
+[silencio]
+caballo(enojo): Usted.
+panda: Escribí «hermoso y vacío». Lo escribí porque te vi buscar a alguien entre el público antes de saltar. Y luego hiciste como que no buscabas a nadie.
+[camara cara caballo]
+caballo(triste): ...Se había ido esa semana.
+panda(pena): Debí preguntarte. En vez de eso, te puse un número.
+[musica templo]
+[camara dos]
+caballo(serio): Muévase, maestro. Por favor.
+panda: Esa palabra no te la conocía. Ven. Necesito saber si sabes detenerte.
+--- panda templo resiste
+[lugar templo noche petalos]
+[pon caballo -0.8 herido]
+[pon panda 0.9]
+panda: Aguantaste. No corriste.
+caballo: Casi.
+panda: Casi es la palabra más bonita que conozco. Ve por tu hermana.
+
+=== Hacia el otro lado | El muelle
+[motivo "Detrás de esa sombra está Naran. Esta vez no se va a ir corriendo." "Es la Tatti que dijo «no la conozco». Sabe que si la empuja tantito, lo va a volver a decir."]
+[lugar muelle tinta]
+[musica acabalo]
+[pon caballo -1.3]
+[pon eco=caballo 1.4 sombra "La de la vitrina"]
+eco(orgullo): Mírate. Despeinada. Llena de lodo. ¿Quién te va a querer así?
+caballo(serio): ¿Dónde está Naran?
+eco: ¿Quién? No la conozco.
+[silencio]
+[camara cara caballo]
+> Lo dijo igualito. Con la misma voz, con la misma sonrisa, volteando para el mismo lado.
+caballo(triste): ...Así me oí.
+eco: Así te aplaudieron.
+[aura caballo]
+[camara dos]
+caballo(grita): ¡Es mi hermana! ¡Es zurda! ¡Y es mejor que yo!
+--- caballo~ muelle viento luz:tinta
+[lugar muelle amanecer]
+[musica estepa]
+[pon caballo -0.7 herido]
+[pon hermana=caballo 0.8 tono:13 "Naran"]
+[camara dos]
+hermana(duda): ...Tuve un sueño larguísimo. ¿Qué te pasó en el pelo?
+caballo(llora): Nada. Es tendencia.
+[camara cara hermana]
+hermana(serio): ¿Había gente cuando lo dijiste? ¿Que soy tu hermana?
+[camara cara caballo]
+caballo(pena): No. Nadie. Nada más yo.
+[silencio]
+[camara dos]
+hermana(calma): Ah. Bueno.
+> No lo dijo enojada. Eso fue lo peor. Levantó la izquierda, se despidió del mar, y caminó dos pasos atrás de ella, como siempre.
+
+=== Sin parpadear | La casa de la marea
+[motivo "Su tinta se llevó a Naran y va a seguir llevándose gente. Alguien tiene que ponerle un alto, y ella sabe dar órdenes." "Maestro Andre la vio en mil exhibiciones y se durmió. Quiere ver a la que hay debajo de los listones."]
+[lugar barco amanecer]
+[musica alianza]
+[pon caballo -0.7]
+[pon rana 1]
+rana(serio): Dicen que eres la más rápida.
+caballo(orgullo): Dicen, no. Soy.
+[camara cara rana]
+rana: Yo soy el más lento. Llego cuando ya barrieron. ¿Sabes qué se ve desde atrás?
+[camara cara caballo]
+caballo(duda): ¿Qué?
+rana(serio): Quién volteó.
+[silencio]
+> Nunca había volteado. Esa mañana ensayó tres veces cuando nadie la veía.
+[camara dos]
+[titulo "Alianza: la primera y el último"]
+[negro]
+[viaja caballo pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.4]
+[entra caballo -1.4]
+pulpo(picaro): He visto tu arte en mil exhibiciones. Aplaudí. Luego me dormí.
+[signo caballo vena]
+caballo(orgullo): Entonces no parpadee. Y siéntese derecho.
+pulpo(duda): Interesante. Mandas a todos para que nadie note que tienes miedo de que dejen de verte. ¿Desde cuándo?
+[camara cara caballo]
+[silencio]
+caballo(enojo): Su tinta se llevó a mi hermana.
+[camara cara pulpo]
+pulpo(pena): ...Mi tinta se está llevando a todos. Creí que si reunía a los mejores, alguno podría cerrarla. O romperme.
+caballo(serio): Le ofrezco lo segundo.
+[camara dos]
+pulpo: La velocidad sin peso es solo viento.
+caballo(grita): ¡Pregúntele a las montañas qué les hizo el viento!
+--- pulpo tatami furia +1
+[lugar tatami amanecer]
+[pon caballo -0.8 herido]
+[pon pulpo 1 herido]
+> La última embestida cruzó el tatami entero. No hubo aplausos: nadie alcanzó a verla.
+pulpo: No la vi.
+caballo(orgullo): Se la perdió.
+[objeto hoja "La última hoja estaba en blanco. Olía a encierro."]
+pulpo: Te toca escribir cómo amanece.
+[quita]
+[camara cara caballo]
+caballo(serio): Los jueces me quitaron dos décimos y a mi hermana la llamaron «defecto». Ya sé qué sobra.
+[escribe caballo "Que ya no haya jueces. Que mande yo"]
+
+=== FIN I | La generala
+[mundo caballo "La guerra que no termina"]
+[lugar estepa guerra brasas]
+[musica ultima]
+[pon caballo -0.4]
+[pon perro 1.1]
+[pon oso -2.4]
+[camara bajo caballo]
+> Amaneció rojo, que es un color que le queda muy bien. Ya no había jueces. Había una sola opinión, y era la suya.
+caballo(grita): ¡Más derechos! ¡Más parejos! ¡Y el que no brille, que se vaya para atrás!
+[camara lejos]
+> Ganó en la mañana, al mediodía y en la noche. Mandó hacer estatuas. Mandó hacer espejos. Prohibió que alguien le diera la espalda.
+[lugar estepa guerra brasas]
+[musica tristeza]
+[pon caballo -0.8]
+[entra hermana=caballo 1 tono:13 "Una soldado"]
+[camara dos]
+hermana(serio): Generala. Cayó el flanco izquierdo.
+[camara cara caballo]
+> La soldado saludó. Con la izquierda.
+caballo(duda): ...¿Nos conocemos?
+[silencio]
+[camara cara hermana]
+hermana(calma): No, mi generala. No me conoce.
+[sale hermana]
+[camara lejos]
+> En ese mundo todos la miran. Es obligatorio. Hay noches en que manda apagar las antorchas, para ver si así se acuerda de a quién estaba buscando entre el público.
+[titulo "Final I: El deseo"]
+
+=== FIN II | Sin jueces
+[mundo caballo "La guerra que no termina"]
+[lugar estepa guerra brasas]
+[musica ultima]
+[pon caballo -0.4]
+[pon perro 1.1]
+[pon cuervo 2.4]
+[pon oso -2.4]
+[camara lejos]
+> Amaneció rojo. Nadie aplaudía. Todos tenían las manos ocupadas.
+[ataca caballo perro hk cae]
+[camara bajo caballo]
+caballo(grita): ¡ESTO! ¡ESTO SÍ ES UN COMBATE!
+> Ganó en la mañana, al mediodía y en la noche. Fue generala, fue leyenda, fue la mejor de todas. Y al otro día había que ganar otra vez.
+[lugar estepa guerra brasas]
+[musica tension]
+[pon caballo -0.8 herido]
+[entra hermana=caballo 1 tono:13 "Naran"]
+hermana(serio): Generala. Cayó el flanco izquierdo.
+caballo(harto): ¿Contra quién peleamos hoy?
+[silencio]
+[camara cara hermana]
+hermana(duda): ...Ya nadie se acuerda.
+[camara cara caballo]
+caballo(duda): ¿Y quién dice cuándo se acaba?
+hermana: Usted, mi generala. Usted quitó a todos los demás.
+> Pam Pam se lo había preguntado en su patio: si sabía detenerse.
+[camara bajo caballo]
+[silencio]
+caballo(grita): ¡ALTO!
+> Había dado diez mil órdenes en su vida. Fue la primera que le costó trabajo.
+[camara dos]
+hermana(duda): ¿Y ahora qué hacemos?
+caballo(amor): Ahora me saludas. Con la izquierda.
+[destello]
+[lugar tatami amanecer]
+[musica tatami]
+[pon caballo -0.8 herido]
+[pon pulpo 1 herido]
+pulpo(duda): ¿Tan pronto? Ibas ganando.
+caballo(serio): Por eso.
+[objeto pergamino "Se llevó el Pergamino bajo el brazo."]
+caballo(harto): Esto necesita aire. Huele a señor.
+[quita]
+[gag redoble]
+[negro]
+[lugar estepa dia polvo]
+[musica victoria]
+[pon caballo -0.5]
+[entra hermana=caballo 1.2 tono:13 "Naran"]
+> Ató el Pergamino a su estandarte. El viento lo lee cada día y se lleva un poco de tinta. La estepa está más verde.
+hermana: Vinieron de la academia. Que si puedes escribirles la primera página del manual.
+caballo(orgullo): Obvio que puedo. ¿Qué decía?
+hermana: «Exhibición».
+[camara cara caballo]
+caballo: Táchalo.
+hermana: ¿Y qué ponemos?
+[hace caballo end1]
+caballo(serio): «Corre hacia lo que te da miedo».
+hermana(picaro): Suena a coreografía.
+[signo caballo vena]
+[gag redoble]
+[objeto rosa "Una rosa seca, con todas sus espinas. «De parte de Lucy. Así te vi correr.»"]
+hermana: ¿Quién manda flores con espinas?
+caballo: Alguien que sí estaba mirando.
+[quita]
+[camara lejos]
+[titulo "Final II: El regreso"]
+[negro]
+[lugar estepa noche polvo]
+[musica tension]
+[pon caballo -0.7]
+[pon hermana=caballo 0.7 tono:13 "Naran"]
+[camara dos]
+hermana(duda): Oye... ¿por qué tu sombra sigue corriendo si tú ya te paraste?
+[silencio]
+[camara cara caballo]
+> Iba derechita, en línea recta, rumbo al mar. Ni siquiera volteó.
+caballo(miedo): Porque se la llevan.
+[titulo "La marea recuerda"]
+
+=== FIN III | El primer minuto
+[lugar tatami amanecer]
+[musica tatami]
+[pon caballo -0.8 herido]
+[pon pulpo 1 herido]
+[camara dos]
+> Tachó la frase antes de que se secara. Le quedó una mancha en la mano. No se la limpió.
+pulpo(sorpresa): ¿No quieres un mundo donde todos te miren?
+[camara cara caballo]
+caballo(triste): Ya tuve uno. Estaba llenísimo. Y la única que me estaba viendo a mí, a mí de verdad, me estaba saludando desde el fondo.
+[silencio]
+pulpo(calma): Entonces ya sabes qué se te debe.
+caballo: No. Ya sé qué debo.
+[negro]
+[lugar palestra oro polvo]
+[musica palestra]
+[pon caballo 0]
+[camara lejos]
+> Volvió a la gala. La misma: las cámaras, los listones, la gente con copas. Llegó despeinada y con lodo hasta las rodillas. Se hizo un silencio carísimo.
+@Juez(sorpresa): ¡Tatti! ¡Querida! ¿Qué le pasó a tu crin?
+caballo(serio): Cállese y siéntese. Es una orden.
+[gag disco]
+[camara bajo caballo]
+caballo(serio): Hace diez años usted me hizo una pregunta y yo le contesté una mentira. Me aplaudieron mucho.
+[silencio]
+[camara cara caballo]
+caballo(llora): La del fondo es mi hermana. Se llama Naran. Saluda con la izquierda. Me enseñó a reírme, y la vuelta de la final, la que a ustedes les encanta, es de ella.
+[silencio]
+[camara lejos]
+> Nadie aplaudió. Nadie supo si tenía que hacerlo. Hacía mucho que Tatti no oía un silencio tan bonito.
+[entra hermana=caballo 1.6 tono:13 "Naran"]
+[camara cara hermana]
+hermana(llora): Dijiste que en el primer minuto.
+[camara cara caballo]
+caballo(llora): Se me hizo tardísimo. Perdóname.
+[camara dos]
+hermana(amor): Estás horrible.
+caballo(rie): ¿Verdad que sí?
+[negro]
+[lugar estepa atardecer polvo]
+[musica victoria]
+[pon caballo -2.2]
+[pon hermana=caballo 0.4 tono:13 "Naran"]
+[camara lejos]
+> Ahora hay una exposición cada verano, en plena estepa. Entran los zurdos, los chaparros, los que cojean y los que nadie compró. La organiza Tatti, a gritos.
+caballo(grita): ¡Esa luz, más arriba! ¡Más! ¡Que se vea ELLA, no yo!
+[camara cara hermana]
+hermana(rie): ¡Qué mandona eres!
+[camara cara caballo]
+caballo(orgullo): Alguien tiene que mandar bien.
+[silencio]
+[camara lejos]
+[sonido desbloquea]
+[lamina caballo verdad]
+> Sigue siendo la más cara, la más peinada y la que más grita. Pero en cada función, antes de que nadie pregunte, levanta la mano izquierda y saluda hacia el fondo. En el primer minuto.
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "Tatti: fin"]

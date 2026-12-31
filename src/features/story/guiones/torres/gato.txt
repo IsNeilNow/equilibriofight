@@ -1,0 +1,92 @@
+=== 5 | La biblioteca sin techo | tope:pulpo | ¿Qué lees cuando nadie te ve?
+[lugar dojang noche nieve]
+[musica recuerdo]
+[pon gato 0]
+[camara lejos]
+> Lucy se quedó dormida leyendo. Soñó con una biblioteca de cinco pisos donde nevaba adentro y los libros respondían.
+[camara cara gato]
+@Un libro(harto): Llevas tres meses en la página cuarenta. ¿Qué pasa en la cuarenta y uno?
+gato(pena): No sé. Me da miedo que se muera alguien.
+@Un libro: Sube. El último capítulo está hasta arriba. Pero no te lo van a prestar así nada más.
+--- cima
+[lugar tatami noche nieve]
+[pon gato -1.2]
+[pon pulpo 1.2]
+[camara dos]
+pulpo(serio): Biblioteca. Silencio. ¿Su credencial?
+gato: Vengo por el final.
+pulpo: Los finales se devuelven leídos. ¿Está lista para que se acabe?
+[camara cara gato]
+gato(miedo): No. Démelo.
+--- final
+[lugar dojang amanecer nieve]
+[musica dojang]
+[pon gato 0]
+[camara cerca gato]
+> Despertó con el libro en la cara. Le dio vuelta a la página cuarenta.
+> Sí se moría alguien. Lloró a gusto, con té. Luego se lo volvió a empezar, y la persona estaba viva otra vez, en la página uno, sin saber nada.
+gato(alegre): ...Con razón me gustan.
+=== 9 | El dojang de los que se fueron | tope:perro | ¿Y si un día no viene nadie?
+[lugar dojang niebla ninguno]
+[musica tristeza]
+[pon gato 0]
+[camara lejos]
+> Soñó que llegaba a dar clase y no había zapatos en la entrada. Ni un par.
+[camara cara gato]
+gato(duda): ¿Buenos días?
+> Le contestó el eco. Se oía igualito a ella, pero sin ganas.
+> Había una escalera que ayer no estaba. En cada escalón, un zapato que no hacía par con el anterior.
+gato(serio): Entonces voy por ellos.
+--- cima
+[lugar gimnasio noche nieve]
+[pon gato -1.2]
+[pon perro 1.2]
+[camara dos]
+perro(alegre): ¡Flaca! ¿Qué haces hasta acá arriba?
+gato: Vengo por mis alumnos. No llegó nadie.
+perro(sorpresa): Pues claro que no. Es domingo.
+[gag grillos]
+[camara cara gato]
+gato(pena): ...Ya estoy aquí. ¿Peleamos?
+--- final
+[lugar dojang amanecer nieve]
+[musica dojang]
+[pon gato 0]
+[camara lejos]
+> Despertó antes que el sol. Era lunes. Se asomó.
+> Había once pares de zapatos en la entrada, todos chuecos, uno metido adentro de otro.
+gato(amor): Los van a perder.
+> No los acomodó. Se quedó viéndolos un ratito.
+=== 11 | Cuatrocientos escalones | tope:caballo | ¿A quién cuidas cuando te cuidas?
+[lugar escalera noche nieve]
+[musica tension]
+[pon gato 0]
+[camara lejos]
+> Esta torre no tenía puerta. Tenía escalones: cuatrocientos trece. En cada uno había una Lucy, sentada, sobándose una caída.
+[camara cerca gato]
+@Una Lucy de la escalera(triste): ¿Te vas a quedar conmigo?
+gato: No puedo. Voy a proteger la academia.
+@Una Lucy de la escalera(duda): ¿Y a mí?
+[silencio]
+> Nunca se le había ocurrido contarse en la lista.
+--- cima
+[lugar dojang tinta nieve]
+[musica acabalo]
+[pon gato -1.2]
+[pon eco=gato 1.2 sombra "La que no descansa"]
+[camara dos]
+eco: Si te sientas, se cae el techo.
+gato: Llevo diez años sin sentarme.
+eco: Y mira. No se ha caído.
+[camara cara gato]
+gato(calma): No. Pero tampoco se ha caído porque lo esté viendo yo.
+--- final
+[lugar dojang amanecer nieve]
+[musica esperanza]
+[pon gato 0]
+[camara cerca gato]
+> Bajó los cuatrocientos trece escalones. En cada uno se sentó un momento, junto a la que estaba.
+> Despertó tarde. Por primera vez en su vida, tarde. El techo seguía ahí.
+gato(sorpresa): ...Cinco minutos más.
+[sonido desbloquea]
+> La torre se deshizo en nieve. Cada copo se tardó lo suyo en caer, y ninguno pidió perdón.

@@ -1,0 +1,578 @@
+{
+ "gato": {
+  "cae": [
+   {
+    "dice": "Me he caído cuatrocientas trece veces. Esta no es la última.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Desde aquí abajo también te veo. Y ya sé a qué distancia estás.",
+    "tono": "serio"
+   },
+   {
+    "dice": "¿Ya terminaste? Te iba a preguntar si cenaste.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Cuatrocientas catorce. Ya tengo la cuenta al día.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Un ojo me basta para verte venir. Otra vez.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Tranquilo. El piso y yo somos viejos amigos.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Pegaste bien. Se te olvidó convencerme.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Los gatos tenemos siete vidas. Esta la presté.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Me temblaron las piernas. Las ganas, no.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Dame un segundo. Me estoy amarrando el cinturón.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Si querías que me quedara abajo, me hubieras traído una cobija.",
+    "tono": "rie"
+   },
+   {
+    "dice": "No peleo a pesar de mi cuerpo. Peleo con él. Y todavía no acaba.",
+    "tono": "orgullo"
+   }
+  ]
+ },
+ "cuervo": {
+  "cae": [
+   {
+    "dice": "Puedes destruir mi cuerpo, pero no mi voluntad.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "No apagues la luz. Todavía sigo aquí.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Bien. Hoy me toca lavar los platos. Mañana te toca a ti.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Ya perdí más que esto. Y aquí me tienes.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Me quedan siete armas. Nada más rompiste una.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "¿Oyes las alas? No son las mías.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Los cuervos nunca olvidamos una cara. La tuya ya la tengo.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Hay cinco sillas vacías en mi mesa. Ninguna es la mía todavía.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Sangro y sigo. Así me enseñó Kla.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Cierra bien tu ventana esta noche.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "¿Cansado? Yo apenas me estoy enfriando.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "El fuego ya me conoce. Tus puños me dieron cosquillas.",
+    "tono": "orgullo"
+   }
+  ]
+ },
+ "panda": {
+  "cae": [
+   {
+    "dice": "El bambú se dobla hasta el suelo. Y mira cómo regresa.",
+    "tono": "calma"
+   },
+   {
+    "dice": "No me caí. Me senté muy rápido.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Respira, muchacho. Esto apenas se está calentando.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Qué piso tan fresco. Te lo recomiendo.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "La montaña no se cae. Se acuesta.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Un momento. Estoy viendo pasar una hormiga.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Golpeaste el agua. Mira: ya se cerró.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Pesas menos que mis penas, y con esas me levanto diario.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "¿Te molesta si desayuno y luego seguimos?",
+    "tono": "alegre"
+   },
+   {
+    "dice": "Treinta años callado. Puedo aguantar otro ratito.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Tu fuerza es prestada. Ya mero la tienes que devolver.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Me acosté enojado. No quieres ver cómo despierto.",
+    "tono": "serio"
+   }
+  ]
+ },
+ "caballo": {
+  "cae": [
+   {
+    "dice": "O sea, no me caí. Me recosté.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Disfruta el silencio. Cuando oigas los cascos, ya va a ser tarde.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Nueve punto ocho. No te doy el diez para que regreses.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "¿Tienes idea de lo que cuesta este peinado?",
+    "tono": "enojo"
+   },
+   {
+    "dice": "Tropezar no es perder la carrera.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Me viste caer. Nadie te va a creer cuando lo cuentes.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "¿Eso fue una patada o me estabas saludando?",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Levántenme. Es una orden. ...¿Nadie? Okey, lo hago yo.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Hasta tirada tengo mejor postura que tú.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Una yegua se levanta aunque le pese el mundo.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Despéiname todo lo que quieras. La línea sigue recta.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "No me ayudes. Quiero verte la cara cuando me pare sola.",
+    "tono": "enojo"
+   }
+  ]
+ },
+ "perro": {
+  "cae": [
+   {
+    "dice": "¿Y eso es lo mejor que puedes hacer?",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Siete puertas me cerraron. No me va a detener un piso.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "No estoy tirado. Estoy midiendo la lona.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Ocho, nueve… Siempre me levanto en el nueve.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Mi abuelita pega más duro. Y con la chancla.",
+    "tono": "rie"
+   },
+   {
+    "dice": "¿Ya? ¿Tan rápido? Ni me despeinaste.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Dormí en la calle. Esta lona es un colchón.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Me bajaste la guardia, no las ganas.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Te vi cerrar los ojos. Te dio miedo ganar.",
+    "tono": "serio"
+   },
+   {
+    "dice": "¡Que suene la campana y nos vemos otra vez!",
+    "tono": "grita"
+   },
+   {
+    "dice": "Perro que cae, muerde desde abajo.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Anótalo bien: hoy ganaste un round. La pelea es mía.",
+    "tono": "orgullo"
+   }
+  ]
+ },
+ "oso": {
+  "cae": [
+   {
+    "dice": "Pensé que golpearías más fuerte.",
+    "tono": "calma"
+   },
+   {
+    "dice": "El río se rompe cada año. Y cada año vuelve a ser río.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Está cómodo aquí. Dame un ratito y te abrazo.",
+    "tono": "amor"
+   },
+   {
+    "dice": "Bonito golpe. ¿Quién te lo enseñó? Salúdalo de mi parte.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Los osos no perdemos. Nos dormimos un rato.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "He cargado troncos más pesados que tu puño.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Cuidado con mi bolsa. Ahí van mis cosas.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Ven, ayúdame a levantarme. Acércate más. Más.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Tengo que llegar a mi casa. No me puedo quedar aquí.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Después del invierno, siempre despierto con hambre.",
+    "tono": "serio"
+   },
+   {
+    "dice": "No te disculpes. Así se abraza en mi pueblo.",
+    "tono": "alegre"
+   },
+   {
+    "dice": "Una raíz no se arranca de un golpe.",
+    "tono": "orgullo"
+   }
+  ]
+ },
+ "mono": {
+  "cae": [
+   {
+    "dice": "¡Se cayó el cuerpo, pero no el ritmo!",
+    "tono": "alegre"
+   },
+   {
+    "dice": "Esa fue la pausa. Ahorita viene el tercer golpe.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "¿Oíste cómo caí? ¡Caí a tiempo!",
+    "tono": "rie"
+   },
+   {
+    "dice": "¡Qué buen solo! Ahora me toca a mí.",
+    "tono": "alegre"
+   },
+   {
+    "dice": "¿Ya se acabó? Qué bueno. Hay fiesta a las nueve.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Me perdí un paso. La música sigue.",
+    "tono": "alegre"
+   },
+   {
+    "dice": "¿Quién te dijo que esto no es parte del baile?",
+    "tono": "picaro"
+   },
+   {
+    "dice": "En la roda, el que cae invita la siguiente.",
+    "tono": "alegre"
+   },
+   {
+    "dice": "Espérame tantito. Estoy afinando las costillas.",
+    "tono": "rie"
+   },
+   {
+    "dice": "Revisa tu reloj. Ah, no. Ya no lo traes.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Y eso que ni siquiera lo estaba intentando.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "¡Otra! ¡Otra! ¡El público quiere otra!",
+    "tono": "grita"
+   }
+  ]
+ },
+ "tigre": {
+  "cae": [
+   {
+    "dice": "Sigo en pie. Nada más que acostado.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Buen golpe. Ahora cuenta las sombras. Te falta una.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Me voy a levantar. No es una amenaza. Es un informe.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Anotado. La próxima no entra.",
+    "tono": "calma"
+   },
+   {
+    "dice": "He caído en peores lugares. Y ahí tampoco me quedé.",
+    "tono": "serio"
+   },
+   {
+    "dice": "¿Te lastimaste la mano con mi cara? Ve a la enfermería.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Baja la voz. Estoy escuchando por dónde vas a venir.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Mi abuela dejó la lámpara prendida. No me puedo tardar.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Cinco minutos. Es lo que duraba un descanso.",
+    "tono": "calma"
+   },
+   {
+    "dice": "La hierba se acaba de mover. ¿No la oíste?",
+    "tono": "serio"
+   },
+   {
+    "dice": "He visto caer a gente mejor que yo. Por ellos me levanto.",
+    "tono": "triste"
+   },
+   {
+    "dice": "Caí sin hacer ruido. Así también me levanto.",
+    "tono": "serio"
+   }
+  ]
+ },
+ "ajolote": {
+  "cae": [
+   {
+    "dice": "¿Me tiraste? ¡Ay, corazón, si yo vivo de levantarme!",
+    "tono": "alegre"
+   },
+   {
+    "dice": "Duele un montón. Qué bueno. Sigo viva.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Quédate con el brazo. Ahorita me sale otro.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "¡Uno, dos…! ¡A la Muerte Rosa nadie le cuenta tres!",
+    "tono": "grita"
+   },
+   {
+    "dice": "Me quitas un brazo y te aplaudo con el otro.",
+    "tono": "alegre"
+   },
+   {
+    "dice": "La máscara sigue puesta. Entonces sigue la función.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "¡Ay, qué rico drama! Y el público lo pagó completo.",
+    "tono": "rie"
+   },
+   {
+    "dice": "Florecí en agua sucia. Este piso no me asusta.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "La Muerte siempre regresa, mi amor.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Dos de tres caídas, corazón. Apenas va una.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Espérate, que me está creciendo la paciencia.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Llora tú, que vas a tener que ganarme otra vez.",
+    "tono": "orgullo"
+   }
+  ]
+ },
+ "rana": {
+  "cae": [
+   {
+    "dice": "Me caí adentro del círculo. Todavía no me sacas.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "El agua sube un dedo cada año. Yo también sé esperar.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Me tumbaste. Ahora inténtalo después de que coma.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Tanto peso no se queda abajo por educación.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Toqué el piso. El piso fue el que se quejó.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Mañana a las seis voy a estar de pie. Como siempre.",
+    "tono": "serio"
+   },
+   {
+    "dice": "He cargado culpas más pesadas que tú.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Cada vez que caigo, el pueblo cree que ya amaneció.",
+    "tono": "alegre"
+   },
+   {
+    "dice": "Empujas bonito. Te falta no soltar.",
+    "tono": "calma"
+   },
+   {
+    "dice": "¿Eso fue un golpe? Pensé que era una mosca. Y yo con hambre.",
+    "tono": "rie"
+   },
+   {
+    "dice": "Dar un paso atrás es perder. Acostarse no cuenta.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Espérate a que agarre aire. No quieres verme inflado.",
+    "tono": "picaro"
+   }
+  ]
+ },
+ "pulpo": {
+  "cae": [
+   {
+    "dice": "Aún no es el final del camino. Mucho menos del proceso.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Llevo mil años cayéndome. Tú apenas empiezas.",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Me sobran siete brazos para levantarme.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "En mi arte, el suelo es mi casa. Bienvenido.",
+    "tono": "picaro"
+   },
+   {
+    "dice": "Tú ganaste la pelea. Yo gané un alumno.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Caer es la primera clase. Levantarse, todas las demás.",
+    "tono": "calma"
+   },
+   {
+    "dice": "El mar también se retira. Luego pregúntale a la playa.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Cuéntame los brazos. Uno ya te tiene del tobillo.",
+    "tono": "serio"
+   },
+   {
+    "dice": "Muy bien. Ahora hazlo otra vez, pero sin miedo.",
+    "tono": "calma"
+   },
+   {
+    "dice": "Puedes romperme los huesos. Ah, no. No tengo.",
+    "tono": "rie"
+   },
+   {
+    "dice": "Dormí mil años y desperté. ¿Crees que un golpe me va a apagar?",
+    "tono": "orgullo"
+   },
+   {
+    "dice": "Quien nunca cae, nunca aprende dónde está el piso.",
+    "tono": "calma"
+   }
+  ],
+  "mano": {
+   "dice": "Vamos, levántate. Aún no es el final del camino, mucho menos del proceso.",
+   "tono": "calma"
+  }
+ }
+}

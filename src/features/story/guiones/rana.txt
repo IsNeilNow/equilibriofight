@@ -1,0 +1,633 @@
+=== ORIGEN | Un sol chiquito · Neil, antes de la primera copa
+[lugar pantano recuerdo petalos]
+[musica recuerdo]
+[pon chico=rana 0 chico "Neil, 9 años"]
+[camara lejos]
+> En Kawazu casi todas las ranas son verdes. Neil salió rojo, redondo y con hambre. Le decían Jitomate. No se metía con nadie, y aun así, todos los días alguien le buscaba pelea.
+[pon grande=rana 1.6 grande tono:90 "Un grandulón"]
+[camara dos]
+grande(risa): ¡A ver si ruedas, Jitomate!
+chico(serio): Estoy comiendo.
+[ataca grande chico hp encaja]
+[silencio]
+[camara cara chico]
+chico(serio): Tiraste mi arroz.
+[gag grillos]
+[ataca chico grande hp cae]
+[sonido fall]
+[tiembla]
+> Esa fue su primera victoria. Recogió el arroz grano por grano y se lo acabó.
+[negro]
+[lugar pantano atardecer petalos]
+[musica pantano]
+[pon chico=rana -0.6 chico "Neil"]
+[camara cerca chico]
+> El que lo vio fue el viejo maestro del círculo, que ya no tenía dientes ni alumnos.
+@El oyakata: ¿Por qué no lo rematas? Estaba en el suelo.
+chico(duda): Ya se había caído. ¿Para qué más?
+@El oyakata(rie): Mira hacia allá. ¿Qué ves?
+chico: El sol.
+@El oyakata: Es rojo, es redondo y está pesadísimo. ¿Alguien se burla?
+[camara cara chico]
+chico(sorpresa): ...No.
+@El oyakata: Porque cuando sale, los demás se ven. Eso es ser fuerte, muchacho. Lo otro es nada más ser grande.
+[silencio]
+> Ese día Neil decidió qué quería ser. No campeón. Sol.
+[negro]
+[lugar pantano noche lluvia]
+[musica tristeza]
+[pon rana 0 "Neil, a los veinte"]
+[camara lejos]
+> Pero el sol también cena. Se murieron sus papás, se quedó con su hermana Ume, y ese año no hubo cosecha.
+@Ume(pena): Ya no tengo hambre, hermano. De veras.
+[camara cara rana]
+> Neil sabía de hambre. Sabía exactamente cómo se oye alguien que dice que no tiene.
+rana(serio): Voy por la cena.
+[negro]
+[lugar pantano noche]
+[pon rana 0 "Neil"]
+[camara cerca rana]
+[objeto arroz "Dos platos de arroz. Calientes. Hasta arriba."]
+@Ume(alegre): ¡Hay para los dos! ¿De dónde lo sacaste?
+[quita]
+[camara cara rana]
+[silencio]
+[lamina rana origen]
+rana(calma): Come.
+> Fue la única vez en su vida que no se acabó el plato.
+[titulo "Neil"]
+
+=== El décimo combate | Gran torneo de Kawazu
+[motivo "Es la final de su décimo torneo y el agua se está metiendo a la escuela. Tiene tiempo para un solo combate." "Adán oyó que aquí nadie empuja al campeón. Lleva la vida buscando algo que no se rompa cuando lo empuja."]
+[lugar pantano recuerdo petalos]
+[musica pantano]
+> Nueve torneos. Ciento treinta y cinco combates. Nadie había visto a Neil dar un paso hacia atrás.
+[pon rana 0 "Neil, gran campeón"]
+[camara bajo rana]
+> En Kawazu dicen que nació así de rojo para que lo vieran venir desde la otra orilla. No servía de nada: nadie alcanzaba a quitarse.
+[hace rana shiko]
+@Público(grita): ¡NEIL! ¡NEIL! ¡NEIL!
+[camara cara rana]
+> Se dice que un gran campeón no escucha al público. Escucha el agua debajo del círculo.
+rana: ...Está más alta.
+@Ume(grita): ¡Hermano! ¡Hermano, se metió a la escuela!
+rana: ¿Quién se metió?
+@Ume: El agua.
+[silencio]
+[lugar pantano noche lluvia]
+[titulo "La última caída"]
+[musica pantano]
+[pon rana -1.1]
+[entra oso 1.2]
+oso: Me dijeron que aquí nadie empuja al campeón.
+rana(serio): Te dijeron bien. ¿Puede ser después de comer?
+oso(serio): Yo empujo troncos.
+[camara cara rana]
+rana: Mi pueblo se está ahogando y yo aquí, con cuarenta mil personas mirándome la panza. Terminemos rápido.
+oso: ¿Cuánto tiempo tienes?
+rana: Un combate.
+[hace rana shiko]
+oso(grita): ¡Entonces que valga!
+--- oso pantano
+[lugar pantano noche lluvia]
+[pon rana -0.6]
+[pon oso 1 herido]
+[cae oso]
+@Público(grita): ¡DIEZ! ¡DIEZ TORNEOS!
+[camara cara rana]
+> Le trajeron la copa, la cuerda y un pez dorado del tamaño de un niño. Neil miró la orilla del círculo.
+[camara lejos]
+[va rana -3]
+> Y la cruzó. Caminando. Hacia afuera.
+@Ume: Hermano... perdiste.
+rana: Ya sé.
+[levanta oso]
+oso: Oye. Campeón. Se te olvidó la copa.
+[signo rana puntos]
+rana: Quédatela. Sirve para sacar agua.
+
+=== Un dedo cada año | Terrazas de arroz
+[motivo "Su pueblo se ahoga y acaba de pisar el único charco de alguien que se está quedando sin río." "La abuela de Ryder riega el arroz con una taza. Le dijeron que el agua se la llevó una rana."]
+[lugar pantano tinta lluvia]
+[musica tension]
+[pon rana 0]
+[camara lejos]
+> El agua ya había pasado los techos. No era agua limpia. Era agua que miraba.
+@Ume: Los viejos dicen que es la luna.
+rana: La luna no deja sello.
+[objeto carta "Un sello de cera sobre la compuerta: un pulpo de ocho brazos."]
+rana: Alguien cerró una puerta. Voy a buscar la llave.
+[quita]
+[lugar arrozal atardecer petalos]
+[musica arrozal]
+[entra rana -1.4]
+> Río abajo no sobraba el agua. Faltaba.
+@Voz entre la hierba: Quieto. Estás parado en el último charco.
+[entra tigre 1.4]
+[camara cara tigre]
+tigre(serio): Tu pueblo se quedó con mi río.
+rana(enojo): ¿Quedárselo? ¡Mi hermana duerme en un techo!
+tigre: Y mi abuela riega el arroz con una taza.
+[camara dos]
+rana(serio): No vine a pelear, soldado.
+tigre: Yo tampoco. Quítate de ahí.
+rana(harto): Pesa mucho moverme.
+[gag grillos]
+[ataca tigre rana hp]
+[silencio]
+rana(serio): ¿Ya?
+tigre(sorpresa): ...Ni un paso.
+rana(harto): Siempre es lo mismo. Uno va caminando, y siempre es lo mismo.
+--- tigre arrozal viento
+[lugar arrozal noche petalos]
+[pon rana -0.8]
+[pon tigre 0.9 herido]
+tigre: Tienes razón. Yo también. Así empiezan las guerras.
+rana: A mí me sobra y a ti te falta.
+[camara cara tigre]
+tigre: Entonces alguien está parado en medio.
+rana: Alguien muy grande.
+tigre: O una puerta muy chiquita. Si alguien quiere que dos pueblos se maten, nada más cierra una llave.
+[objeto lampara "Le regaló una brasa de su lámpara."]
+tigre(serio): Llévate la luz. Me la devuelves cuando me devuelvas el río.
+[quita]
+rana: Te lo voy a traer cargando.
+
+=== El cliente sin ojos | El barrio
+[motivo "El perro sabe dónde está la casa de la marea, y le pagan por no decirlo. Neil no tiene tiempo de preguntar bonito." "Zac tiene que juntar la renta de veinte chamacos. Nunca había odiado tanto un trabajo."]
+[lugar calle noche lluvia]
+[musica gimnasio]
+> En la ciudad, las direcciones se compran. Algunas se cobran a golpes.
+[pon perro 0.9]
+[entra rana -1.3]
+perro(orgullo): Cerrado. Hoy cuido la puerta.
+rana: ¿De quién es?
+perro(duda): De un señor que paga por adelantado y no se quita el sombrero. Tampoco parpadea. Pero paga.
+rana: ¿Buscas pelea?
+perro: Busco la renta. Tengo veinte chamacos entrenando arriba y un casero que no cree en el deporte.
+[camara cara rana]
+rana: Yo busco la casa de la marea.
+perro(picaro): Qué chistoso. Eso es justo lo que me pagan por no decir.
+[ataca rana perro sp2 cae]
+[camara dos]
+[levanta perro]
+perro(rie): ¡Ándale! ¡Ya extrañaba uno que empujara!
+--- perro calle contrarreloj
+[lugar calle noche lluvia]
+[pon rana -0.8]
+[pon perro 0.9 herido]
+perro(harto): Ya, ya. Me rindo. Traes un camión en cada mano.
+rana(orgullo): Son dos camiones. Uno por mano.
+perro(harto): Eso dije.
+[gag redoble]
+rana: ¿Quién te contrató?
+perro: Mira tú mismo. Ahí está el contrato.
+[objeto carta "Firmado con una palma. Cuatro dedos. Membranas."]
+[silencio]
+[camara cara rana]
+rana: Esa mano...
+perro: Pues sí. Por eso te dejé llegar tan cerca. Creí que venías a pagar.
+rana: Esa mano es mía.
+[tiembla]
+[musica traicion]
+> Doce años atrás, un hombre con ocho sombras le había pagado por empujar una puerta. Neil era joven y tenía hambre. No preguntó qué había del otro lado.
+
+=== Agua negra | Arena Canal
+[motivo "Abrió una esclusa sin avisar y durmió a los niños del canal. Se subió al ring sabiendo que se lo merece." "Neil inundó su canal. Hoy no hay función, no hay chistes y no hay dos de tres."]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0.8]
+[entra rana -1.4]
+ajolote(grita): ¡Y EN ESTA ESQUINA, EL JITOMATE QUE SE SALIÓ DEL CÍRCULO!
+rana(harto): Soy rana.
+[gag disco]
+ajolote(duda): ¿Rana... de jitomate?
+rana(serio): Rana tomate. Así se llama la especie. Búscala.
+ajolote(orgullo): ¡Y yo no soy pez! ¿Ves? Ya nos entendemos.
+[gag redoble]
+ajolote(picaro): Tampoco eres puntual. Siéntate, campeón. Te invito un elote y me cuentas por qué traes cara de funeral.
+[camara cara rana]
+rana(serio): Primero el elote.
+[gag grillos]
+[espera 1]
+rana: Voy a abrir una compuerta. Mi pueblo está debajo del agua.
+ajolote: ¡Pues ábrela! ¿Qué esperas, aplausos?
+rana: ¿Y tú por qué peleas?
+[camara cara ajolote]
+[musica tristeza]
+ajolote(triste): Porque cada domingo vienen cuatrocientos a gritar mi nombre, y mientras gritan nadie se acuerda de que el canal se está muriendo.
+[camara dos]
+> Neil abrió la primera esclusa esa misma noche. Solo un poquito. Solo para probar.
+[negro]
+[lugar arena tinta]
+[musica traicion]
+[pon rana -1.2]
+[pon ajolote 1 herido]
+ajolote(grita): ¿QUÉ HICISTE?
+rana: Abrí una. La más chica.
+ajolote: ¡Esa agua negra salió por MI canal! ¡Tengo a los chiquitos flotando dormidos!
+[camara cara rana]
+> Lo que se quita de un lado cae en otro. Nadie se lo había explicado. Tampoco lo había preguntado.
+ajolote(grita): ¡Súbete al ring! ¡A ESTO SÍ TE VOY A OBLIGAR!
+--- ajolote arena furia
+[lugar arena amanecer]
+[musica alianza]
+[pon rana -0.9 herido]
+[pon ajolote 0.8 herido]
+[camara dos]
+rana: Pégame otra vez. Me lo gané.
+ajolote: Ya me cansé, gordo.
+> Se sentaron en la lona. Entre los dos cerraron la esclusa con las manos.
+ajolote: Si la abres de un lado, se muere el otro.
+rana: Entonces hay que abrirla desde el fondo.
+ajolote: Eso está en la casa del viejo.
+[camara cara ajolote]
+ajolote(picaro): Trato: tú cargas la puerta, yo nado. Y si me vuelves a inundar, te hago bolsa.
+rana: Trato.
+[aura rana]
+[aura ajolote]
+[titulo "Alianza: el agua de los dos"]
+
+=== El que no hace ruido | El barco
+[motivo "Ese Marc brinca y la madera no cruje. Neil ha oído diez mil pies: esos no son de nadie vivo." "No es Marc. Se subió al barco para contar cuántos son y cuál tiene más miedo."]
+[lugar barco noche]
+[musica muelle]
+[viaja rana barco]
+> El barco salió con once pasajeros. Al amanecer, Neil contó doce sombras.
+[pon rana -1.2]
+[pon mono 1]
+mono(alegre): ¡Señor panza! ¿Jugamos?
+[signo rana vena]
+rana(harto): Es músculo.
+mono(duda): ¿Todo?
+rana(orgullo): Todo.
+[gag grillos]
+rana(miedo): Estoy contando.
+mono: ¿Qué cuentas?
+rana(serio): Pisadas. En mi oficio, el que oye el pie gana la salida.
+[camara cara mono]
+rana: Tú brincas y la madera no cruje.
+[silencio]
+mono: Será que peso poquito.
+rana: Mi hermana pesa menos que tú y cruje.
+[camara dos]
+[musica bosque]
+mono(rie): ¡Qué viejito tan miedoso! ¡Ven! ¡Baila!
+[ataca mono rana sp2]
+--- mono barco
+[lugar barco noche lluvia]
+[pon rana -0.9]
+[pon mono 1.1 herido]
+[cae mono]
+mono: ¡Ganaste! ¡Me caí! ¡Pum!
+[camara cara rana]
+rana: Dijiste «pum» después de caerte.
+mono: ¿Y?
+rana: Marc cae a tiempo. Todos lo dicen.
+[levanta mono]
+[sale mono]
+[objeto tinta "Donde había caído, la madera quedó mojada. De negro."]
+> Neil no se lo contó a nadie. Fue el segundo error de su vida.
+
+=== La mano en la puerta | La escalera de la montaña
+[motivo "Trae un secreto en la palma cerrada, y la única que puede leerle la llave no lo va a ayudar sin saberlo." "Lucy no carga puertas con mentirosos. Quiere saber si Neil empuja para abrir o para castigarse."]
+[lugar escalera amanecer nieve]
+[musica dojang]
+[viaja rana escalera]
+[pon gato 0.9]
+[entra rana -1.4]
+gato: Tú eres el que quiere la llave.
+rana: Tú eres la que quiere quemar el Pergamino.
+gato: La llave está escrita adentro. Si lo quemo, no abres tu puerta.
+rana: Si no lo quemas, mi pueblo vive.
+gato: Y todos los demás se pudren.
+[camara cara gato]
+> Lucy se acomodó los lentes. No para ver mejor. Para que él supiera que lo estaba viendo.
+gato: Hay algo que no me estás diciendo.
+[camara cara rana]
+rana: ...
+gato: Traes la palma cerrada desde que llegaste. Y no te acabaste la sopa.
+[silencio]
+[musica tristeza]
+rana: Fui yo.
+rana: La puerta de Kawazu. La empujé yo, hace doce años. Me dieron tres monedas y una copa de arroz.
+[objeto moneda "Todavía las traía. Nunca pudo gastarlas."]
+gato: ¿Sabías lo que era?
+rana: No pregunté.
+[quita]
+[camara cara gato]
+gato: Yo me caí cuatrocientas trece veces por no preguntar a qué distancia estaba el suelo.
+rana: ¿Y eso qué?
+gato: Que ahora pregunto. Pégame. Quiero saber si empujas para abrir o para castigarte.
+--- gato escalera
+[lugar escalera dia nieve]
+[musica alianza]
+[pon gato 0.7 herido]
+[pon rana -0.8]
+gato: Para abrir.
+rana: ¿Cómo sabes?
+gato: Al final me detuviste para que no rodara por la escalera.
+[camara dos]
+rana(pena): Reflejo.
+gato(serio): Ese no se entrena.
+[camara cara gato]
+gato: Primero leemos la llave. Luego lo quemo. Tú cargas, yo pateo.
+rana: ¿Y si el viejo no quiere?
+gato(picaro): Entonces pateo primero.
+[gag redoble]
+[titulo "Alianza: la patada y la puerta"]
+
+=== El campeón que no se movió | La compuerta
+[motivo "Es el campeón que se quedó adentro del círculo mientras su pueblo se hundía. No lo va a dejar ahí parado." "Le aplaude el agua desde hace doce años. Para él, dar un paso atrás es lo mismo que morirse."]
+[lugar compuerta tinta lluvia]
+[musica abismo]
+[pon rana -1.2]
+[camara lejos]
+> La compuerta de Kawazu medía lo que cuarenta luchadores. Alguien la estaba esperando recargado en ella.
+[pon eco=rana 1.4 sombra grande "El que nunca salió"]
+[camara bajo eco]
+eco: Diez torneos. Once. Veinte. Yo sigo adentro del círculo.
+rana: ¿Y quién te aplaude?
+eco: Todos.
+rana: ¿Quién?
+[camara cara eco]
+eco: ...El agua.
+[camara dos]
+eco: Tú diste un paso atrás. Uno. Te lo van a cobrar toda la vida.
+[camara cara rana]
+[musica tristeza]
+rana: Lo doy otra vez. Cada mañana. Me despierto, me acuerdo de la copa y del pez dorado, y vuelvo a salir caminando.
+eco: Eres un cobarde.
+[aura rana]
+[musica ultima]
+rana(grita): ¡SOY EL HERMANO DE UME!
+[hace rana shiko]
+--- rana~ compuerta luz:tinta unico
+[lugar compuerta amanecer]
+[musica tristeza]
+[pon rana 0 herido]
+> El otro Neil se deshizo sin caerse. Hasta el final cuidó que no lo vieran en el suelo.
+rana: Ya. Ya descansa.
+[camara cara rana]
+> Neil puso las dos palmas en la puerta. La misma marca, doce años más grande.
+rana(triste): Falta la llave.
+
+=== Lo que la puerta detenía | La casa de la marea
+[motivo "La única llave de la compuerta la tiene este hombre, y sin ella Kawazu se queda abajo del agua." "Maestro Andre le pagó a un muchacho con hambre para cerrar el mundo. Quiere ver en qué se convirtió."]
+[lugar pasillo noche]
+[musica tension]
+[viaja rana pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.1]
+[entra rana -1.3]
+pulpo(picaro): El joven de las palmas grandes. Has engordado.
+[signo rana vena]
+rana(harto): Músculo.
+rana: Vengo por la llave.
+pulpo: ¿Nunca te preguntaste por qué te pagué?
+rana: Todas las noches.
+[camara cara pulpo]
+pulpo: Al otro lado de esa puerta no está el mar. Está todo lo que guardé. Tu pueblo se moja los pies para que el mundo no se ahogue.
+[silencio]
+[camara cara rana]
+[musica traicion]
+rana: Pudo decírmelo.
+pulpo: No habrías empujado.
+rana(enojo): ¡Habría EMPUJADO y habría sacado a mi gente antes!
+[tiembla]
+[camara cara pulpo]
+> El Maestro bajó tres de sus brazos. En mil años nadie le había señalado un error tan sencillo.
+pulpo(sorpresa): ...Avisar.
+[signo pulpo foco]
+rana(enojo): ¡AVISAR!
+pulpo: Si la abres, sube lo que está abajo.
+[camara bajo rana]
+rana: Entonces no la abro solo.
+[hace rana shiko]
+pulpo(grita): ¡Demuéstrame que esas manos ya saben preguntar!
+--- pulpo tatami +1
+[lugar tatami amanecer]
+[musica alianza]
+[pon rana -0.8]
+[pon pulpo 0.9 herido]
+[cae pulpo]
+rana: ¿La llave?
+pulpo: La traes puesta desde hace doce años.
+[camara cara rana]
+> Miró sus palmas. Cuatro dedos. Membranas. El sello nunca fue de cera.
+[levanta pulpo]
+pulpo: Solo abre con la mano que la cerró. Pensé que si te lo decía, no dormirías.
+rana: No duermo.
+pulpo: Yo tampoco. Lo siento, muchacho.
+pulpo: Hay otra manera. Ganaste la última hoja. Lo que escribas ahí, amanece cierto.
+[camara cara pulpo]
+pulpo: Podrías escribir que nunca empujaste.
+[silencio]
+[camara cara rana]
+> Doce años sin dormir caben en una línea.
+[escribe rana "Que yo nunca haya empujado esa puerta"]
+
+=== FIN I | Cuarenta copas
+[mundo rana "Cuarenta copas"]
+[lugar pantano oro petalos]
+[musica pantano]
+[pon rana 0]
+[camara bajo rana]
+@Público(grita): ¡CUARENTA! ¡CUARENTA TORNEOS!
+> El pueblo estaba seco, contento y lleno de copas. Había una estatua de Neil. Había otra estatua mirando a la primera.
+[camara dos]
+[entra chico=rana 1.6 chico tono:60 "Un aprendiz"]
+rana(alegre): ¿Vienes a entrenar, muchacho?
+chico(duda): ¿Para qué, campeón? Si siempre va a ganar usted.
+[silencio]
+[camara cara rana]
+rana(duda): Pero tú tienes buenas piernas.
+chico(calma): Son para aplaudir más alto.
+[sale chico]
+[lugar pantano oro ninguno]
+[musica tristeza]
+[pon rana 0]
+[camara lejos]
+> El círculo se quedó solo. Nadie entró en diez años. Todo Kawazu brillaba, y todo lo que brillaba era él.
+@Ume(alegre): ¿Cenamos, hermano? ¡Hay de todo!
+[camara cara rana]
+> Se sirvió cuarenta y tres platos. No le supo a nada. Un sol que no se mete nunca no alumbra: quema.
+[camara lejos]
+> En ese pueblo no hay noche. Las plantas crecieron muy rápido el primer año. Luego ya no creció ninguna.
+[titulo "Final I: El deseo"]
+
+=== FIN II | El pantano respira
+[mundo rana "Cuarenta copas"]
+[lugar pantano oro petalos]
+[musica pantano]
+[pon rana 0]
+[camara bajo rana]
+@Público(grita): ¡CUARENTA! ¡CUARENTA TORNEOS!
+> El pueblo estaba seco, contento y lleno de copas. Había una estatua de Neil. Había otra estatua mirando a la primera.
+@Ume(alegre): ¡Hermano! ¡Ganaste otra vez!
+rana(orgullo): ¿Y ahora contra quién?
+@Ume(duda): Contra ti. Ya no queda nadie más.
+[gag grillos]
+[camara cara rana]
+rana(duda): ¿Cómo que nadie?
+[lugar abismo hondo burbujas]
+[musica abismo]
+[pon rana 0]
+[camara lejos]
+> Caminó hasta la orilla del círculo. Del otro lado no había campo. Había mar. Y abajo del mar, techos.
+> En el fondo seguía prendida una lámpara. Había una campana de box, un canal con sus trajineras, un patio con dos tazas.
+[camara cara rana]
+rana(triste): La puerta no era para ahogarnos. Era para que no se ahogaran ellos.
+@Ume(duda): ¿Quiénes, hermano?
+[silencio]
+rana(serio): Gente a la que tampoco le pregunté.
+[lugar compuerta oro]
+[musica tension]
+[pon rana 0]
+> Volvió a la puerta con cuarenta copas y las mismas palmas.
+[hace rana shiko]
+[camara bajo rana]
+rana(grita): ¡AVISEN A TODOS! ¡VOY A EMPUJAR!
+[tiembla]
+[destello]
+[lugar tatami amanecer]
+[musica alianza]
+[pon rana -0.8]
+[pon pulpo 0.9 herido]
+[camara dos]
+pulpo(sorpresa): Lo borraste.
+rana: Prefiero no dormir. Venga conmigo. Y traiga cubetas.
+pulpo(orgullo): Puedo con ocho.
+rana(harto): Presumido.
+[gag redoble]
+[negro]
+[lugar compuerta amanecer]
+[musica alianza]
+[pon rana 0]
+[pon ajolote -1.6]
+[pon oso 1.6]
+[pon tigre 2.8]
+ajolote: ¿Avisaste a todos?
+rana: Puerta por puerta.
+oso: ¿Qué hago?
+rana: Lo mismo que yo, pero de aquel lado.
+[camara bajo rana]
+[aura rana]
+rana(grita): ¡HAKKEYOI!
+[tiembla]
+[destello]
+[lugar pantano dia petalos]
+[musica esperanza]
+> El agua tardó tres noches en bajar. Salieron los techos. Después las puertas. Después, un círculo de arcilla.
+[pon rana -0.5]
+[pon tigre 1.2]
+tigre(calma): Mi río llegó. Traía dos sandalias y un pez dorado del tamaño de un niño.
+rana(rie): ¡Ese es mío!
+@Ume: ¡Hermano! ¡El círculo quedó más grande!
+rana: Mejor. Así caben más.
+[lugar club dia]
+[musica alianza]
+[pon rana 0]
+[pon oso -1.5]
+[pon gato 1.4]
+[camara lejos]
+> Con la copa vendida pagaron los camiones. Dos pueblos que no se hablaban desde la inundación llegaron al mismo tatami.
+oso(duda): ¿Quién contra quién?
+[signo gato puntos]
+rana: Nadie contra nadie. Se llama Artes Marciales por la Paz. Empujas, te empujan, y al final te da la mano el que te tiró.
+[camara cara gato]
+gato(picaro): Funciona mejor si primero comen.
+[camara cara rana]
+rana(orgullo): Traje cuarenta y tres ollas.
+oso(duda): ¿Y los demás qué van a comer?
+[gag grillos]
+[zukon rana]
+[lugar pantano amanecer petalos]
+[musica esperanza]
+[pon rana -0.5]
+[camara lejos]
+[hace rana shiko]
+> Todas las mañanas levanta una pierna y la deja caer. El pueblo entero sabe que son las seis.
+[titulo "Neil: fin"]
+[negro]
+[lugar pantano noche lluvia]
+[musica tension]
+[pon rana 0]
+[camara cerca rana]
+@Ume: Hermano... el agua ya bajó toda, ¿verdad?
+rana(calma): Toda.
+@Ume: Entonces, ¿quién está tocando la puerta?
+[tiembla]
+[silencio]
+[titulo "La marea recuerda"]
+
+=== FIN III | Que se vean los demás
+[lugar tatami amanecer]
+[musica tatami]
+[pon rana -0.8 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+> Leyó su propia línea antes de que se secara. «Que yo nunca haya empujado esa puerta». Le pasó la palma por encima, y se la llevó toda.
+pulpo(duda): Entonces vas a cargar con eso.
+rana(serio): Es músculo. Aguanta.
+[negro]
+[lugar pantano dia]
+[musica tension]
+[pon rana 0]
+[camara lejos]
+> Abrió la compuerta avisando puerta por puerta. Bajó el agua. Y cuando todo Kawazu salió a aplaudirle, Neil se subió al círculo y levantó la mano.
+rana(serio): No aplaudan. Tengo que decir algo.
+[camara cara rana]
+[silencio]
+rana(triste): La puerta la cerré yo. Hace doce años. Me pagaron tres monedas y un arroz. El agua, los techos, la escuela. Fui yo.
+[silencio]
+[camara lejos]
+> No se oyó ni una rana. Que en Kawazu es muchísimo decir.
+@Ume: Ya sabía.
+[camara cara rana]
+rana(sorpresa): ...¿Qué?
+@Ume(llora): Desde esa noche. No te acabaste el plato. Tú nunca dejas el plato. Yo me lo comí, hermano. Me lo comí, y nunca te pregunté.
+[silencio]
+[camara cara rana]
+rana(llora): Tenías hambre.
+@Ume(llora): Los dos teníamos.
+[negro]
+[lugar pantano atardecer]
+[musica esperanza]
+[pon rana -0.6]
+[camara lejos]
+> El pueblo votó. Lo castigaron con un año de acarrear agua, lavar cuarenta y tres ollas diarias y no volver a competir. A Neil le pareció poco. Las ollas, en cambio, le parecieron una delicia.
+[negro]
+[lugar pantano amanecer petalos]
+[musica pantano]
+[pon chico=rana 0.9 chico tono:60 "Una rana flaquita"]
+[pon rana -1.1]
+[camara dos]
+> Una mañana se encontró a alguien en la orilla del círculo, juntando su arroz del piso.
+chico(pena): Me lo tiraron. Dicen que estoy muy flaco para el sumo.
+rana(serio): ¿Te metiste con ellos?
+chico: No, señor. Estaba comiendo.
+[silencio]
+[camara cara rana]
+> Neil conocía ese plato.
+rana(calma): Siéntate. Te sirvo otro. Y mientras comes, dime hacia dónde miras cuando sale el sol.
+[negro]
+[lugar pantano oro petalos]
+[musica victoria]
+[pon chico=rana 0 chico tono:60 "El nuevo campeón"]
+[pon rana -2.6]
+[camara lejos]
+@Público(grita): ¡FLACO! ¡FLACO! ¡FLACO!
+[lamina rana verdad]
+> Cuarenta mil personas gritaban otro nombre. Nadie estaba viendo a Neil. Estaba en la orilla, con una olla abajo del brazo y la cara mojada.
+[quita]
+@Ume(picaro): ¿Lloras porque ya no te gritan a ti?
+[camara cara rana]
+rana(amor): No. Es que mira nada más cómo brilla.
+[camara lejos]
+[sonido desbloquea]
+> Es rojo, es redondo y está pesadísimo. Sale todas las mañanas a las seis. Y cuando sale, los demás se ven.
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "Neil: fin"]

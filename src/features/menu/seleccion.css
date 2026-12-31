@@ -1,0 +1,80 @@
+/* La rueda: los once luchadores giran alrededor del emblema del club. */
+.screen .select { grid-template-columns: minmax(0, 1fr) minmax(430px, 62vh) minmax(0, 1fr); gap: 0; }
+.screen .select--solo { grid-template-columns: minmax(0, 1.2fr) minmax(430px, 66vh); }
+.screen .select__center { gap: 6px; align-items: center; z-index: 2; }
+.screen .select__center .slant, .screen .select__center > button { align-self: center; }
+
+.screen .roster { position: relative; display: block; width: max(230px, min(100%, 60vh, 100vh - 300px)); aspect-ratio: 1; margin: 0 auto; }
+.screen .roster::before { content: ''; position: absolute; inset: 27%; background: var(--sello) center / contain no-repeat; filter: drop-shadow(0 6px 0 rgba(10, 6, 30, .55)); animation: gira-aro 60s linear infinite; }
+.screen .roster::after { content: ''; position: absolute; inset: 9%; border: 5px solid rgba(255, 247, 230, .16); border-radius: 50%; }
+.screen .roster button { --a: calc(var(--i) * 360deg / 11 - 90deg); position: absolute; z-index: 1; left: calc(50% + cos(var(--a)) * 41%); top: calc(50% + sin(var(--a)) * 41%); width: 22%; padding: 0; translate: -50% -50%; border-radius: 50%; }
+.screen .roster button::before { content: ''; position: absolute; inset: -5%; border-radius: 50%; background: var(--tinta-c); }
+.screen .roster button::after { inset: -9%; border: 0; border-image: none; background: #8d88a6; mask: var(--enso) center / 100% no-repeat; rotate: calc(var(--i) * 33deg); filter: none; }
+.screen .roster .select-icon { position: relative; border-radius: 50%; }
+.screen .roster button:hover::after, .screen .roster button:focus-visible::after { background: var(--crema); filter: none; }
+.screen .roster button[data-p1='true']::after { background: var(--aura); filter: none; } .screen .roster button[data-p2='true']::after { background: var(--aura); filter: none; }
+/* los dos eligieron al mismo: medio aro de cada color */
+.screen .roster button[data-p1='true'][data-p2='true']::after { background: linear-gradient(90deg, var(--aura) 50%, var(--aura-2) 50%); rotate: 0deg; }
+.screen .roster button[data-p1='true'], .screen .roster button[data-p2='true'] { z-index: 2; scale: 1.2; }
+.screen .roster button:is([data-p1='true'], [data-p2='true']) > :last-child::after { content: none; }
+.screen .roster button[data-p1='true'] { --quien: 'J1'; } .screen .roster button[data-p2='true'] { --quien: 'J2'; } .screen .roster button[data-p1='true'][data-p2='true'] { --quien: 'J1 J2'; } .screen .select--solo .roster button[data-p1='true'] { --quien: '¡Tú!'; }
+.screen .roster button:is([data-p1='true'], [data-p2='true']) .select-icon { box-shadow: 0 0 0 3px var(--tinta-c); }
+.screen .roster button b.quien { position: absolute; z-index: 3; left: 50%; bottom: -13%; translate: -50% 0; font: 400 25px/1 var(--titulo); color: var(--crema); -webkit-text-stroke: 7px var(--tinta-c); paint-order: stroke fill; white-space: nowrap; }
+.screen .roster button b.quien::before { content: var(--quien, ''); }
+/* a los dos de abajo la marca les va arriba: no pisa los botones */
+.screen .roster button:is(:nth-child(6), :nth-child(7)) b.quien { bottom: auto; top: -12%; }
+
+/* interruptores de brocha */
+.screen .pair { display: flex; justify-content: center; gap: 0; }
+.screen .pair button { position: relative; isolation: isolate; min-height: 44px; padding: 4px 34px 6px 26px; border: 0; background: none; box-shadow: none; font: 400 24px/1 var(--titulo); color: rgba(255, 247, 230, .72); }
+.screen .pair button::before { content: ''; position: absolute; inset: 0; z-index: -1; background: rgba(16, 12, 22, .82); mask: var(--tajo-fondo) center / 100% 100% no-repeat; }
+.screen .pair button + button { margin-left: -14px; } .screen .pair button + button::before { scale: -1 1; }
+.screen .pair button[aria-pressed='true'] { background: none; color: var(--tinta-c); } .screen .pair button[aria-pressed='true']::before { background: #ffc62e; }
+.screen .pair button:is(:hover, :focus-visible) { background: none; outline: 0; } .screen .pair button:not([aria-pressed='true']):is(:hover, :focus-visible)::before { background: #a5231f; }
+
+/* los dos peleadores mandan: grandes y pegados al centro */
+.screen:has(.select) .screen__head { position: relative; z-index: 3; }
+.screen .select__stage { top: -18%; bottom: 13%; }
+/* el nombre del arte empieza debajo del botón de volver */
+.screen .select__card[data-side='izq'] .select__arte { top: 11.5%; }
+/* el lienzo se ensancha por detrás de la rueda: el tamaño del peleador lo da el alto, no el ancho de la ficha */
+.screen .select__card[data-side='izq'] .select__stage { left: -23%; right: -41%; } .screen .select__card[data-side='der'] .select__stage { left: -41%; right: -23%; }
+.screen .select__card .select__arte { left: 11%; width: 12.5%; } .screen .select__card .select__arte[data-upright='false'] { width: 33%; }
+.screen .select__card[data-side='der'] .select__arte { left: auto; right: 11.5%; }
+/* portátiles de 16:10 */
+@media (min-width: 961px) and (max-aspect-ratio: 17 / 10) { .screen .select__stage { bottom: 17%; } .screen .select__card[data-side='izq'] .select__stage { left: -27%; right: -45%; } .screen .select__card[data-side='der'] .select__stage { left: -45%; right: -27%; } .screen .select__card[data-side='izq'] .select__arte { top: 14%; left: 13.5%; } }
+/* casi cuadradas (4:3, 5:4): el peleador sube al hueco de arriba y su arte queda detrás, como cartel */
+@media (min-width: 961px) and (max-aspect-ratio: 3 / 2) {
+  .screen .select__stage { top: 4%; bottom: 41%; }
+  .screen .select__card[data-side='izq'] .select__stage { left: -62%; right: -48%; } .screen .select__card[data-side='der'] .select__stage { left: -48%; right: -62%; }
+  .screen .select__card[data-side='izq'] .select__arte, .screen .select__card[data-side] .select__arte { left: 30%; right: auto; top: 3%; width: 42%; height: 74%; opacity: .34; } .screen .select__card[data-side='der'] .select__arte { left: 27%; }
+  .screen .select__card[data-side='izq'] .select__arte[data-upright='false'], .screen .select__card[data-side='der'] .select__arte[data-upright='false'] { top: -4%; height: 40%; }
+}
+.screen .select__info::before { inset: -70px -60px -18px; background: linear-gradient(transparent, rgba(10, 8, 34, .78) 46%, rgba(10, 8, 34, .92)); }
+/* el nombre va en un renglón, por largo que sea: así no le tapa la cara a nadie */
+.screen .select__info h2 { --hueco: calc((94vw - max(430px, 62vh)) / 2); font-size: clamp(30px, calc(var(--hueco) / (var(--letras, 6) * .52 + .3)), max(38px, min(5.6vw, 88px))); white-space: nowrap; line-height: .86; text-shadow: none; -webkit-text-stroke: 12px var(--tinta-c); paint-order: stroke fill; }
+.screen .select--solo .select__info h2 { --hueco: calc(94vw - max(430px, 66vh)); }
+.screen .select__info .tag { font: 400 24px/1 var(--titulo); color: var(--crema); background: none; padding: 0; -webkit-text-stroke: 6px var(--tinta-c); paint-order: stroke fill; }
+/* el texto pasa por encima del cuerpo: cada letra lleva su orilla de tinta */
+.screen .select__info :is(p, q) { -webkit-text-stroke: 5px var(--tinta-c); paint-order: stroke fill; } .screen .select__info .role { -webkit-text-stroke: 0; }
+.screen .stats { gap: 2px; margin-top: 6px; } .screen .stats li { font: 400 20px/1 var(--titulo); grid-template-columns: 92px 1fr; }
+.screen .stats li { display: grid; } .screen .stats i { position: relative; height: 13px; transform: none; background: none !important; } .screen .stats i::before { content: ''; position: absolute; inset: 0; background: var(--aura, #ffc62e); mask: var(--asta-fina) center / 100% 100% no-repeat; transform: scaleX(-1); }
+
+.screen .select__info .role { position: relative; isolation: isolate; display: inline-block; margin-left: 4px; padding: 3px 22px 5px 14px; border: 0; background: none; border-radius: 0; font: 400 20px/1 var(--titulo); color: var(--crema); } .screen .select__info .role::before { content: ''; position: absolute; inset: 0; z-index: -1; background: #c4182a; mask: var(--tajo) center / 100% 100% no-repeat; }
+.screen .select__card[data-side='der'] .role { padding: 3px 14px 5px 22px; } .screen .select__card[data-side='der'] .role::before { scale: -1 1; }
+
+/* los colores: cinco pruebas de tinta en la paleta de cada luchador */
+.screen .tonos { display: flex; align-items: center; gap: 2px 10px; margin: 0 0 6px; flex-wrap: wrap; }
+.screen .select__card[data-side='der'] .tonos { flex-direction: row-reverse; }
+.screen .tonos__nombre { order: 2; margin: 0; font: 400 23px/1 var(--titulo); color: var(--crema); -webkit-text-stroke: 6px var(--tinta-c); paint-order: stroke fill; white-space: nowrap; }
+.screen .tonos__fila { display: flex; align-items: center; }
+.screen .tonos__color { position: relative; width: 38px; height: 40px; padding: 0; border: 0; background: none; box-shadow: none; transition: scale .14s; }
+.screen .tonos__color::before { content: ''; position: absolute; inset: 0; background: var(--tinta-c); mask: var(--bloque) center / 100% 100% no-repeat; }
+.screen .tonos__color i { position: absolute; inset: 5px; background: linear-gradient(118deg, var(--pelo) 50%, var(--ropa) 50.5%); mask: var(--bloque) center / 100% 100% no-repeat; }
+.screen .tonos__color:nth-child(even)::before, .screen .tonos__color:nth-child(even) i { scale: -1 1; }
+.screen .tonos__color:nth-child(even) i { background: linear-gradient(62deg, var(--ropa) 50%, var(--pelo) 50.5%); }
+.screen .tonos__color:is(:hover, :focus-visible) { background: none; scale: 1.12; outline: 0; } .screen .tonos__color:is(:hover, :focus-visible)::before { background: var(--crema); }
+.screen .tonos__color[aria-pressed='true'] { z-index: 1; scale: 1.24; margin: 0 5px; } .screen .tonos__color[aria-pressed='true']::before { inset: -1px; background: var(--crema); }
+.screen .tonos__color:disabled { opacity: .3; scale: .86; }
+.screen .tonos__tecla { min-width: 0; margin-left: 8px; padding: 4px; border: 0; background: none; box-shadow: none; } .screen .tonos__tecla .glyph__key { min-width: 30px; height: 29px; font-size: 16px; }
+.screen .select__card[data-side='der'] .tonos__tecla { order: -1; margin: 0 8px 0 0; }

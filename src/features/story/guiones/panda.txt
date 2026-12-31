@@ -1,0 +1,561 @@
+=== ORIGEN | Los dos golpes · Pam Pam, antes de la calma
+[lugar templo recuerdo petalos]
+[musica recuerdo]
+[pon panda -0.4 "El joven monje"]
+[camara lejos]
+> En el monasterio lo ponían a cargar el agua, porque cargaba por diez. También lo ponían a lavar las tazas, y ahí duraban poco.
+[sonido bone]
+panda(pena): ...Otra, maestro.
+@El abad(serio): Tu mano no sabe cuánto pesa, muchacho. Eso no es fuerza. Es descuido.
+[camara cara panda]
+> Era educado, puntual y correcto. Pedía permiso para entrar a su propio cuarto. Y tenía una sola cosa que no sabía soportar.
+[negro]
+[lugar templo atardecer polvo]
+[musica tension]
+[pon panda -1.6 "El joven monje"]
+[pon jefe=tigre 0.6 grande tono:-30 "El cobrador"]
+[pon chico=perro 1.9 chico "Un niño del pueblo"]
+[camara dos]
+> Cada otoño bajaban los cobradores del señor de la guerra. Ese año ya no quedaba arroz, así que se iban a llevar a los niños.
+chico(grita): ¡Suélteme!
+jefe(harto): No llores. Es la ley.
+[camara cara panda]
+[signo panda vena]
+panda(serio): Con permiso, señor. Le voy a pedir que lo suelte.
+jefe(risa): ¿Y si no?
+[silencio]
+panda: Con permiso.
+[musica acabalo]
+[ataca panda jefe hp encaja]
+[tiembla]
+> Pam.
+[ataca panda jefe throw-f cae]
+[sonido bone]
+[tiembla]
+[destello]
+> Pam.
+[silencio]
+[camara suelo]
+> No hubo tercero. El hombre no se levantó. No se levantó esa tarde, ni al día siguiente. Sus piernas no volvieron a moverse.
+[lugar templo noche lluvia]
+[musica tristeza]
+[pon panda 0 "El joven monje"]
+[camara cerca panda]
+> El pueblo le hizo una fiesta. Le puso nombre: Pam Pam. Él se pasó la noche mirándose las manos.
+panda(llora): Tenía razón. Ellos eran los malos. ¿Por qué me siento así?
+@El abad: Porque tenías razón. Y aun así te pasaste.
+[camara cara panda]
+panda(serio): Entonces no vuelvo a cerrar la mano. Nunca.
+@El abad(duda): ¿Y cuando vuelvan los cobradores?
+[silencio]
+> No le contestó. Aprendió el Tai Chi, que es pelear con la mano abierta. Aprendió a servir el té sin romper la taza. Aprendió a quedarse quieto.
+[negro]
+[lugar templo recuerdo lluvia]
+[pon panda -0.6]
+[camara lejos]
+[lamina panda origen]
+> Tan bien aprendió, que muchos años después vio por la ventana a un cachorro empapado, tocando a la puerta. Y no se movió.
+[titulo "Pam Pam"]
+
+=== Treinta años de té | Patio del Tai Chi
+[motivo "Hace treinta años que no pelea. Antes de ir al torneo tiene que saber si todavía controla lo que carga." "Marc pide una pelea como quien pide postre. Quiere ver si las historias del abuelo son ciertas."]
+[lugar templo amanecer petalos]
+[musica templo]
+[pon panda 0]
+[camara cerca panda]
+> En treinta años Pam Pam no había perdido una pelea. Tampoco había tenido ninguna.
+panda: Agua. Hoja. Paciencia. El té es un combate donde nadie se cae.
+[objeto te "Servía dos tazas. La otra era para un amigo que nunca contestó sus cartas."]
+panda(picaro): Hoy tampoco vino, Maestro Andre. Me tomo la suya.
+[quita]
+[entra mono 1.6]
+[sonido puerta]
+mono(grita): ¡Abuelo Pam Pam! ¡Traigo correo y traigo hambre!
+panda: En ese orden, por favor.
+mono(pena): Me comí la carta.
+[gag disco]
+panda(calma): ...¿Y qué decía?
+mono(risa): ¡Es broma, abuelo! Nomás el sobre.
+[gag redoble]
+[objeto carta "Torneo del Equilibrio. El más fuerte escribirá la última hoja."]
+[camara cara panda]
+panda(serio): ...«El más fuerte».
+mono: ¿Qué pasa? Se le cayó la sonrisa.
+panda: Yo ayudé a escribir ese pergamino. Prometimos que nunca tendría dueño.
+panda(serio): La última hoja la dejamos en blanco. Lo que alguien escriba ahí, amanece cierto.
+mono(alegre): ¿Lo que sea? ¿Hasta tacos?
+panda(harto): Por eso la dejamos en blanco.
+[gag redoble]
+[quita]
+[camara dos]
+panda: Marc, necesito saber si todavía sé pelear.
+mono(rie): ¿Contra mí? ¡Abuelo, me va a doler reírme!
+mono(duda): Oiga, ¿y por qué le dicen Pam Pam?
+panda(calma): Porque nadie ha llegado al tercero.
+[gag grillos]
+[camara cara panda]
+panda(triste): ...Ni quiero que llegue.
+--- mono templo
+[lugar templo dia petalos]
+[pon panda -0.8]
+[pon mono 0.9 herido]
+mono(sorpresa): No me pegó ni una vez. Me caí solo. ¡Siete veces!
+panda(picaro): Tenías mucha prisa por llegar al suelo. Solo te acompañé.
+mono: ¿Va a ir al torneo?
+panda: Voy a ir a que sea el último.
+[sale panda]
+> Dejó el té servido. Las dos tazas.
+
+=== La cortesía del tigre | Terrazas de arroz
+[motivo "La sombra entra por donde uno se cuida menos. Pam Pam quiere enseñarle al soldado dónde está su hueco." "Ryder ya no confía en su guardia. Prefiere que se la rompa un amigo y no lo que ronda la lámpara."]
+[lugar arrozal atardecer petalos]
+[musica arrozal]
+[pon tigre 1.2]
+[entra panda -1.4]
+tigre(serio): Maestro Pam Pam. Mi abuela habla de usted. Dice que pesa menos que su sombrero.
+panda(orgullo): Tu abuela es una mentirosa encantadora. ¿Cómo está?
+tigre: Dando órdenes a las nubes.
+panda(duda): ¿Y le hacen caso?
+tigre(serio): Llueve cuando ella termina.
+[gag redoble]
+panda(serio): ¿Y tú, muchacho? ¿Ya duermes?
+tigre: Por turnos.
+panda: Vives solo.
+[silencio]
+[camara cara tigre]
+tigre(serio): Mi lámpara proyecta una sombra de más, maestro.
+[pon eco=tigre 3 sombra atras "?"]
+[tiembla]
+panda: No la mires. Las sombras son como los gatos: si las miras, vienen.
+[sale eco]
+[camara dos]
+panda: Tu guardia, muchacho. ¿Dónde duerme?
+tigre: Abajo. Siempre abajo.
+panda: Entonces ahí entrará. Déjame mostrarte.
+--- tigre arrozal
+[lugar arrozal noche petalos]
+[pon panda -0.8]
+[pon tigre 0.9 herido]
+tigre: Me levantó como quien levanta una hoja. Y no me lastimó.
+panda: Me tomó cuarenta años aprender lo segundo. Lo primero ya lo sabía.
+[objeto lampara "La llama dejó de temblar."]
+panda: Déjala encendida. Voy a necesitar luz para volver.
+
+=== Siete puertas | Gimnasio de la azotea
+[motivo "Le debe una puerta a este muchacho. Vino a pagarla, aunque la cuenta sea en golpes." "Es el maestro que lo vio empaparse y no hizo nada. Zac lleva años guardándole uno."]
+[lugar gimnasio noche chispas]
+[musica gimnasio]
+[pon perro 1]
+[entra panda -1.5]
+perro(harto): ¿Otro maestrito? ¿Viene a decirme que me falta filosofía?
+panda(calma): Vengo a pedir direcciones. Y agua caliente, si hay.
+perro: Yo lo conozco. ¡Usted estaba en la cuarta academia! ¡Me vio en la puerta y no dijo nada!
+[camara cara panda]
+[silencio]
+panda: ...Es cierto. Te vi bajo la lluvia. Pensé que otro abriría.
+perro(grita): ¡No abrió nadie!
+panda: No.
+[musica gimnasio]
+[camara dos]
+panda: Te debo una puerta, muchacho. Pega. No voy a esquivar la primera.
+--- perro gimnasio herido
+[lugar gimnasio noche chispas]
+[pon panda -0.8 herido]
+[pon perro 0.9 herido]
+perro: Usted pega como pidiendo perdón.
+panda: Es lo que estaba haciendo.
+perro: ...
+perro: Quédese a cenar, pues. Hay tacos. ¿Los pandas comen tacos?
+panda: Hoy sí.
+perro(sorpresa): Ese... ese era el plato.
+[gag grillos]
+panda(orgullo): Estaba crujiente.
+> Comió once. No era paz interior. Se le parecía mucho.
+
+=== El árbol que camina | Palestra de Olimpia
+[motivo "A Adán se le olvidó la mitad de su propia lucha. Alguien se la tiene que recordar en el cuerpo." "La sombra se bebió su mejor llave. La única forma de encontrarla es hacérsela a alguien que aguante."]
+[lugar palestra dia polvo]
+[musica palestra]
+[pon oso 1.1]
+[entra panda -1.4]
+oso(alegre): Primo.
+panda(serio): Los pandas y los osos llevan siglos discutiendo si somos primos.
+oso(alegre): Yo no discuto. Primo.
+[gag redoble]
+panda(rie): Primo, entonces.
+oso: Vino un hombre negro como un pozo. Quiso abrazarme. Yo abrazo a todos.
+[camara cara oso]
+oso: No tenía espalda. Mis brazos se cerraron en nada. Tuve frío. Yo nunca tengo frío.
+panda: ¿Qué te quitó?
+oso: El suplé. Ya no me acuerdo de cómo termina.
+[camara dos]
+panda: Entonces empecemos uno y veamos dónde acaba.
+--- oso palestra gigante
+[lugar palestra atardecer polvo]
+[pon panda -0.8]
+[pon oso 1 herido]
+oso(grita): ¡TERMINA EN EL SUELO!
+panda(miedo): Ay... Sí. Efectivamente.
+oso(alegre): Me acordé porque te dolió.
+[signo panda alma]
+panda: El cuerpo guarda mejor que el papel. Eso es lo que olvidamos cuando escribimos.
+oso: ¿Escribiste tú esa cosa?
+panda: La mitad.
+[camara cara oso]
+oso: Entonces tienes que cargar la mitad.
+
+=== Función benéfica | Arena Canal
+[motivo "El agua del canal amaneció negra y los chiquitos ya no salen. La función es para limpiarla." "Necesita un villano para llenar la arena. Le tocó el villano más correcto de la historia."]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0.8]
+[entra panda -1.5]
+ajolote(grita): ¡Y llegó desde las montañas... EL OSO DE PELUCHE DEL MAL!
+panda(calma): Buenas noches a todos.
+[gag grillos]
+ajolote(harto): Saluda como villano, don Pam Pam. La función es para arreglar el canal: el agua amaneció negra.
+panda(duda): ¿Cómo saluda un villano?
+ajolote(orgullo): Con las manos así y una risa.
+panda(risa): Jo. Jo. Jo.
+[gag disco]
+ajolote(pena): Ese es Santa Claus, don Pam Pam.
+[objeto tinta "No era lodo. El lodo no parpadea."]
+panda: ¿Desde cuándo?
+ajolote: Desde que mandaron las invitaciones. Los ajolotes chiquitos ya no quieren salir.
+[quita]
+[camara cara panda]
+panda: ¿Cuánto cuesta la entrada?
+ajolote: Para usted, tres caídas.
+panda: Me parece justo.
+--- ajolote arena contrarreloj
+[lugar arena noche chispas]
+[pon panda -0.8]
+[pon ajolote 0.8 herido]
+ajolote: ¡Un aplauso para el villano más educado de la historia!
+[sonido ovacion]
+panda(amor): Nunca me habían abucheado tan bonito.
+ajolote: Don Pam Pam. Eso negro... ¿se arregla?
+panda: Se arregla abriendo la llave. Alguien la cerró hace mil años.
+ajolote(duda): ¿Y usted conoce al plomero?
+panda(picaro): Le sirvo té todas las tardes.
+
+=== La forma vacía | La estepa
+[motivo "Una vez la calificó de «hermosa y vacía», y tenía razón a medias. Vino a cambiar la nota." "Tatti no durmió en un mes por esa nota. Hoy no hay jueces y la calificación la pone ella."]
+[lugar estepa atardecer polvo]
+[musica estepa]
+[pon caballo 1.3]
+[entra panda -1.4]
+caballo(orgullo): Maestro. O sea, qué oso encontrármelo aquí. Usted fue juez en mi primera exhibición.
+panda: Lo fui.
+caballo: Me puso un nueve punto ocho. Escribió: «hermoso y vacío».
+panda(pena): Lo escribí yo, sí.
+[camara cara caballo]
+caballo(enojo): Tenía veintidós años. ¡No dormí en un mes! ¿Sabe lo que eso le hace a la piel?
+panda: ¿Y luego?
+caballo(serio): Luego mandé a todos a su casa, y corrí sola hasta que dejó de estar vacío.
+[camara dos]
+panda: No venía a disculparme por la nota. Venía a cambiarla.
+caballo: ¡Sin petos y sin jueces, maestro!
+--- caballo estepa viento
+[lugar estepa noche polvo]
+[pon panda -0.8 herido]
+[pon caballo 0.9 herido]
+caballo: ¿Y bien?
+panda: Hermoso.
+caballo(duda): ¿Y?
+[camara cara panda]
+panda(rie): Y me rompió una costilla.
+caballo(orgullo): ¿Eso es un diez?
+panda(picaro): Es un diez y una pomada.
+[gag redoble]
+> Tatti relinchó tan fuerte que la manada contestó desde el otro lado de la noche.
+
+=== La otra taza | Patio del Tai Chi
+[motivo "Es su propia calma: la que le dijo que no se metiera. Ya no la quiere sentada en su mesa." "Le ofrece otros treinta años de té y silencio. Sabe que está cansado, y que cansado casi siempre dice que sí."]
+[lugar templo tinta]
+[musica acabalo]
+[pon panda -1.2]
+[pon eco=panda 1.2 sombra "El que no hizo nada"]
+> Volvió por la tetera. Alguien estaba sentado frente a la segunda taza.
+eco: Siéntate. Quedémonos. Treinta años más. Afuera se arreglan solos.
+panda: Yo te conozco. Eres mi calma.
+eco: Soy lo que quedó cuando dejaste a un perro bajo la lluvia. Cuando pusiste un nueve punto ocho. Cuando no volviste a escribirle.
+[camara cara panda]
+panda(pena): Qué vergüenza. Juré no volver a lastimar a nadie, y se me olvidó que quedarse mirando también lastima.
+eco: Tómate el té.
+panda: Ya se enfrió.
+[aura panda]
+--- panda~ templo luz:tinta
+[lugar templo amanecer petalos]
+[musica templo]
+[pon panda 0 herido]
+[camara cerca panda]
+> Lavó las dos tazas. Guardó una. La otra se la echó a la manga.
+panda: Esta vez se la llevo hasta su casa.
+
+=== El agua guardada | La casa de la marea
+[motivo "Escribieron juntos el Pergamino y se está llevando los recuerdos de la gente. Lo que empezaron dos, lo cierran dos." "Si lo abre, pierde todo lo que guardó en mil años. Prefiere que se lo quite un amigo."]
+[lugar club noche]
+[musica templo]
+[pon panda -0.6]
+[pon mono 1.2]
+[camara lejos]
+> De camino al mar durmieron en un club de puertas abiertas. En la pared había un círculo con astas.
+mono(picaro): Le pusieron hélices a su sellito, abuelo.
+panda: Dale una vuelta.
+[camara cara mono]
+mono(sorpresa): ¿Así? ...Oiga. Se puso gris.
+[camara cara panda]
+panda: El blanco no le ganó al negro. El negro no le ganó al blanco. Giran tan rápido que ya nadie puede decir dónde termina uno.
+mono: ¿Y eso es el equilibrio?
+panda: Eso es aceptar que nunca se queda quieto. Yo llevo treinta años quieto, muchacho. Creí que era lo mismo.
+[camara dos]
+mono(rie): ¡Con razón le duelen las rodillas!
+[lugar escalera noche nieve]
+[musica tension]
+[pon panda -0.8]
+[entra oso 1.2]
+oso: Primo. Encontré esto en la bodega del barco.
+[objeto carta "Treinta cartas. Todas abiertas. Todas dirigidas a Pam Pam."]
+[silencio]
+[camara cara panda]
+panda: Es la letra del Maestro.
+oso: ¿Te contestaba?
+panda(triste): Cada año. Y alguien se las quedaba.
+[musica traicion]
+[camara cara oso]
+oso: ¿Quién?
+[camara cara panda]
+> El sobre estaba manchado. La mancha tenía la forma de una taza.
+panda: Mi calma, primo. Mi propia calma las escondía para que yo no tuviera que ir.
+[quita]
+oso: Yo cargo la mitad.
+[titulo "Alianza: los dos primos"]
+[negro]
+[viaja panda pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.3]
+[entra panda -1.3]
+[objeto te "Una taza. Todavía humeaba."]
+panda: Le traje la suya.
+pulpo: Treinta años tarde.
+panda: Usted tampoco contestaba las cartas.
+[quita]
+panda: Maestro, usted me enseñó que el agua no lucha con la roca.
+pulpo: Y aun así la rompe. Por eso guardé cada técnica del mundo.
+panda: Guardar el agua la pudre. Lo escribimos juntos. Rompámoslo juntos.
+[camara cara pulpo]
+pulpo: Si lo abro, todo lo que guardé se va. ¿Qué queda de mí?
+panda(calma): Lo mismo que quedó de mí. Un viejo con sed.
+[camara dos]
+pulpo(grita): ¡Entonces ven, río! ¡Muéstrame hacia dónde!
+--- pulpo tatami +1
+[lugar tatami amanecer]
+[pon panda -0.6 herido]
+[pon pulpo 0.7 herido]
+[camara dos]
+> Pam Pam no golpeó al Maestro caído. Se sentó a su lado, puso la palma en su frente y respiró.
+[aura panda]
+[aura pulpo]
+pulpo: Siento... frío. No. Aire.
+panda: Es lo que hay cuando uno abre.
+[objeto hoja "El Pergamino se abrió en la última hoja. En blanco."]
+pulpo: Ganaste, viejo amigo. Te toca escribir cómo amanece.
+panda(calma): Yo venía a borrar, no a escribir.
+[quita]
+[camara cara panda]
+> Pero el pincel ya estaba mojado, y Pam Pam estaba muy cansado de ver pelear a la gente.
+[escribe panda "Que ya nadie se enoje"]
+
+=== FIN I | El mundo en calma
+[mundo panda "El mundo en calma"]
+[lugar templo perfecto ninguno]
+[musica recuerdo]
+[pon panda 0]
+[pon perro -1.4]
+[pon caballo 1.4]
+[camara lejos]
+> Nadie gritaba. Nadie corría. Los pétalos se quedaban quietos en el aire, por educación.
+panda(alegre): Por fin.
+[negro]
+[lugar templo perfecto ninguno]
+[musica tristeza]
+[pon panda -1.4]
+[pon jefe=tigre 0.6 grande tono:-30 "El cobrador"]
+[pon chico=perro 1.9 chico "Un niño del pueblo"]
+[camara dos]
+> Un otoño bajaron los cobradores.
+jefe(calma): Buenas tardes. Nos llevamos a los niños.
+chico(calma): Está bien.
+[silencio]
+[camara cara panda]
+> Pam Pam buscó adentro aquello que no sabía soportar. Estuvo buscando un buen rato.
+panda(calma): Que tengan buen viaje.
+[sale chico]
+[sale jefe]
+[camara cerca panda]
+[objeto te "Se sirvió una taza. Estaba perfecta."]
+> Se le hizo raro tener las dos manos mojadas. Era una sola taza. No supo de dónde caía el agua.
+[quita]
+[camara lejos]
+> En el templo de la montaña nunca pasa nada. El monje sonríe. Cada otoño hay menos ruido en el pueblo.
+[titulo "Final I: El deseo"]
+
+=== FIN II | El sello de la montaña
+[mundo panda "El mundo en calma"]
+[lugar templo perfecto ninguno]
+[musica recuerdo]
+[pon panda 0]
+[pon perro -1.4]
+[pon caballo 1.4]
+[pon cuervo 2.6]
+[camara lejos]
+> Nadie gritaba. Nadie corría. Los pétalos se quedaban quietos en el aire, por educación.
+panda(alegre): Zac, muchacho. ¿Cómo va la renta?
+perro(calma): Bien.
+panda(duda): ¿Cenaste?
+perro(calma): No. Bien.
+[gag grillos]
+[camara cara panda]
+> Afuera, bajo la lluvia, había un cachorro empapado que sonreía. Nadie le abría. Y a nadie le daba coraje.
+[lugar templo perfecto ninguno]
+[pon panda -0.8]
+[pon pulpo 0.9]
+[objeto te "Sirvió dos tazas. Por fin venía su amigo."]
+[quita]
+pulpo(calma): Está perfecto.
+panda(duda): ¿No está demasiado dulce?
+pulpo(calma): Está perfecto.
+[camara cara panda]
+[silencio]
+panda(triste): Treinta años esperé a un viejo gruñón. Y me mandaron a este.
+[sonido bone]
+[tiembla]
+> Rompió su propia taza contra el piso. Fue el primer ruido de ese mundo.
+[camara bajo panda]
+panda(grita): ¡ENÓJESE, VIEJO! ¡AUNQUE SEA CONMIGO!
+[destello]
+[lugar tatami amanecer]
+[musica tatami]
+[pon panda -0.6 herido]
+[pon pulpo 0.7 herido]
+[camara dos]
+pulpo(harto): No me grite. Estoy tirado, no sordo.
+panda(rie): ¡Ahí está!
+[objeto pergamino "El Pergamino se cerró solo."]
+[quita]
+pulpo(duda): Se tomó mi té, ¿verdad? Todos estos años.
+panda(picaro): Todas las tardes.
+pulpo(rie): Sinvergüenza.
+[gag redoble]
+[negro]
+[lugar templo atardecer petalos]
+[musica victoria]
+[pon panda -0.6]
+[entra pulpo 0.7]
+[camara lejos]
+> El torneo nunca volvió a convocarse. Nadie lo extrañó.
+pulpo(harto): Está demasiado dulce.
+panda(picaro): Lleva mil años quejándose.
+pulpo(orgullo): Y pienso seguir. Sírvame otra. Tengo ocho brazos y solo una taza.
+[gag redoble]
+[entra perro -2.6]
+perro(alegre): ¡Buenas! ¿Aquí es donde abren la puerta?
+panda(pena): Ya no tenemos. Un tigre se la llevó puesta.
+[gag grillos]
+[camara cara panda]
+panda: Aquí ya no hay puerta, muchacho. Pasa. Quítate los guantes.
+[objeto te "Ahora sirve muchas más de dos."]
+> En el templo de la montaña humea el té cada tarde. Siempre sobra una taza. Por si vienes.
+[titulo "Pam Pam: fin"]
+[negro]
+[lugar templo noche petalos]
+[musica tension]
+[pon panda 0]
+[camara cerca panda]
+[objeto te "Una taza que él no había servido. Seguía tibia."]
+panda(duda): Yo no serví esta.
+> Adentro no había té. Había algo negro y muy tranquilo que llevaba treinta años esperando su turno.
+[quita]
+panda(serio): Ya te vas, ¿verdad? Llévate abrigo. Abajo hace frío.
+[titulo "La marea recuerda"]
+
+=== FIN III | El que siembra el té
+[lugar tatami amanecer]
+[musica tatami]
+[pon panda -0.6 herido]
+[pon pulpo 0.7 herido]
+[camara dos]
+panda: Guarde el pincel, viejo amigo. Yo no arreglo el mundo sentado. Ya lo intenté.
+pulpo(duda): ¿Y adónde vas?
+[camara cara panda]
+panda(serio): A pedir perdón por algo que hice bien.
+[negro]
+[lugar arrozal atardecer petalos]
+[musica tristeza]
+[pon panda -1.4]
+[camara lejos]
+> Preguntó en siete pueblos por un cobrador que no caminaba. En el octavo le señalaron una ladera verde.
+[pon jefe=tigre 1 canas "El que siembra"]
+[camara dos]
+jefe(sorpresa): Mira nada más. El de los dos golpes.
+[camara cara panda]
+panda(pena): Señor. Hace cuarenta años yo le quité las piernas.
+jefe(calma): Me acuerdo.
+[silencio]
+panda(llora): Usted se llevaba a los niños y yo tenía que pararlo. Con el primero bastaba. El segundo fue mío. Fue por gusto. Eso no se lo había dicho a nadie.
+[camara cara jefe]
+[silencio]
+jefe: ¿Quiere saber qué hice yo con ese golpe?
+[camara dos]
+jefe: Ya no podía ir a cobrarle a nadie. Así que me quedé quieto y sembré. No sabía sembrar. Me ayudó un muchacho del pueblo.
+panda(duda): ¿Qué muchacho?
+jefe(amor): El que me iba a llevar yo.
+[musica esperanza]
+[objeto te "Un té de montaña, un poco amargo. Pam Pam lo conocía de memoria."]
+[camara cara panda]
+panda(sorpresa): Este té...
+jefe(picaro): Treinta años mandándolo al templo. ¿Nunca se preguntó quién se lo regalaba?
+[quita]
+[silencio]
+[lamina panda verdad]
+> Llevaba treinta años sirviendo dos tazas. Nunca se le ocurrió preguntar de dónde venía el té.
+[negro]
+[lugar templo atardecer polvo]
+[musica tension]
+[pon panda 0]
+[pon cobra=oso 1.8 grande tono:-20 "Un cobrador nuevo"]
+[pon chico=perro -1.4 chico tono:40 "Una cría del pueblo"]
+[camara dos]
+> Ese otoño volvieron a bajar. Siempre vuelven.
+cobra(harto): Hazte a un lado, abuelo.
+[camara cara panda]
+panda(calma): Con permiso. No.
+[ataca cobra panda hp bloquea]
+[tiembla]
+> El puño le llegó a la palma. La palma no se movió. Tampoco se cerró.
+[camara cara cobra]
+cobra(miedo): ¿Por qué no me pega?
+[camara bajo panda]
+panda(serio): Porque sé exactamente lo que pasaría. Usted no. Por eso se lo estoy diciendo con tanta educación.
+[silencio]
+[sale cobra]
+[musica victoria]
+[camara dos]
+chico(sorpresa): ¡Ni lo tocó!
+panda(picaro): Sí lo toqué. Pero despacito.
+[negro]
+[lugar templo dia petalos]
+[pon panda -0.6]
+[pon jefe=tigre 0.7 canas "El que siembra"]
+[camara lejos]
+> Ser pacífico no es no poder. Es poder, y escoger. Lo escribió en un papel, lo leyó, y lo usó para prender el fogón del té.
+jefe(harto): Le quedó amargo.
+panda(alegre): Es el suyo.
+[gag redoble]
+[sonido desbloquea]
+> En la montaña hay un monje que nunca ha llegado al tercero. Todos los otoños baja al camino, pone una silla y se sienta a esperar, por si alguien viene por los niños.
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "Pam Pam: fin"]

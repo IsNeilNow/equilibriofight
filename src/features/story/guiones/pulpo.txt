@@ -1,0 +1,519 @@
+=== ORIGEN | El sombrero del maestro · Andre, cuando tenía un solo maestro
+[lugar tatami recuerdo burbujas]
+[musica recuerdo]
+[pon chico=pulpo 0 chico "Andre, hace mil años"]
+[camara lejos]
+> Hubo una isla con cuarenta maestros y un solo alumno. Hacía tantas preguntas que se turnaban para contestarle.
+[camara cara chico]
+chico(duda): ¿Por qué el maestro de la espada grita antes de pegar? ¿Le da miedo? ¿A quién perdió? ¿Desde cuándo?
+@El maestro Isao(harto): Andre. Es la hora de comer.
+chico(serio): Contesta con otra cosa. Interesante.
+[gag grillos]
+> Veía a la gente como quien ve el fondo del agua. De todos sabía qué les dolía. Lo único que no veía era cuando alguien lo quería a él. Eso lo apuntaba como «dato raro».
+[negro]
+[lugar tatami atardecer]
+[musica tension]
+[pon chico=pulpo -0.4 chico "Andre"]
+[camara cerca chico]
+> Una tarde los maestros estaban muy callados. Miraban el mar. El maestro Isao lo llamó aparte.
+@El maestro Isao(calma): Se me olvidó el sombrero en tierra firme. ¿Vas por él?
+chico(duda): ¿Ahorita? Se viene una tormenta.
+@El maestro Isao(calma): Por eso. Me voy a mojar.
+[camara cara chico]
+chico(duda): Le tiembla la mano izquierda. Está sonriendo de más. ¿Qué me está escondiendo?
+[silencio]
+@El maestro Isao(rie): Nada, muchacho. Que eres muy preguntón. Ándale. No corras.
+[negro]
+[lugar muelle noche lluvia]
+[musica tension]
+[pon chico=pulpo 0 chico "Andre"]
+[camara lejos]
+> Nadó toda la noche. Encontró el sombrero colgado en un clavo, justo donde le dijeron. Seco. Como si alguien lo hubiera puesto ahí esa mañana.
+[tiembla]
+[sonido gong]
+[signo chico alerta]
+[camara cara chico]
+[lamina pulpo origen]
+chico(miedo): ¿Maestro?
+[negro]
+[silencio]
+[lugar abismo recuerdo burbujas]
+[musica tristeza]
+[pon chico=pulpo 0 chico "Andre"]
+[camara lejos]
+> Cuando regresó, no había isla. Había agua muy quieta. Tenía ocho brazos y un sombrero, y no le alcanzaron para nada.
+chico(llora): Llegué tarde.
+[camara cara chico]
+[objeto sombrero "Se lo puso para no perderlo."]
+> Lo anotó. Es lo único que ha anotado mal en su vida. Y lleva mil años estudiándose a todos, para no tener que leer esa línea otra vez.
+[quita]
+[titulo "Maestro Andre"]
+
+=== Mil años sentado | La casa de la marea
+[motivo "Quiere saber si todavía hay alguien en el mundo que pelee sin querer llevarse nada." "Vino por un abrazo de ocho brazos. Llegó con un mes de anticipación, por si había fila."]
+[lugar abismo recuerdo]
+[musica recuerdo]
+[pon chico=pulpo 0 chico "Andre, hace mil años"]
+> Cuando era joven, el mar se tragó una isla con todos sus maestros. Maestro Andre llegó tarde. Tenía ocho brazos y no alcanzó a sacar a ninguno.
+chico: No vuelve a pasar.
+[objeto pergamino "Escribió lo que recordaba. Luego buscó a otros, y también los escribió."]
+chico: Si está escrito, no se muere.
+[quita]
+[lugar tatami noche]
+[musica tatami]
+[titulo "Mil años después"]
+[pon pulpo -0.6]
+[camara cerca pulpo]
+> En su casa del fondo, el viejo maestro espera. No duerme. Sueña despierto, que es peor.
+pulpo: Mil doscientas técnicas. Ninguna perdida.
+[objeto tinta "Debajo del Pergamino, la madera estaba húmeda y negra."]
+pulpo: ...Ninguna viva.
+[quita]
+[camara plano]
+[pon eco=pulpo 2.4 sombra atras "La Marea"]
+[tiembla]
+eco: Tengo hambre.
+pulpo: Ya sé que tienes hambre.
+eco: Escribe más.
+[camara cara pulpo]
+> Cada técnica nueva la calmaba unos meses. Luego, unas semanas. Anoche, la calma duró lo que una taza de té.
+[sale eco]
+pulpo: Necesito a alguien que pueda romper esto. Los mejores. Todos. Aquí.
+[objeto carta "Torneo del Equilibrio. El que gane escribe la última hoja. Se admite a cualquiera que llegue."]
+[quita]
+> De premio puso lo único que nunca le había enseñado a nadie: una hoja en blanco. Lo que se escribe en ella, amanece cierto.
+[entra oso 1.8]
+[camara dos]
+oso(alegre): Hola. ¿Es aquí lo de los brazos?
+[signo pulpo gota]
+pulpo(harto): El torneo empieza en un mes.
+oso(orgullo): Soy lento. Salí antes.
+[gag redoble]
+pulpo(duda): Interesante. Llegas un mes antes a un lugar al que nadie te llamó. ¿A qué lugar estás tratando de no llegar?
+[camara cara oso]
+[silencio]
+oso(pena): ...A mi casa.
+[camara dos]
+--- oso tatami gigante
+[lugar tatami amanecer]
+[pon pulpo -0.7]
+[pon oso 0.9 herido]
+oso(duda): ¿Por qué no me escribiste? Todos dicen que escribes.
+[camara cara pulpo]
+pulpo: Porque te estabas riendo.
+oso: ¿Y eso qué?
+pulpo: No supe cómo se escribe eso.
+> Guardó el pincel. Era la primera vez en ochocientos años.
+
+=== El pescador de fama | Arena Canal
+[motivo "Nunca ha visto nacer una técnica. Solo las ha visto escritas, que es como ver mariposas en alfileres." "Un pulpo con sombrero, sin boleto y con ganas de aprender. La función de hoy se vende sola."]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 1.1]
+[entra pulpo -1.4]
+> Salió a verlos por sí mismo. No salía desde antes de que existieran los zapatos.
+ajolote(grita): ¡UN PULPO VERDE! ¡CON SOMBRERO! ¡PÁSELE, HAY LUGAR PARA SUS OCHO!
+pulpo(harto): Baja la voz.
+ajolote(duda): ¿Se mareó en el camino, jefe? Lo veo muy verde.
+pulpo(serio): Es mi color.
+[gag redoble]
+pulpo(serio): Vengo a estudiar tu técnica.
+ajolote(orgullo): ¿Cuál de todas? ¡La mitad me la invento en el aire! ¿Y usted qué, jefe? ¿Es doctor?
+pulpo: Observo. Tú, por ejemplo, haces reír a la gente para que nadie te pregunte si te duele.
+[silencio]
+ajolote(pena): Ay, jefe. Ni un café me ha invitado.
+[camara cara pulpo]
+pulpo(sorpresa): ...¿Se inventa?
+[gag disco]
+[signo pulpo alma]
+ajolote(picaro): ¿Pues de dónde cree que salen, jefe?
+[silencio]
+> Mil años coleccionando ríos, y nunca había visto un manantial.
+[camara dos]
+pulpo: Muéstrame.
+--- ajolote arena
+[lugar arena noche chispas]
+[pon pulpo -0.8]
+[pon ajolote 0.8 herido]
+ajolote: ¿Le gustó el tornillo? Se me ocurrió ahorita.
+pulpo(harto): Es incorrecto. El codo iba abierto, el pie resbaló y aterrizaste mal.
+ajolote(picaro): ¿Pero le gustó?
+[camara cara pulpo]
+[silencio]
+pulpo(amor): Muchísimo.
+[gag redoble]
+
+=== El defensor de la forma | La estepa
+[motivo "Tatti repite su página desde hace diez años, sin un solo error. Vino a pedirle que la olvide." "Esa página es lo único que le sale perfecto. Nadie se la va a quitar, ni el que la escribió."]
+[lugar estepa dia polvo]
+[musica estepa]
+[pon caballo 1.1]
+[entra pulpo -1.5]
+caballo(orgullo): Maestro Andre. O sea, soy su mejor alumna. Me sé sus notas de memoria. Obvio.
+pulpo: Entonces sabes lo que voy a hacer.
+caballo: Página cuarenta. Pie izquierdo. Página cuarenta y uno.
+[camara cara pulpo]
+pulpo: Muchacha... ¿cuánto llevas repitiendo mi página?
+caballo: Diez años.
+[camara cara caballo]
+caballo(miedo): ¿Está bien hecha?
+[silencio]
+[camara dos]
+pulpo: Está perfecta. Es horrible. Perdóname. Suéltala.
+caballo(grita): ¡Es lo único que me sale perfecto!
+pulpo: Eso no es tuyo. Es mío, con mejor peinado.
+--- caballo estepa viento
+[lugar estepa atardecer polvo]
+[pon pulpo -0.8]
+[pon caballo 0.9 herido]
+caballo: Al final hice algo que no estaba en la página.
+pulpo: Lo sentí en tres costillas.
+caballo(duda): O sea, usted no tiene costillas.
+[camara cara pulpo]
+pulpo(rie): Imagínate qué bien pegaste.
+
+=== La canción que no entendió | Ladera de Bahía
+[motivo "Le debe una visita a un viejo que se reía al final de cada frase. Llegó tarde, otra vez." "Marc prometió no explicar nunca la canción. La va a tocar encima del Maestro, a ver si le entra."]
+[lugar roda atardecer petalos]
+[musica roda]
+[pon mono 1]
+[entra pulpo -1.4]
+pulpo: Busco a un viejo. Tocaba un instrumento de una cuerda. Se reía al final de cada frase.
+[camara cara mono]
+[silencio]
+mono: Mi abuelo. Murió en primavera.
+[camara cara pulpo]
+pulpo: ...Vine a decirle que ya la entendí.
+mono: ¿La canción?
+pulpo: No. Que no la entendía.
+[camara dos]
+mono(rie): Eso le hubiera encantado.
+mono(alegre): Venga. Se la enseño yo. Pero no la escriba.
+pulpo: ¿Y si se me olvida?
+mono: Entonces vuelve, Mestre. Ese es el chiste.
+--- mono roda contrarreloj
+[lugar roda noche petalos]
+[pon pulpo -0.8]
+[pon mono 0.8 herido]
+mono(picaro): Usted aplaude con ocho manos y siempre llega tarde con una.
+pulpo(orgullo): Con la izquierda de abajo.
+mono: Esa. Déjela así. Suena a usted.
+pulpo(alegre): ¿A sabiduría?
+mono(picaro): A tortilla.
+[gag redoble]
+[camara cara pulpo]
+> Se fue silbándola mal. Fue lo primero que se llevó de un lugar sin quitárselo a nadie.
+
+=== La cuenta | Bangkok
+[motivo "Vino a oír cinco nombres. Sabe que antes de oírlos se los van a cobrar." "Su tinta quemó a la familia de Kure. Y Zac no sabe de tinta, pero sabe de qué lado se para."]
+[lugar bangkok noche lluvia]
+[musica bangkok]
+[pon cuervo 1.1]
+[pon perro 2.3]
+[entra pulpo -1.5]
+perro(alegre): Oiga, señor, ¿busca pelea o busca paraguas?
+pulpo(duda): Ya traigo sombrero.
+perro(orgullo): Le vendo ocho mangas.
+[gag redoble]
+cuervo(serio): Apártate, Zac. Es él.
+[camara cara cuervo]
+cuervo: Su tinta quemó a los míos.
+[silencio]
+[camara cara pulpo]
+pulpo: ¿Cuántos?
+cuervo: Cinco.
+pulpo: ¿Tenían nombre?
+cuervo(grita): ¡CLARO QUE TENÍAN NOMBRE!
+pulpo: Dímelos. No los voy a escribir. Me los voy a aprender.
+[musica bangkok]
+[camara dos]
+cuervo: Primero te van a doler.
+perro: Y luego yo, señor. Por solidaridad.
+--- cuervo+perro bangkok herido
+[lugar bangkok amanecer lluvia]
+[pon pulpo -0.8 herido]
+[pon cuervo 0.7 herido]
+[pon perro 1.8 herido]
+pulpo: Kla. Sorn. Nok. Pichai. Mali.
+[camara cara cuervo]
+cuervo: Otra vez.
+pulpo: Kla. Sorn. Nok. Pichai. Mali.
+cuervo: Todas las noches.
+pulpo: Todas las noches.
+> Cumplió. Todavía cumple.
+
+=== La taza de treinta años | Patio del Tai Chi
+[motivo "Quiere que su único amigo lo derrote, para no tener que decidir nada él solo." "Pam Pam no viene a derrotarlo. Viene a levantarlo de la silla, y no va a ser con cuidado."]
+[lugar templo noche petalos]
+[musica templo]
+[pon panda 0.9]
+[entra pulpo -1.2]
+[objeto te "Había dos tazas. Siempre había dos tazas."]
+panda(picaro): Se te va a enfriar.
+[quita]
+[camara cara pulpo]
+pulpo(pena): No contesté tus cartas.
+panda: Las leíste.
+pulpo: ¿Cómo sabes?
+panda(picaro): Porque dejaste de escribirme insultos en la tercera.
+[camara dos]
+pulpo: Tenías razón. Se está pudriendo. Lo alimento para que no salga. Ya no alcanza.
+panda: ¿Qué quieres hacer?
+pulpo: Que alguien me derrote. Tú.
+[camara cara panda]
+panda: ¿Y si te gano?
+pulpo: Se acaba.
+panda(harto): Mentiroso. Si te gano, te quedas sentado otros mil años diciendo que lo intentaste.
+[camara dos]
+panda(grita): ¡Levántate, viejo! ¡Hoy no pierdes tú!
+--- panda templo furia
+[lugar templo amanecer petalos]
+[pon pulpo -0.7 herido]
+[pon panda 0.8 herido]
+pulpo(pena): ¿Me dejaste ganar?
+panda(harto): Para nada. Me duele hasta el sombrero.
+[signo panda alma]
+[camara cara pulpo]
+pulpo: Entonces... no necesito que me derroten.
+panda: Necesitas bajar y abrirla.
+[silencio]
+pulpo: Me da miedo.
+panda: Tómate el té. Luego bajas con miedo. Así se baja.
+
+=== La Marea | El fondo
+[motivo "La Marea es todo lo que no quiso perder. Hoy la va a dejar salir, y no sabe qué va a quedar de él." "Tiene mil doscientas técnicas, mil años de hambre y miedo de que la dejen de querer."]
+[lugar abismo tinta]
+[musica acabalo]
+[pon pulpo -1.2]
+[pon eco=pulpo 1.3 sombra "La Marea"]
+eco: Escribe.
+pulpo: No.
+eco: Se van a morir. Todos. Como la isla. Tú tienes ocho brazos y no vas a alcanzar.
+[camara cara pulpo]
+[silencio]
+pulpo: No. No voy a alcanzar.
+eco: Entonces guárdalos.
+pulpo: Guardarlos era mi manera de no volver a llorar. Y mira: te hice a ti.
+[camara cara eco]
+eco: ¿Ya no me quieres?
+[camara dos]
+pulpo: Te quise mil años. Hoy te voy a dejar salir.
+[aura pulpo]
+--- pulpo~ abismo luz:tinta furia
+[lugar abismo amanecer]
+[musica recuerdo]
+[pon pulpo 0 herido]
+[camara cerca pulpo]
+> Rompió el sello. No salió un monstruo. Salieron mil doscientas voces, una por una, y cada una le dijo gracias. O le dijo algo peor, y también tenía razón.
+[silencio]
+> Hasta el fondo del mar llegó una rayita de sol.
+pulpo(calma): Buenos días.
+@Un cangrejo(harto): Son las cuatro de la mañana.
+[gag trombon]
+
+=== El último de la lista | La casa de la marea
+[motivo "Lucy es la única a la que no se atrevió a buscar. Vino sola, y no viene por el premio." "Quiere pelear con él, no con su biblioteca. Y quiere saber qué esconde debajo de tanta pregunta."]
+[lugar tatami amanecer]
+[musica tatami]
+[pon pulpo 0.9]
+[entra gato -1.4]
+gato(picaro): ¿Llegué tarde al torneo?
+pulpo(harto): Mil años tarde.
+gato(serio): Había tráfico.
+[gag redoble]
+pulpo: Ya no hay Pergamino. Nada más quedó una hoja.
+gato: Bien.
+[silencio]
+[camara cara pulpo]
+pulpo: Eres la única a la que no fui a buscar. ¿Sabes por qué?
+gato: Porque un ojo me miente.
+pulpo: Porque te vi caer cuatrocientas veces en un patio lleno de nieve, y me dio vergüenza. Yo me caí una vez y me senté.
+[camara cara gato]
+gato: Usted le pregunta a todos desde cuándo les duele. ¿Y a usted?
+[silencio]
+pulpo(sorpresa): ...Nadie me había preguntado.
+gato: Está de pie.
+[camara dos]
+pulpo(pena): Desde ayer. Estoy un poco torpe.
+gato: ¿Quiere pelear? Sin escribirlo.
+pulpo(rie): Pensé que nunca me lo pedirías.
+--- gato tatami luz:amanecer +1
+[lugar tatami dia]
+[pon pulpo -0.6]
+[pon gato 0.7 herido]
+gato: Buena caída.
+pulpo: ¿La tuya o la mía?
+gato: Las dos.
+[camara cara pulpo]
+pulpo: Todo estilo termina en el suelo.
+gato: No. Ahí empieza.
+[objeto hoja "La última hoja."]
+pulpo: Te voy a contar un secreto. Esta hoja ya se usó una vez.
+gato(sorpresa): ¿Quién la usó?
+pulpo(pena): Yo. La noche de la isla. Escribí: «Que no se pierda nada».
+[escribe pulpo "Que no se pierda nada"]
+[camara cara gato]
+gato(duda): ¿Y qué mundo salió?
+[camara cara pulpo]
+[silencio]
+pulpo: Este.
+[tiembla]
+
+=== FIN I | Que no se pierda nada
+[lugar tatami noche]
+[musica recuerdo]
+[pon pulpo -0.6]
+[pon gato 0.8]
+[camara dos]
+gato: Puede borrarla. Está en sus manos. En las ocho.
+[camara cara pulpo]
+> Mojó los dedos. Los acercó a su propia frase. Y volvió a oír el agua.
+pulpo(miedo): ¿Y si se pierde alguien?
+gato(calma): Se va a perder alguien.
+[silencio]
+pulpo(triste): Entonces no.
+[sale gato]
+[negro]
+[mundo pulpo "La hoja que se quedó igual"]
+[lugar tatami noche ninguno]
+[musica tristeza]
+[pon pulpo 0]
+[camara lejos]
+> Cerró el Pergamino, bajó las cortinas y se sentó. Todo siguió guardado. Todo siguió a salvo. Nadie volvió a inventar nada.
+@Voz del fondo(calma): Tengo hambre.
+pulpo(calma): Ya sé.
+[camara cerca pulpo]
+> Diagnóstico, escribió esa noche: «Paciente de mil años. Sabe exactamente qué tiene. No se lo quita».
+[silencio]
+[camara lejos]
+> Si se asoma uno al fondo del mar en una noche clara, todavía se ve la luz prendida. Es un señor muy sabio. Está leyendo lo mismo otra vez.
+[titulo "Final I: El deseo"]
+
+=== FIN II | La escuela de caer
+[lugar abismo recuerdo]
+[musica recuerdo]
+[pon chico=pulpo 0 chico "Andre, hace mil años"]
+[camara cerca chico]
+chico(triste): Que no se pierda nada.
+> Por eso las técnicas se quedaban guardadas. Por eso el mar nunca se quitó de encima. Mil años viviendo adentro de una sola frase.
+[mundo pulpo "La hoja en blanco"]
+[lugar tatami amanecer]
+[musica esperanza]
+[pon pulpo -0.6]
+[pon gato 0.8]
+gato: ¿Y ahora qué va a escribir?
+[camara cara pulpo]
+pulpo(calma): Nada. Que amanezca como quiera.
+[aura pulpo]
+> Borró su frase con los ocho brazos. Abajo la hoja estaba blanca. No vacía: blanca. No es lo mismo.
+gato(duda): ¿Y si mañana se pierde algo?
+pulpo(alegre): Se pierde. Y lo volvemos a inventar. Mal, seguramente.
+[destello]
+[negro]
+[lugar tatami dia petalos]
+[musica victoria]
+[pon pulpo -0.2]
+[entra perro -2.4]
+[entra mono 1.2]
+[entra oso 2.3]
+> La casa de la marea abrió las ventanas. Se tardaron tres días: mil años de pintura.
+pulpo: Lección uno: caerse.
+perro(orgullo): ¡Esa me la sé!
+[zukon perro]
+[zukon mono]
+[sonido fall]
+[zukon oso]
+[tiembla]
+pulpo(risa): ¡Diez! ¡Diez! Adán... tú rompiste el piso. Once.
+pulpo: Lección dos: levantarse con lo que haya.
+pulpo(calma): Vamos, levántense. Aún no es el final del camino, mucho menos del proceso.
+mono: ¿Y la tres?
+[camara cara pulpo]
+pulpo: No sé. La vamos a inventar.
+[objeto sombrero "En el perchero hay un pincel. Tiene polvo. Que tenga."]
+[quita]
+[camara lejos]
+> Cada noche, antes de dormir, el Maestro recuerda cinco nombres en voz alta. A veces se equivoca en el orden. Vuelve a empezar.
+[titulo "Maestro Andre: fin"]
+[negro]
+[lugar abismo noche]
+[musica tension]
+[pon pulpo 0]
+[camara cerca pulpo]
+pulpo(calma): Kla. Sorn. Nok. Pichai...
+@Voz del fondo: Mali.
+[silencio]
+[camara cara pulpo]
+pulpo(miedo): Yo no dije eso.
+> Del fondo subieron once burbujas, negras y redondas. Ninguna se rompió al llegar arriba.
+[titulo "La marea recuerda"]
+
+=== FIN III | El forro del sombrero
+[lugar tatami amanecer]
+[musica tristeza]
+[pon pulpo -0.6]
+[pon gato 0.8]
+[camara dos]
+gato: Antes de borrarla, una pregunta. ¿Por qué nunca se quita el sombrero?
+[camara cara pulpo]
+pulpo(duda): Es de mi maestro. Me mandó por él la noche de la isla. Por eso llegué tarde.
+gato: ¿Y para qué lo quería?
+pulpo: Se iba a mojar.
+[camara cara gato]
+[silencio]
+gato(duda): Maestro. Usted analiza a todo el mundo. ¿Un señor que ve venir una ola que se va a tragar la isla... se preocupa por mojarse?
+[silencio]
+[camara cara pulpo]
+> Le temblaba la mano izquierda. Estaba sonriendo de más. Lo había visto. Lo había visto todo, mil años antes, y se le olvidó preguntarse qué quería decir.
+pulpo(miedo): Estaba seco.
+gato: ¿Qué cosa?
+pulpo(miedo): El sombrero. Llevaba meses de lluvia, y estaba seco. Lo acababan de colgar.
+[musica recuerdo]
+[silencio]
+> Se lo quitó. Por primera vez en mil años se lo quitó. En el forro, cosida con prisa, había una nota.
+[objeto papel "«Andre: si lees esto, ya no regreses. No llegaste tarde. Te mandamos a tiempo.»"]
+[camara cara pulpo]
+pulpo(llora): ...Lo sabían.
+[quita]
+[lugar tatami recuerdo burbujas]
+[pon chico=pulpo 0 chico "Andre, hace mil años"]
+[camara lejos]
+@El maestro Isao(calma): Cuarenta maestros y un solo alumno. ¿A cuál hubieras salvado tú?
+@El maestro Isao(rie): Va a preguntar por qué. Que pregunte. Que le pregunte a todo el mundo.
+[negro]
+[lugar tatami amanecer]
+[musica esperanza]
+[pon pulpo -0.6]
+[pon gato 0.8]
+[camara dos]
+pulpo(llora): Mil años guardando lo que ellos sabían. Y lo único que querían guardar era a mí.
+gato(calma): ¿Desde cuándo le duele?
+pulpo(rie): Desde hace mil años. Ya se me está quitando.
+[aura pulpo]
+[lamina pulpo verdad]
+> Borró su frase sin prisa. Luego hizo algo que no estaba en ninguna de sus mil doscientas páginas: abrió la puerta y salió sin sombrero. Estaba lloviendo.
+[camara cara pulpo]
+pulpo(sorpresa): Me estoy mojando.
+gato(picaro): ¿Y qué se siente?
+pulpo(alegre): Interesante.
+[negro]
+[lugar club dia]
+[musica victoria]
+[pon pulpo 0]
+[pon chico=mono 1.4 chico "Un alumno nuevo"]
+[camara dos]
+> Ahora da clases en un cuartito con la puerta abierta. No enseña técnicas. Hace preguntas, y luego se queda callado, que es lo difícil.
+chico(duda): Maestro, ¿por qué todos los que vienen aquí acaban llorando?
+pulpo(calma): Porque es un lugar donde se puede.
+[silencio]
+chico(duda): ¿Y ese sombrero en la pared, de quién es?
+[camara cara pulpo]
+[objeto sombrero "Colgado en un clavo. Seco."]
+pulpo(amor): Del que me quería a mí. Me tardé en darme cuenta. Es un dato muy raro.
+[quita]
+[camara lejos]
+[sonido desbloquea]
+> Cuando se viene una tormenta, le pide al más chico que vaya por algo a tierra firme. Cualquier cosa. Unos hilos, un pan. Y le dice que no corra.
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "Maestro Andre: fin"]

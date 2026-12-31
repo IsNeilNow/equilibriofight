@@ -1,0 +1,613 @@
+=== ORIGEN | El rincón de los libros · Lucy, antes de la primera patada
+[lugar dojang recuerdo nieve]
+[musica recuerdo]
+[pon gato -2.2 "Lucy, el primer invierno"]
+[camara lejos]
+> Lucy no llegó a la academia para pelear. Llegó porque estaba nevando y traía un libro abajo del abrigo.
+[camara cerca gato]
+> Se sentó en el rincón. Leyó hasta que apagaron la luz. Al otro día volvió. Y al otro.
+@Maestra Soo: Llevas tres meses en ese rincón. ¿Vienes a entrenar o a leer?
+gato(pena): A leer. Aquí nadie me habla.
+@Maestra Soo: Yo te estoy hablando.
+[gag grillos]
+gato(picaro): ...Era perfecto hasta hoy.
+[camara cara gato]
+> Desde chica le decían lo mismo: «cuidado, que te rompes». No corras. No cargues. No te subas ahí. Se lo dijeron tanto que se lo aprendió de memoria.
+@Maestra Soo: ¿Y de qué trata el libro?
+gato: De una mujer que cruza el mar sola. Voy en la parte donde se quiere regresar.
+@Maestra Soo: ¿Y se regresa?
+gato(duda): No sé. Siempre lo cierro ahí.
+[silencio]
+[lugar dojang noche nieve]
+[musica tension]
+[pon gato -1.6]
+[camara lejos]
+> La peor nevada del siglo cayó un martes. A medianoche, el techo de la academia empezó a quejarse.
+[tiembla]
+[sonido bone]
+[camara dos]
+@Maestra Soo(grita): ¡La viga! ¡Salte, Lucy!
+[signo gato alerta]
+[corre gato 0.6]
+[tiembla]
+[sonido gong]
+[camara cara gato]
+gato(grita): ¡No la voy a poder cargar!
+@Maestra Soo: Nadie puede. ¡Suéltala!
+[camara suelo]
+[lamina gato origen]
+> No la pudo levantar. Pero tampoco la soltó. La sostuvo con la espalda una hora entera, hasta que llegaron los vecinos.
+[lugar dojang amanecer nieve]
+[musica dojang]
+[pon gato 0 herido]
+[camara cerca gato]
+gato(triste): No pude, maestra. No soy fuerte.
+@Maestra Soo: Fuerte es el que levanta. Hay muchos. Lo que tú hiciste no lo sé enseñar.
+[camara cara gato]
+gato(duda): ¿Qué hice?
+@Maestra Soo: Te quedaste.
+> Ese día dejó el libro abierto sobre el piso y pidió un uniforme. Le quedaba grande.
+[negro]
+[titulo "Seis inviernos después"]
+[lugar dojang noche nieve]
+[musica tension]
+[pon gato -0.6]
+[camara lejos]
+> Otra tormenta. Otra vez el techo. Todos corrieron a su casa, y ella corrió al tejado con un rollo de alambre.
+@Maestra Soo(grita): ¡Bájate de ahí! ¡Es un techo, Lucy! ¡Es nada más un techo!
+[camara cara gato]
+gato(serio): Es mi rincón.
+[tiembla]
+[sonido hit-heavy]
+[destello]
+> El alambre se reventó con el viento. El techo aguantó. Su ojo derecho, no.
+[negro]
+[lugar dojang amanecer nieve]
+[musica tristeza]
+[pon gato 0 herido]
+[camara cerca gato]
+> Le preguntaron si había valido la pena. Lucy volteó a ver el techo.
+gato(serio): No se cayó.
+[titulo "Lucy"]
+
+=== La que no mide | Dojang de la nieve, hace cinco inviernos
+[motivo "Es la primera persona que toca la puerta en semanas. Quiere saber si viene a aprender o a romper." "Siete academias le cerraron la puerta. Antes de entrar a la octava quiere que lo vean pegar."]
+[lugar dojang recuerdo nieve]
+[musica dojang]
+> Ya era cinta negra cuando un alambre le rajó el ojo. En el pueblo empezaron a decir «pobrecita» antes de decir su nombre.
+[pon gato -1.4 herido "Lucy, recién herida"]
+[camara cerca gato]
+@Maestra Soo: Otra vez. La tabla está a un paso de ti.
+[hace gato hk]
+[sonido hit-medium]
+[cae gato]
+> La tabla estaba a dos pasos.
+gato(triste): No la alcanzo, maestra. Con este ojo todo se ve doble.
+@Maestra Soo: Entonces deja de preguntarle a tu ojo. Pregúntale a tu pie.
+[levanta gato]
+[camara plano]
+[hace gato end1]
+[tiembla]
+[sonido bone]
+> La tabla se partió. La maestra no aplaudió. Puso otra.
+[lugar dojang atardecer nieve]
+[titulo "Cinco inviernos después"]
+[pon gato -1.2]
+[objeto carta "Torneo del Equilibrio. Premio: escribir la última hoja del Pergamino del Origen."]
+gato: Maestra. Llegó esto por debajo de la puerta.
+@Maestra Soo: Ese pergamino guarda todas las técnicas del mundo. Pero la última hoja está en blanco. Lo que escriba ahí el que gane, amanece cierto.
+gato(duda): ¿Cierto cómo?
+@Maestra Soo: El mundo entero, Lucy. Vuelto a hacer como tú digas.
+gato: No lo quiero.
+@Maestra Soo: ¿Entonces para qué vas?
+gato(serio): Para ver quién sí lo quiere.
+[quita]
+[entra perro 1.3]
+[sonido puerta]
+perro(grita): ¡Eh! ¿Aquí es donde dan clases? ¡Siete academias me han cerrado la puerta!
+[signo gato puntos]
+gato: Esta no tiene cerradura.
+[gag disco]
+perro(sorpresa): ...¿Cómo que no?
+gato(serio): Se la robaron.
+perro(duda): ¿La puerta?
+gato: La cerradura. La puerta la dejaron por cortesía.
+perro: ¿No me vas a preguntar por mi filosofía?
+gato: Quítate los zapatos. Es toda la filosofía que hay.
+perro(pena): Es que traigo un calcetín de cada color.
+[gag grillos]
+gato(picaro): Yin y yang. Pásale.
+[hace perro taunt]
+perro(grita): ¡Pues enséñame con los puños, gata!
+--- perro dojang
+[lugar dojang noche nieve]
+[pon gato -0.9]
+[pon perro 0.9 herido]
+perro(triste): ...Nunca me habían ganado sin insultarme.
+gato: Bajas la izquierda cuando te enojas.
+perro(enojo): Yo siempre estoy enojado.
+gato(picaro): Por eso siempre la bajas.
+[signo perro foco]
+[hace perro taunt]
+perro(rie): ¡Ja! Voy a ese torneo, Lucy. Nos vemos en la final. Y voy a subir la izquierda.
+[sale perro]
+[camara cara gato]
+> Esa noche Lucy barrió el dojang, dobló su cinta y salió sin hacer ruido.
+
+=== El ruido y el ritmo | Ladera de Bahía
+[motivo "El barco al torneo no sale hasta que acabe la fiesta, y la fiesta acaba cuando alguien se cae." "Marc se aburre. Una gata que lee en medio de una roda es lo más raro que ha visto en el mes."]
+[lugar roda dia petalos]
+[musica roda]
+[pon mono 1.2]
+[pon ajolote 2.8 atras]
+[entra gato -1.3]
+> Primera parada: un puerto donde pelear y bailar se escriben igual.
+mono(alegre): ¡Llegó público! ¿Tú qué instrumento tocas, ojo rayado?
+gato(harto): Ninguno. Busco el barco hacia el torneo. Mientras sale, voy a leer.
+mono(sorpresa): ¿Leer? ¿Aquí? ¿En una fiesta?
+gato: Hay menos gente adentro del libro.
+mono(rie): El barco sale cuando acaba la roda. La roda acaba cuando alguien se cae.
+gato: No sé bailar.
+[gag grillos]
+mono: Mejor. Los que saben, estorban.
+gato(duda): ¿Y tú sabes?
+mono(orgullo): Yo soy el que estorba, chula.
+[hace mono hk]
+[camara dos]
+mono: Escucha el tambor. El primer golpe avisa. El segundo miente.
+gato: ¿Y el tercero?
+mono(grita): ¡El tercero es tuyo!
+--- mono roda contrarreloj
+[lugar roda atardecer petalos]
+[pon gato -0.8]
+[pon mono 0.8 herido]
+mono: No tienes ritmo, pero tienes silencio. Los tambores se equivocan contigo.
+gato: Tú atacas donde deja de sonar.
+mono(picaro): Shhh. Ese es el truco de mi abuelo. Si lo repites, te cobro.
+[objeto tinta "La mancha se mueve sola."]
+gato: Tu sombra... ¿siempre camina un paso atrás de ti?
+mono(miedo): ¿Mi qué?
+[quita]
+[camara suelo]
+> Donde Marc había caído quedó una mancha negra. Cuando los dos volvieron a mirar, ya no estaba.
+mono: Ojo rayado. Llévate esto para el camino: cuando algo no haga ruido, preocúpate.
+
+=== Línea recta | La estepa
+[motivo "El único paso al norte está cerrado, y Lucy no piensa rodear la montaña por el gusto de nadie." "Tatti decide quién pasa por su estepa. Y a ella nadie la llama «coreografía»."]
+[lugar estepa dia polvo]
+[musica estepa]
+[pon caballo 1.4]
+[entra gato -1.6]
+caballo(orgullo): O sea, alto. Este paso está cerrado. Hoy me están peinando.
+gato: Yo vengo a pasar.
+caballo(harto): ¿Con esos lentes? Amiga, no.
+gato: Me dijeron que hacías coreografías.
+[gag disco]
+[signo caballo vena]
+[camara cara caballo]
+caballo(grita): ¿Quién lo dijo?
+gato: Los que nunca corrieron a tu lado.
+[camara dos]
+> El viento bajó de la montaña y la hierba se acostó.
+caballo(serio): Entonces corre, Lucy. Y te lo ordeno, no te lo pido.
+--- caballo estepa viento
+[lugar estepa atardecer polvo]
+[pon gato -0.9]
+[pon caballo 0.9 herido]
+caballo: Tu pierna llegó antes que mis ojos. Y yo tengo los dos sanos.
+gato: Tú avisas con el hombro derecho.
+caballo(orgullo): Los jueces decían que eso era elegante.
+gato: Lo es. Por eso lo vi.
+caballo(pena): ...Obvio. Bueno. Al norte hay un bosque. No duermas en él. Hasta los caballos sin pedigrí se niegan a entrar.
+[hace caballo taunt]
+caballo: Y Lucy. Todos me aplauden. Gracias por no aplaudir.
+
+=== Ocho armas | Bangkok, bajo la lluvia
+[motivo "Kure quiere quitarle la invitación. Ella quiere que diga en voz alta los nombres que se está tragando." "Con dos invitaciones, su clan muerto entra completo al torneo. Esa deuda va antes que cualquiera."]
+[lugar bangkok noche lluvia]
+[musica bangkok]
+[entra gato -1.6]
+> Llovía como si alguien debiera dinero.
+[entra cuervo 1.4]
+cuervo(enojo): Traes una invitación. Dámela.
+gato: Tú también tienes una.
+cuervo: Con dos, el clan entra completo.
+gato: ¿Cuántos quedan de tu clan?
+[camara cara cuervo]
+[silencio]
+cuervo(triste): ...
+cuervo(enojo): No hables de ellos.
+gato: Si ganas, te la doy. Si gano, me dices sus nombres.
+[musica bangkok]
+cuervo(grita): ¡Sacas las garras o te las saco yo!
+--- cuervo bangkok herido
+[lugar bangkok noche lluvia]
+[pon gato -0.8 herido]
+[pon cuervo 0.9 herido]
+[camara dos]
+cuervo: Kla. Sorn. Nok. Pichai. Y Mali, que tenía nueve años.
+gato: Kla. Sorn. Nok. Pichai. Mali.
+cuervo: Nadie los había repetido en voz alta.
+[objeto cinta "Una cinta roja, chamuscada en la orilla."]
+cuervo: La noche del incendio vi al que lo hizo. Era yo. Mi cara, mi cinta. Pero sin ojos.
+gato: Tinta.
+cuervo(sorpresa): ¿Qué dijiste?
+gato: Nada. Todavía nada.
+[quita]
+[sale cuervo]
+> Lucy se quedó bajo la lluvia. Por primera vez, algo le daba miedo y no sabía a qué distancia estaba.
+
+=== La lámpara | Terrazas de arroz
+[motivo "Algo camina por el arrozal con forma de gente. Lucy tiene que probar que ella no es eso." "Ryder ha visto sombras con cara de amigo. No deja pasar a nadie sin comprobar que sangra."]
+[lugar arrozal noche petalos]
+[musica arrozal]
+[entra gato -1.5]
+[camara cerca gato]
+gato: Sé que estás ahí. La hierba dejó de moverse.
+[espera 1]
+@Voz entre la hierba: Alto. Manos donde las vea.
+[entra tigre 1.4]
+tigre(serio): Caminas sin pisar las ramas. ¿Quién te entrenó?
+gato: Una anciana y una biblioteca.
+tigre(duda): ¿Eso es una clave?
+gato: No. Es que casi no salgo.
+[gag grillos]
+[objeto lampara "La lámpara nunca se apaga."]
+tigre: Mi abuela dejaba esta luz para que yo encontrara la casa. Desde hace un mes, algo se la quiere tragar.
+gato: ¿Una sombra sin dueño?
+tigre(triste): Con dueño. Eso es lo peor. Todas se parecen a alguien que conociste.
+[quita]
+tigre(serio): Tengo que comprobar que eres tú. No es personal. Es protocolo.
+--- tigre arrozal luz:noche
+[lugar arrozal noche petalos]
+[pon gato -0.9]
+[pon tigre 0.9 herido]
+tigre: Eres tú. Las sombras no se equivocan, y te equivocaste dos veces.
+gato(orgullo): Tres.
+tigre(calma): Descansa, soldado. Aquí ya no te ataca nadie.
+[tiembla]
+[pon eco=gato 2.9 sombra "?"]
+[camara cara eco]
+[musica acabalo]
+eco: Tres.
+[destello]
+[sale eco]
+tigre(miedo): ...Esa no era de las mías.
+gato: No. Era yo.
+
+=== El agua y la roca | Patio del Tai Chi
+[motivo "Si no puede mover a Pam Pam, no va a poder mover a Maestro Andre. Y la academia depende de eso." "Pam Pam sabe lo que pesa. La va a empujar en serio, porque la mentira amable también lastima."]
+[lugar templo amanecer petalos]
+[musica templo]
+[pon panda 0.8]
+[entra gato -1.4]
+panda(alegre): Llegas a tiempo. El té está a punto de enfriarse.
+[objeto te "Dos tazas. La segunda ya estaba servida."]
+gato: ¿Sabía que venía?
+panda: No. Siempre sirvo dos. A veces no viene nadie y me tomo la tuya.
+gato(pena): ...Eso suena muy triste, maestro.
+panda(picaro): Es que la tuya siempre lleva más azúcar.
+[gag redoble]
+gato: Maestro, vi una sombra con mi forma.
+panda: Ah.
+[camara cara panda]
+panda: Cada técnica que se escribe en el Pergamino deja de respirar. Lo que no respira, se pudre. Lo que se pudre, busca un cuerpo.
+gato: ¿Maestro Andre lo sabe?
+panda: Maestro Andre lleva mil años guardando. Los que guardan rara vez huelen su propia bodega.
+[quita]
+[camara dos]
+gato: Voy a pelear con él.
+panda: Entonces primero pelea conmigo. Si logras mover la montaña, quizá muevas el mar.
+--- panda templo furia
+[lugar templo dia petalos]
+[pon gato -0.8]
+[pon panda 0.8 herido]
+panda(rie): ¡Me movió! Tres centímetros. Hacía treinta años.
+[fondo brillos panda]
+gato: Apenas lo toqué.
+panda: Exacto.
+[fondo nada]
+panda: Tu sombra sabe todo lo que has hecho. No sabe nada de lo que vas a hacer. Ahí hay un paso de distancia.
+gato: Un paso.
+panda: Pregúntale a tu pie.
+
+=== Un paso de distancia | Dojang de la nieve
+[motivo "La sombra guarda todas sus caídas y se metió a su academia. De ahí no se va a salir caminando." "Su sombra es lo que ella piensa de sí misma cuando nadie la oye: que es débil. Y quiere tener razón."]
+[lugar club recuerdo]
+[musica recuerdo]
+[pon gato -0.6 "Lucy, el primer año"]
+[camara lejos]
+> Mucho antes de la nieve hubo otro piso. Rojo y azul, con una cobra pintada en la pared.
+[camara cara gato]
+gato(duda): ¿Por qué una cobra, maestra?
+@Maestra Soo: Porque observa. No gasta el golpe: espera a que se lo traigan.
+[camara dos]
+@Maestra Soo: Se llama VIPER. Son dos fases y nunca van separadas. Agarrar.
+[hace gato throw-f]
+@Maestra Soo: Y golpear.
+[hace gato end2]
+[sonido hit-heavy]
+@Maestra Soo: Si el ataque viene recto, tu respuesta se vuelve circular. Si viene circular, tu respuesta se vuelve recta.
+gato(duda): ¿Y si no sé por dónde viene?
+@Maestra Soo: Entonces todavía no te han atacado. Respira.
+[camara cara gato]
+> El agarre es el puente. No el lugar a donde vas.
+[titulo "Años después, la misma lección"]
+[lugar dojang tinta nieve]
+[musica acabalo]
+[pon gato -1.3]
+> Volvió a casa antes del último viaje. La puerta estaba abierta. Adentro no hacía frío: no hacía nada.
+[pon eco=gato 1.3 sombra "Tu sombra"]
+eco: La tabla está a un paso de ti.
+gato: Esa voz no es tuya.
+eco: Es de las dos. Yo guardo cada caída. Las cuatrocientas doce.
+[camara cara gato]
+eco: Pobrecita. Pobrecita. Pobrecita.
+gato: Cuatrocientas trece.
+[camara dos]
+eco: ¿Qué?
+gato: Tú vienes recta. Siempre vienes recta. Es lo único que copiaste de mí.
+[camara bajo gato]
+gato: La cobra contesta en círculo.
+gato: Me caí ayer, en la escalera del templo. No la viste venir porque yo tampoco.
+[aura gato]
+gato(grita): ¡No sabes lo que voy a hacer!
+--- gato~ dojang luz:tinta unico
+[lugar dojang amanecer nieve]
+[musica dojang]
+[pon gato -0.6 herido]
+[camara cerca gato]
+> La tinta se metió entre las tablas del piso. Afuera empezó a nevar hacia abajo, como debe ser.
+@Maestra Soo: Ensuciaste el dojang.
+gato: Lo limpio cuando vuelva.
+@Maestra Soo: ¿Y vas a volver?
+gato: Ya sé a qué distancia está.
+
+=== El fondo del tatami | La casa de la marea
+[motivo "Su maestra ya no se acuerda de su nombre. El Pergamino se comió esos recuerdos y Lucy vino por ellos." "Maestro Andre lleva doscientos años esperando a alguien que le diga la verdad y no se caiga."]
+[lugar barco noche]
+[musica tristeza]
+[pon gato -0.6]
+[pon caballo 1]
+[camara cara gato]
+> Traía una carta de su maestra. La letra empezaba firme y terminaba perdida.
+@Maestra Soo: «Querida... Perdón. Se me fue tu nombre. Sé que usas lentes».
+gato(triste): Ella inventó la patada que hago yo. La escribió en el Pergamino y al otro día ya no la tenía. Luego se le fueron las calles. Luego yo.
+[camara cara caballo]
+caballo(pena): Ay, Lucy. ¿Por eso peleas?
+gato: Todos creen que es por el ojo.
+[camara dos]
+caballo: Si llegamos juntas, el viejo no puede vernos a las dos.
+gato: Yo tampoco veo muy bien a las dos.
+caballo(risa): Entonces es justo.
+[titulo "Alianza: el ojo y el viento"]
+[negro]
+[viaja gato pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.4]
+[entra gato -1.4]
+pulpo: Un ojo rajado no mide la profundidad, gata. ¿Cómo sabrás dónde termina mi alcance?
+gato: No necesito verlo. Sus ocho brazos se apoyan en el mismo suelo que mi pie.
+pulpo: Los demás ya están escritos. Codo, palma, puño largo, gancho. Solo falta tu patada.
+gato: Maestro, el Pergamino se está pudriendo.
+[camara cara pulpo]
+pulpo: ...
+pulpo(serio): Eso lo sé desde hace doscientos años.
+gato(enojo): ¿Y no hizo nada?
+pulpo: Hice un torneo. Para encontrar a alguien que pudiera decírmelo en la cara y seguir de pie.
+[camara dos]
+pulpo(grita): ¡Demuestra que eres tú, y no otra que viene a guardarse aquí!
+--- pulpo tatami furia +1
+[lugar tatami amanecer]
+[pon gato -0.7 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+pulpo: Me quitaste el equilibrio.
+gato: No. Se lo presté un momento.
+[objeto hoja "La última hoja del Pergamino. En blanco."]
+pulpo: Es tuya. Escribe, y el mundo amanece como tú digas.
+[quita]
+gato: Si sirve para dominar a otros, no es equilibrio.
+[camara cara pulpo]
+pulpo: ¿Y si sirve para que nadie se caiga?
+[silencio]
+[camara cara gato]
+> Lucy pensó en una anciana que ya no sabía su nombre. Y tomó el pincel.
+[escribe gato "Que nadie se haya caído nunca"]
+
+=== FIN I | Donde nadie se cae
+[mundo gato "Donde nadie se cae"]
+[lugar dojang perfecto ninguno]
+[musica recuerdo]
+[pon gato 0]
+[camara cerca gato]
+> Despertó viendo bien con los dos ojos. La tabla estaba a un paso. Siempre estaba a un paso.
+[entra chico=perro -2 chico tono:20 "Alumno"]
+[camara dos]
+chico(calma): Buenos días, maestra. Hoy tampoco se cayó nadie.
+gato(alegre): Qué bueno. ¿Entrenamos?
+chico(calma): ¿Para qué?
+[silencio]
+> Tenía razón. En ese mundo la academia era un cuarto muy bonito donde no hacía falta nadie.
+[sale chico]
+[musica tristeza]
+[camara cara gato]
+> Volvió a su rincón. Abrió su libro favorito, el de la mujer que cruza el mar.
+[objeto papel "«El mar estaba tranquilo. Llegó. Todos estaban bien.»"]
+gato(duda): ...¿Y la tormenta?
+> Abrió otro. Y otro. Mil libros. En ninguno le pasaba nada a nadie.
+[quita]
+@Maestra Soo(calma): Señorita, ya vamos a cerrar. ¿Busca a alguien?
+gato(sorpresa): A usted.
+@Maestra Soo(calma): Qué amable. ¿Nos conocemos?
+[silencio]
+[camara cara gato]
+gato(triste): No. Creo que no.
+[camara lejos]
+> Lucy se quedó. Nadie se rompió nunca. Cada noche, cuando apagan la luz, se para a un paso de la tabla y levanta el pie. Luego lo baja. No se acuerda de para qué era.
+[titulo "Final I: El deseo"]
+
+=== FIN II | Un dojo de puertas abiertas
+[mundo gato "Donde nadie se cae"]
+[lugar dojang perfecto ninguno]
+[musica recuerdo]
+[pon gato 0]
+[camara cerca gato]
+> Despertó viendo bien con los dos ojos. La tabla estaba a un paso. Siempre estaba a un paso.
+[entra chico=perro -2 chico tono:20 "Alumno"]
+[entra chica=caballo 2 tono:-12 "Alumna"]
+chico(calma): Buenos días, maestra. Hoy tampoco se cayó nadie.
+chica(calma): Nadie se ha caído nunca.
+gato(duda): ¿Y entonces cómo aprenden?
+[gag grillos]
+chico(duda): ¿Aprender qué?
+[camara cara gato]
+@Maestra Soo: Qué patada tan correcta, señorita. ¿Es usted nueva?
+gato(sorpresa): Maestra... soy Lucy.
+@Maestra Soo: Mucho gusto. Yo me acuerdo de todos mis alumnos. De usted no.
+[silencio]
+> Claro que no. A Lucy la había conocido el día que se cayó.
+gato(triste): Quité todas las caídas. Y se me fue ella con las caídas.
+[camara bajo gato]
+gato(serio): Devuélvamelas.
+@Maestra Soo: ¿Cuántas, señorita?
+gato(orgullo): Cuatrocientas trece. Todas.
+[hace gato end1]
+[sonido bone]
+[tiembla]
+[destello]
+> Le pegó a la hoja donde estaba escrito el mundo. Se partió como se parten las tablas.
+[lugar tatami amanecer]
+[musica tatami]
+[pon gato -0.7 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+pulpo(sorpresa): Tenías el mundo como lo querías.
+gato: Le faltaba el piso.
+> Enrolló el Pergamino, lo dejó sobre el tatami y caminó hacia la puerta. Maestro Andre tardó mil años en entender ese gesto. Le tomó un segundo.
+[camara cara pulpo]
+[objeto hoja "Una página se quedó en blanco. La de una patada."]
+> Esa noche, en un pueblo con nieve, una anciana se despertó diciendo un nombre.
+[negro]
+[lugar dojang dia nieve]
+[musica victoria]
+[pon gato 0]
+[camara lejos]
+> Con el premio del torneo quitó la puerta. No la arregló: la quitó.
+[entra chico=perro -2.2 chico tono:20 "Alumno nuevo"]
+[entra chica=caballo 2.2 tono:-12 "Alumna nueva"]
+chico(alegre): Maestra, a mí me falta una pierna.
+gato: A mí me sobra una cicatriz. Párate ahí. La tabla está a un paso.
+chico(sorpresa): ¿Quiere cambiar?
+[gag grillos]
+gato(risa): No. Pero gracias por preguntar.
+chica: ¿Y si no llegamos?
+gato(calma): Entonces ponemos otra.
+[hace gato end1]
+[espera 1]
+[camara cerca gato]
+> En la entrada hay un letrero: «Aquí nadie pelea a pesar de su cuerpo. Pelea con él».
+[lugar club dia]
+[musica esperanza]
+[pon gato 0]
+[pon chico=perro -1.8 chico tono:20 "Alumno nuevo"]
+[pon chica=caballo 1.8 tono:-12 "Alumna nueva"]
+[camara lejos]
+> En la pared del fondo pintaron tres dibujos. Nadie nuevo se queda sin preguntar.
+chico(duda): ¿La víbora qué quiere decir?
+gato: Valor. Primero mira, luego agarra, luego golpea. En ese orden.
+chica: ¿Y la rosa?
+gato: Que se puede ser delicada por fuera y no romperse por dentro.
+chico(duda): ¿Y la rueda esa?
+[camara cara gato]
+gato: Armonía. Está blanca y está negra. Pero gírala y se vuelve gris.
+[camara dos]
+chico(duda): ¿Y eso para qué sirve?
+gato: Para cuando creas que ya entendiste.
+@Maestra Soo: Está chueco el letrero, Lucy.
+[silencio]
+[camara cara gato]
+gato(sorpresa): ...¿Cómo me dijo?
+@Maestra Soo: Lucy. ¿O también te cambiaste el nombre?
+> Se quitó los lentes para limpiarlos. No estaban sucios.
+[musica esperanza]
+gato(llora): No, maestra. Ese es.
+[camara dos]
+@Maestra Soo: Entonces endereza el letrero.
+gato(orgullo): Así se siente derecho.
+[titulo "Lucy: fin"]
+[negro]
+[lugar dojang noche nieve]
+[musica tension]
+[camara lejos]
+[objeto tinta "Entre dos tablas del piso, una gota."]
+> La gota esperó a que todos se durmieran. No encontró puerta que la detuviera. Salió a la nieve y tomó camino al mar.
+[titulo "La marea recuerda"]
+
+=== FIN III | El libro que nadie devolvió
+[lugar tatami amanecer]
+[musica tatami]
+[pon gato -0.7 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+> Mojó el pincel. Lo acercó a la hoja. Y no escribió.
+pulpo(sorpresa): Puedes devolverle la memoria. Una línea, y mañana dice tu nombre.
+[camara cara gato]
+gato: ¿Y va a ser ella la que se acuerde? ¿O va a ser el papel?
+[silencio]
+pulpo(triste): El papel.
+gato(triste): Entonces me voy a mi casa.
+[negro]
+[lugar dojang noche nieve]
+[musica tristeza]
+[pon gato -0.6]
+[camara lejos]
+@Maestra Soo(duda): ¿Quién anda ahí?
+gato: Lucy, maestra.
+@Maestra Soo(pena): Perdóneme. No conozco a ninguna Lucy.
+[camara cara gato]
+> Había cruzado medio mundo para oír otra cosa. Se quedó parada, sin saber dónde poner las manos. Y luego hizo lo único que sabía hacer.
+[va gato -2.2]
+[camara cerca gato]
+> Se sentó en el rincón. Abrió el libro donde siempre lo cerraba.
+gato(calma): «Entonces la mujer quiso regresar, pero ya no se veía la orilla»...
+@Maestra Soo(sorpresa): Ese libro... ese libro era de la biblioteca. Una muchacha nunca lo devolvió.
+gato(pena): Fui yo.
+@Maestra Soo: Adentro le dejé una nota. ¿La encontraste?
+[camara cara gato]
+gato(sorpresa): ¿Cuál nota?
+[silencio]
+[objeto libro "En la última página. La que Lucy nunca se había atrevido a leer."]
+> «Este invierno iba a cerrar la academia. No venía nadie. Pero hay una muchacha que lee en el rincón, y me da pena apagarle la luz. Un mes más».
+[camara cara gato]
+> «Un mes más», decía abajo. Y abajo otra vez. Y otra vez. Hasta que se acababa la hoja.
+gato(llora): Yo creía que estaba cuidando este lugar porque era débil y le debía algo.
+[quita]
+@Maestra Soo: No sé de quién habla, señorita. Pero a esa muchacha le debo el techo.
+[negro]
+[musica esperanza]
+[lugar dojang dia nieve]
+[pon gato -2.2]
+[camara lejos]
+> La maestra no volvió a decir su nombre. Lucy se lo dice cada mañana, y cada mañana la maestra contesta que es un nombre muy bonito.
+@Maestra Soo(duda): ¿Y la mujer del libro? ¿Se regresó?
+[camara cara gato]
+gato(alegre): No. Llegó. Con el barco roto y muerta de miedo, pero llegó.
+@Maestra Soo: Entonces era fuerte.
+gato(calma): No, maestra. Nada más no se soltó.
+[silencio]
+[sonido puerta]
+[entra chico=perro 2.2 chico tono:20 "Un niño con un libro"]
+[camara dos]
+chico(pena): Perdón... está nevando. ¿Me puedo sentar? No vengo a pelear.
+[camara cara gato]
+> Lucy se recorrió tantito. En el rincón cabían dos.
+gato(picaro): Aquí nadie te va a hablar.
+[camara lejos]
+[sonido desbloquea]
+[lamina gato verdad]
+> El techo sigue siendo el mismo. Tiene una viga torcida y un pedazo de alambre. Cada invierno se queja, y cada invierno alguien se queda.
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "Lucy: fin"]

@@ -1,0 +1,61 @@
+=== 11 | Infierno | tope:pulpo | ¿Qué fue de los que no despertaron?
+[lugar escalera tinta ninguno]
+[musica abismo]
+[pon HEROE -1.2]
+[camara lejos]
+> Ya viste los finales. Todos. Los que se quedaron en su deseo, los que regresaron y los que dijeron la verdad.
+[silencio]
+> Entonces ya sabes que hubo quien no abrió los ojos.
+[tiembla]
+[sonido puerta]
+[camara cerca HEROE]
+> Debajo del último final hay una puerta. No la hizo Maestro Andre. No está escrita en ninguna parte. La abrieron ellos, desde adentro.
+@Nadie: Pásale. Aquí nadie se cae.
+@Nadie: Aquí la cena no se acaba.
+@Nadie: Aquí todos te miran.
+[camara lejos]
+> Son once. Son los que pidieron un mundo y se quedaron a vivir en él. Llevan ahí abajo tanto tiempo que ya no se acuerdan de qué los lastimaba. Nada más se acuerdan de no soltar.
+[titulo "Una sola vida. Once círculos. Nadie guarda la partida."]
+[camara cara HEROE]
+[silencio]
+> No bajes para ganar. Baja para avisarles que ya amaneció.
+[negro]
+--- cima
+[lugar abismo tinta]
+[musica acabalo]
+[pon HEROE -1.3]
+[pon eco=HEROE 1.4 sombra "Quien se quedó"]
+[camara dos]
+> El último círculo no tiene fuego. Tiene un cuarto muy cómodo, con la luz prendida.
+[camara cara eco]
+@Quien se quedó: Te estaba esperando. Te guardé un lugar. Aquí ya no duele.
+[silencio]
+[camara cara HEROE]
+> Lo peor del Infierno es eso. Que se está muy bien.
+[tiembla]
+[aura HEROE]
+[camara bajo HEROE]
+> Y aun así, pones el pie adelante.
+--- final
+[lugar escalera amanecer]
+[musica recuerdo]
+[pon HEROE 0 herido]
+[camara lejos]
+> Subiste con once a la espalda. Venían despacio, tapándose los ojos. Hacía muchísimo que no veían una mañana.
+[camara cerca HEROE]
+> Alguno preguntó si allá arriba todavía dolía.
+[silencio]
+> Le dijiste la verdad.
+[camara lejos]
+[sonido puerta]
+> Detrás de ustedes, la puerta se cerró sola. Ya no le quedaba nadie a quién cuidar.
+[sonido desbloquea]
+[titulo "Aquí ya no se queda nadie"]
+[espera 1]
+[negro]
+[lugar club amanecer]
+[musica esperanza]
+[pon HEROE 0]
+[camara lejos]
+> En la pared del club hay un círculo, mitad blanco, mitad negro. Alguien pasó y le dio una vuelta.
+[titulo "Equilibrio"]

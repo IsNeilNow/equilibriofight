@@ -1,0 +1,97 @@
+=== 5 | La fiesta equivocada | tope:pulpo | ¿Quién se queda a recoger?
+[lugar roda fiesta]
+[musica roda]
+[pon mono 0]
+[camara lejos]
+> La mejor fiesta de su vida. Cinco pisos, tres orquestas, hielo de colores.
+mono(risa): ¡Ya no me voy nunca!
+[silencio]
+> Y entonces, poquito a poco, se empezaron a ir. Uno tenía trabajo. Otra tenía un bebé. El de la tuba tenía sueño.
+[camara cara mono]
+mono(duda): ¿Oigan? ¿Y quién recoge?
+[gag grillos]
+--- cima
+[lugar tatami noche]
+[pon mono -1.2]
+[pon pulpo 1.2]
+[camara dos]
+pulpo(calma): Con ocho escobas se acaba rápido.
+mono(sorpresa): Mestre, ¿usted limpia después de las fiestas?
+pulpo: Es cuando la gente dice la verdad. ¿A ti quién te espera en tu casa?
+[silencio]
+mono(harto): ...Mejor peleamos.
+--- final
+[lugar roda amanecer petalos]
+[musica recuerdo]
+[pon mono 0]
+[camara cerca mono]
+> Despertó en la playa, con un zapato que no era suyo y el mar haciendo su ruido de siempre.
+> Se quedó sentado. Recogió un vaso. Luego otro. Luego todos.
+mono(picaro): Si alguien pregunta, fue otro.
+=== 9 | El hombre de los nueve relojes | tope:cuervo | ¿Qué haces con el tiempo que robas?
+[lugar calle noche]
+[musica muelle]
+[pon mono 0]
+[camara cara mono]
+> Soñó que cada reloj robado traía adentro las horas de su dueño.
+[objeto reloj "Las tres de la tarde de una señora que esperaba a su hijo."]
+mono(sorpresa): ¿Y esto?
+@Un reloj: Se le paró desde que me perdió. No sabe qué hora es. Sigue esperando.
+[quita]
+mono(pena): ...Era de oro. Yo creí que tenía muchos.
+--- cima
+[lugar bangkok noche lluvia]
+[pon mono -1.2]
+[pon cuervo 1.2]
+[camara dos]
+cuervo(serio): Devuélvelo.
+mono(picaro): ¿Cuál? Traigo nueve.
+cuervo: El que te está pesando.
+[silencio]
+[camara cara mono]
+mono(triste): Ese no es robado. Ese era de mi abuelo. Nunca le di cuerda.
+--- final
+[lugar calle amanecer]
+[musica esperanza]
+[pon mono 0]
+[camara lejos]
+> Al otro día, en una ciudad grande, ocho personas encontraron su reloj en el buzón. Con la hora bien puesta. Uno traía además un coco.
+[camara cara mono]
+> El noveno se lo amarró él. Le dio cuerda.
+mono(rie): Mira nomás. Ya es tarde.
+[silencio]
+mono(calma): Buenos días, viejo.
+=== 11 | El escenario vacío | tope:ajolote | ¿Bailas igual si nadie aplaude?
+[lugar roda tinta]
+[musica tension]
+[pon mono 0]
+[camara bajo mono]
+> Once pisos de escenario. En cada uno había un poquito menos de público.
+mono(alegre): ¡Buenas noches! ¿Cómo están los del fondo?
+> En el noveno piso ya no había fondo. En el décimo había una sola silla.
+[camara cara mono]
+mono(duda): Se fueron los de la luz, ¿verdad?
+[silencio]
+--- cima
+[lugar roda tinta]
+[musica acabalo]
+[pon mono -1.2]
+[pon eco=mono 1.2 sombra "El que no ensayó"]
+[camara dos]
+eco: Si lo intentas de verdad y te sale mal, ya no vas a poder decir que ni querías.
+[silencio]
+[camara cara mono]
+mono(miedo): ...Uy. Esa sí dolió.
+eco: Mejor no lo intentes.
+mono(rie): No, no. Quédate a ver. Me va a salir horrible.
+--- final
+[lugar roda amanecer petalos]
+[musica roda]
+[pon mono 0]
+[camara lejos]
+> Le salió horrible. Bailó para una silla vacía hasta que se le acabaron los pies.
+> Cuando despertó, tenía ampollas. No recordaba habérselas hecho en ninguna fiesta.
+[camara cara mono]
+mono(sorpresa): Oye. Me duelen de haber trabajado.
+[sonido desbloquea]
+> Las estuvo presumiendo toda la semana. Nadie le creyó.

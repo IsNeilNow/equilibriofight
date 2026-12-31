@@ -1,0 +1,373 @@
+=== Once invitaciones | La casa de la marea
+[motivo "Afuera hay doscientas sombras y adentro hay gente sin armas. Alguien tiene que pararse en la puerta, y ese es su trabajo." "Las sombras de Zac y Kure traen hambre de once mundos. Son las primeras en llegar."]
+[lugar tatami noche lluvia]
+[musica tatami]
+[pon pulpo 0]
+[camara cerca pulpo]
+> Once veces alguien escribió un mundo y lo dejó ir. Pero un mundo no se borra: se escurre. Las once veces la tinta se fue hacia el mar. El mar la recibió, y no dijo nada.
+[tiembla]
+pulpo: ...Eso no fue la marea.
+[camara lejos]
+[entra panda -1.2]
+[entra gato -2.2]
+[entra oso 1.3]
+[entra tigre 2.3]
+[entra rana 3.3]
+panda: Lo sentimos hasta la montaña.
+tigre(serio): Todas las lámparas de la costa se apagaron al mismo tiempo. Eso no es viento. Es un avance.
+rana: A mí me tocaron la puerta. No había nadie. Había agua.
+oso(triste): A mí me falta un tronco.
+[gag trombon]
+gato: Son nuestras sombras.
+[camara cara pulpo]
+pulpo: No se deshicieron. Cada quien venció a la suya y siguió con su vida. Ellas también. Se encontraron allá abajo.
+oso: ¿Están juntas?
+pulpo: Sí. Y encontraron los once mundos que ustedes borraron. Están viviendo ahí.
+oso(alegre): Entonces ya no tienen frío.
+[gag grillos]
+[silencio]
+pulpo: No. Ahora tienen hambre.
+[camara dos]
+[musica acabalo]
+[pon eco=perro 3.4 sombra "Sombra"]
+[camara cara eco]
+tigre(serio): Se acabó la junta. Ya empezaron a llegar. Todos atrás de mí.
+--- tigre: perro~+cuervo~ tatami luz:tinta
+[lugar tatami noche lluvia]
+[pon tigre 0 herido]
+[pon gato -1.2]
+[pon pulpo 1.3]
+tigre(serio): Eran dos. Afuera hay más. Conté hasta doscientos y dejé de contar.
+gato: ¿Dónde están los demás?
+pulpo: Vienen. Todos. Esta vez no les escondí ninguna nota.
+gato: ¿Y para qué?
+[camara cara pulpo]
+pulpo(pena): No sé qué se pone en una invitación cuando uno necesita ayuda. Puse «por favor».
+
+=== El muelle no se cae | El muelle
+[motivo "En el último barco van niños. Zac prometió dos horas, y él ya sabe lo que es llegar tarde." "Suben por los postes las sombras de tres amigos suyos. No lo reconocen."]
+[lugar muelle noche lluvia]
+[musica muelle]
+[pon perro -0.6]
+[pon cuervo -1.7]
+[pon ajolote 0.7]
+[pon mono 1.8]
+> Los que llegaron tarde encontraron el muelle lleno de gente que huía y de algo que subía por los postes.
+mono: ¡Hay niños en el último barco!
+ajolote: ¿Cuánto necesitan?
+cuervo: Una hora.
+perro(orgullo): Les damos dos.
+[camara cara perro]
+perro: Yo me quedo en la entrada. Es mi especialidad. Las puertas.
+[camara cara cuervo]
+cuervo: Zac.
+perro: ¿Qué?
+cuervo: Sube la izquierda.
+[camara dos]
+perro(rie): ¡Todo mundo con mi izquierda!
+--- perro: oso~+ajolote~+mono~ muelle luz:noche clima:lluvia
+[lugar muelle noche lluvia]
+[pon perro 0 herido]
+[camara cerca perro]
+> La última sombra cayó al agua. Él seguía parado en medio del muelle, con los guantes rotos.
+@Una niña en el barco: ¡Señor! ¿Usted no sube?
+perro: Ahorita. Estoy cuidando la puerta.
+[entra oso -1.4]
+oso: Ya se fueron.
+[camara cara perro]
+perro: ¿Todos?
+oso(orgullo): Todos.
+[cae perro]
+[sonido fall]
+> Adán lo alcanzó antes de que tocara el suelo. Esta vez no se quejó del abrazo.
+
+=== El bosque sin caminos | El bosque
+[motivo "Hay que cortar la tinta en el claro, y el claro se mueve. Esta vez no va a correr para el otro lado." "Es la de la vitrina, y trae compañía. Todavía cree que perder es que te vean despeinada."]
+[lugar bosque tinta]
+[musica bosque]
+[pon caballo -0.5]
+[pon mono 0.8]
+caballo(serio): La tinta sube desde el fondo por este bosque. Las raíces beben de ahí. Hay que cortarla en el claro, y lo vamos a hacer como yo diga.
+mono: ¿Y dónde está el claro?
+caballo: Se mueve.
+[silencio]
+mono(duda): Oye, flaca. ¿Tienes miedo?
+[signo caballo vena]
+[camara cara caballo]
+caballo(miedo): Sí.
+mono(alegre): Ah, qué bueno. Pensé que era yo solo.
+[camara dos]
+caballo(pena): Entonces... pon tú el ritmo. Yo pongo las piernas.
+mono: ¿Pum, pum, pausa?
+caballo: Pum.
+--- caballo: caballo~+gato~ bosque viento luz:tinta
+[lugar bosque amanecer]
+[pon caballo -0.4 herido]
+[pon mono 0.8 herido]
+mono(grita): ¡SE ESTÁ SECANDO! ¡FLACA, SE ESTÁ SECANDO!
+caballo: ¿Aplaudiste?
+mono: A destiempo.
+[camara cara caballo]
+caballo: Lo oí. Por eso no me perdí.
+
+=== El círculo más grande | El pantano
+[motivo "Un círculo de sumo es para dos. Hoy lo dibujó alrededor de todo su pueblo, y de ahí no lo saca nadie." "Las sombras de los dos más pesados del mundo quieren un lugar seco. Vienen por el de otros."]
+[lugar pantano tinta lluvia]
+[musica tension]
+[pon rana -0.6]
+[pon oso 1.2]
+[camara lejos]
+> En Kawazu el agua volvió a subir. Esta vez traía caras.
+@Ume: ¡Hermano! ¡Nos subimos todos al techo de la escuela!
+@Mali: ¡Yo traje el arroz!
+[camara cara rana]
+rana(duda): ¿Cuántos caben en un círculo de sumo, Adán?
+oso: Dos.
+rana: ¿Y si lo dibujamos alrededor del pueblo?
+[signo oso duda]
+[camara cara oso]
+> Adán lo pensó con calma. Era un hombre que respetaba las matemáticas.
+[signo oso foco]
+oso: Todos.
+[camara bajo rana]
+[hace rana shiko]
+[aura rana]
+rana(grita): ¡PUES DE AQUÍ NADIE NOS SACA!
+--- rana: rana~+oso~ pantano luz:tinta clima:lluvia
+[lugar pantano amanecer]
+[musica alianza]
+[pon rana -0.5 herido]
+[pon oso 1 herido]
+rana(duda): ¿Me moví?
+oso: No.
+rana: ¿Nada?
+oso(picaro): Un dedito.
+[signo rana nube]
+[camara cara rana]
+rana(rie): Está bien. Ya no me importa.
+@Mali(alegre): ¡Ya está la cena! ¡El que perdió lava!
+
+=== Cinco nombres | Bangkok
+[motivo "La sombra más vieja sigue en el campamento, con hambre. Kure no viene a echarla. Viene a servirle." "Es un niño de once años al que nunca le dijeron que no fue un crimen. No sabe recibir, solo atacar."]
+[lugar bangkok tinta brasas]
+[musica acabalo]
+[pon cuervo -0.8]
+[pon gato -2]
+[pon eco=cuervo 1.6 sombra "La sombra más vieja"]
+> La más vieja de todas no quiso ir al mar. Se quedó en el campamento. Era su casa también.
+gato: Es tuya. Puedo quedarme atrás.
+cuervo: No. Quédate cerca. Hoy no quiero ganar solo.
+[camara cara eco]
+eco: ¿Todavía tienes hambre?
+[camara cara cuervo]
+[silencio]
+cuervo: Siempre. Es normal. Tengo once años y tengo hambre. No es un crimen.
+[camara dos]
+eco: ...
+> Era la primera vez que alguien se lo decía a la sombra. No supo qué hacer con eso. Así que atacó.
+--- cuervo: cuervo~ bangkok luz:tinta clima:brasas furia
+[lugar bangkok amanecer]
+[musica recuerdo]
+[pon cuervo -0.5 herido]
+[pon gato -1.7]
+[pon chico=cuervo 0.8 chico sombra "La sombra"]
+cuervo: Siéntate.
+[objeto cinta "Le puso su propia cinta."]
+cuervo: Hay arroz.
+[quita]
+[camara cara gato]
+> Lucy miró hacia otro lado para no ver. Con un ojo nublado, le costó la mitad.
+
+=== La máscara y el mar | El fondo
+[motivo "Del otro lado de esa compuerta está su canal. Si no la abre, los chiquitos no despiertan." "Guardan lo último que se quedó en el fondo. Nadie les dijo que ya se puede soltar."]
+[lugar abismo noche]
+[musica muelle]
+[pon ajolote -0.6]
+[pon panda -1.8]
+ajolote(harto): Don Pam Pam, usted no respira debajo del agua.
+[gag disco]
+panda(miedo): Estoy aguantando.
+ajolote: ¿Cuánto aguanta?
+panda(orgullo): Treinta años, normalmente.
+[gag redoble]
+[camara cara ajolote]
+ajolote: Aquí hay que abrir una compuerta, ¿no? Del otro lado está el canal de mi casa.
+[camara cara panda]
+panda: Si la abres, la corriente te va a jalar los brazos.
+[silencio]
+ajolote(picaro): Uy, ¿nada más?
+[camara dos]
+[pon eco=pulpo 2.4 sombra atras "Guardiana"]
+ajolote(grita): ¡RESPETABLE PÚBLICO SUBMARINO! ¡LA ESTELAR DE LA NOCHE!
+--- ajolote: panda~+pulpo~ abismo luz:noche
+[lugar abismo atardecer]
+[pon ajolote 0 herido]
+[pon panda -1.3]
+[destello]
+[tiembla]
+panda: ¡Lo lograste! ¡Está corriendo! ¡El agua está...!
+[camara cara ajolote]
+ajolote: Don Pam Pam. No me vaya a asustar a los niños. Creo que esta vez fueron los dos.
+[silencio]
+[camara cara panda]
+panda: Ya saldrán.
+ajolote: ¿Y si no?
+panda: Entonces te cargamos.
+ajolote(rie): ...Ya me lo habían dicho. Pero qué bonito es oírlo dos veces.
+
+=== Lo que nadie escribió | El fondo del fondo
+[motivo "La Marea guarda todas sus caídas. No viene a vencerla: viene a pedírselas de regreso." "Son las once vidas que se quedaron adentro de un deseo. Nadie había bajado nunca por ellas."]
+[lugar abismo tinta]
+[musica abismo]
+[pon gato -1]
+[pon pulpo -2.1]
+[pon eco=gato 1.6 sombra grande "La Marea Negra"]
+[camara cara eco]
+eco: Somos todo lo que dejaron atrás. Lo que les dio vergüenza. Lo que les dolió. Lo que callaron.
+eco: Somos el dojo donde nadie se cae. Somos la cena que no se acaba. Ustedes nos soñaron y luego abrieron los ojos.
+eco: Pero hubo quien no los abrió. Aquí abajo hay un perro con corona, sentado en una banqueta. Hay una gata que levanta el pie y no se acuerda para qué. Se quedaron en su deseo. Y siguen aquí.
+eco: Ustedes tienen finales felices. Nosotros somos el precio.
+[camara cara pulpo]
+pulpo: Tienen razón.
+[camara cara eco]
+eco(duda): ...¿Qué?
+pulpo: Tienen razón. Yo empecé. Y ellos hicieron lo que pudieron con lo que les dejé.
+[camara dos]
+eco: ¿Vienen a pedirnos perdón?
+gato: Venimos por ustedes.
+[camara cara gato]
+gato: Me caí cuatrocientas trece veces. Tú guardas todas. Me hacen falta.
+[silencio]
+eco: ¿Para qué?
+gato: Para enseñarle a alguien que sí se puede.
+[aura gato]
+[camara dos]
+> La Marea levantó los once rostros al mismo tiempo. Nadie le había pedido nunca nada. Tembló. Y cuando algo tan grande tiembla, el mundo entero se tiene que agarrar.
+--- gato: perro~+cuervo~+gato~ abismo luz:tinta furia +1
+[lugar abismo tinta]
+[musica abismo]
+[pon gato -0.8 herido]
+[pon pulpo 0.6]
+gato: Todavía no.
+pulpo: Falta el corazón. Falta lo primero que guardé.
+gato: ¿Sabe a qué distancia está?
+[camara cara pulpo]
+pulpo: Mil años.
+gato: Un paso.
+[silencio]
+pulpo: Lucy. Si no salgo...
+gato: Sirvo dos tazas.
+
+=== La isla | El corazón de la Marea
+[motivo "Va a contestarle a un niño la pregunta que él lleva mil años sin querer contestarse." "Tiene ocho brazos y no alcanzó a nadie. No le va a creer a cualquiera que le diga que no fue su culpa."]
+[lugar abismo tinta]
+[musica abismo]
+[pon pulpo -1.1]
+[pon eco=pulpo 1.5 sombra grande "El niño de la isla"]
+> En el centro no había un monstruo. Había un niño con ocho brazos, sentado, mirando hacia donde estuvo una isla.
+eco: No los alcancé.
+[camara cara pulpo]
+pulpo: No.
+eco: Tenía ocho brazos.
+pulpo: Eran cuarenta personas. No había forma.
+eco: ¿Entonces no fue mi culpa?
+[silencio]
+[camara cara eco]
+> Mil años de pergaminos, y nadie le había contestado esa pregunta.
+[camara cara pulpo]
+pulpo: No fue tu culpa.
+[camara dos]
+eco(grita): ¡NO TE CREO!
+[aura pulpo]
+pulpo: Ya lo sé. Ven. Pégame hasta que me creas.
+--- pulpo: pulpo~ abismo luz:tinta gigante furia +1
+[lugar abismo amanecer]
+[musica recuerdo]
+[pon pulpo -0.4 herido]
+[pon chico=pulpo 0.6 chico "El niño"]
+[camara dos]
+chico: ¿Y ahora qué hago?
+pulpo: No sé. ¿Qué te gustaba antes?
+[camara cara chico]
+chico: ...Caerme en la arena. Rodando.
+[camara cara pulpo]
+pulpo(rie): Conozco una escuela.
+[lugar club amanecer]
+[musica esperanza]
+[pon pulpo 0]
+[pon chico=pulpo -1.2 chico "El niño"]
+[pon gato 1.4]
+[camara lejos]
+chico: ¿Quién es el que manda aquí?
+gato: El del uniforme negro.
+chico(duda): ¿Y les pega a todos?
+[camara cara gato]
+gato: Al revés. Es el que barre, el que enseña y el que se pone enfrente cuando algo viene mal.
+[camara cara pulpo]
+pulpo: Mil años creí que el poder era tener lo que otros no tienen.
+gato: Aquí es cuidar a los que todavía no lo tienen.
+[camara dos]
+pulpo: ...Présteme la escoba.
+gato(duda): ¿Una?
+pulpo(orgullo): Ocho.
+[gag redoble]
+
+=== FIN | Equilibrio
+[lugar muelle amanecer petalos]
+[musica victoria]
+[pon gato -0.4]
+[pon pulpo 0.6]
+[entra perro -1.5]
+[entra cuervo -2.5]
+[entra oso 1.8]
+[entra mono 2.8]
+> Amaneció. En el muelle, once sombras largas, cada una pegada a los pies de alguien.
+perro: ¿Ya acabó?
+cuervo(harto): Ya.
+perro(duda): ¿Quién ganó?
+[silencio]
+[camara cara gato]
+gato(calma): ¿Cenaron?
+[camara dos]
+mono(grita): ¡ESO QUIERE DECIR QUE GANAMOS!
+[gag fanfarria]
+oso(alegre): ¿Ya puedo abrazar a todos?
+perro(miedo): ¡Corran!
+[fondo flores oso]
+[espera 1]
+[zukon perro]
+[zukon cuervo]
+[zukon mono]
+[fondo nada]
+[lugar templo atardecer petalos]
+[pon panda 0]
+[pon ajolote -1.3]
+[pon tigre 1.3]
+[pon caballo 2.5]
+[pon pulpo -2.5]
+panda: Falta una taza.
+tigre(orgullo): Puse once, maestro. Contadas.
+panda(calma): Siempre hay que poner una de más.
+[camara cara ajolote]
+ajolote(orgullo): Tómenle foto, que todavía no me salen los brazos y así no pago la cuenta.
+[gag redoble]
+[objeto foto "La única foto donde salen los once. Adán está moviéndose."]
+[quita]
+[objeto hoja "Quedaba la última hoja."]
+[quita]
+pulpo: ¿Quién la escribe?
+[gag grillos]
+> Los once dieron un paso para atrás. Ya sabían lo que pesaba.
+panda(calma): Yo solo, no. Ya vimos cómo sale.
+ajolote(picaro): Pues entre todos, don Pam Pam. Como las buenas funciones.
+> La escribieron entre los once. Tardaron toda la tarde. Quedó una sola línea, chueca, con once letras distintas y dos faltas de ortografía.
+[camara cara pulpo]
+pulpo(amor): Aún no es el final del camino. Mucho menos del proceso.
+[escribe todos "Haún no es el final del camino. Mucho menos del proseso"]
+[quita]
+[camara lejos]
+> Al otro día el mundo amaneció igual. Un poquito más chueco. Era de todos.
+> Nadie guardó sus técnicas. Las enseñaron, las olvidaron, las inventaron otra vez. A veces mal. Casi siempre mejor.
+> El equilibrio no es quedarse quieto. Es caerse para el lado correcto, y que haya alguien.
+[titulo "EquilibrioFight"]
+[titulo "Gracias por jugar"]

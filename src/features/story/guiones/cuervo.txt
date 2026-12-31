@@ -1,0 +1,545 @@
+=== ORIGEN | La libreta · Kure, antes del fuego
+[lugar bangkok recuerdo]
+[musica bangkok]
+[pon chico=cuervo -0.4 chico "Kure, 9 años"]
+[pon kla=cuervo 1.2 tono:150 "Kla, el mayor"]
+[camara lejos]
+> Los cuervos no olvidan una cara. Si alguien les avienta una piedra, se lo cuentan a sus hijos. Y los hijos, a los suyos.
+[camara dos]
+kla(serio): Otra vez. Mil patadas al poste.
+chico(triste): Me duele, Kla.
+kla(serio): Al poste también. Y no se queja.
+[hace chico hk]
+[sonido hit-medium]
+> En su familia todos eran fuertes. No era un orgullo: era la regla. Nadie lloraba en la mesa, nadie pedía dos veces, y nadie, nunca, debía nada.
+[camara cara chico]
+> A Kure no se le daba lo de no llorar. Se le daba acordarse. Así que se compró una libreta.
+[objeto libreta "«Sorn se comió mi huevo. 3 de junio.»"]
+[gag redoble]
+[quita]
+[pon mali=cuervo 0.4 chico tono:-60 "Mali"]
+[camara dos]
+mali(duda): ¿Qué tanto apuntas?
+chico(serio): Lo que me deben.
+mali: ¿Y cuando te lo paguen?
+chico: Lo tacho.
+mali(picaro): ¿Y lo que tú debes, dónde lo apuntas?
+[signo chico puntos]
+[camara cara chico]
+> No supo qué contestarle. Su hermana tenía esa costumbre: preguntar y salir corriendo.
+[negro]
+[lugar bangkok noche lluvia]
+[musica tristeza]
+[pon chico=cuervo -0.6 chico herido "Kure, 11 años"]
+[camara cerca chico]
+> El último día perdió la pelea de la cena. Tres veces seguidas. Kla ni siquiera lo regañó. Eso fue lo que más le ardió.
+@Kla(serio): Hoy lavas. Y mañana entrenas doble. Es por tu bien.
+[camara cara chico]
+chico(enojo): Que pierdan todos. Un día. Que pierdan todos y quede yo.
+[silencio]
+> Lo apuntó en la libreta, con tanta fuerza que rompió la punta. Luego salió a la calle para que nadie lo viera llorar.
+[lugar bangkok tinta brasas]
+[musica acabalo]
+[tiembla]
+[sonido gong]
+[pon chico=cuervo 0 chico "Kure"]
+[camara cerca chico]
+> Alcanzó a llegar a la esquina.
+chico(grita): ¡KLA! ¡MALI!
+[destello]
+[negro]
+[silencio]
+[lamina cuervo origen]
+> La libreta se salvó. La traía en la mano.
+[lugar bangkok amanecer lluvia]
+[musica tristeza]
+[pon chico=cuervo 0 chico herido "Kure"]
+[camara lejos]
+[objeto lista "Cinco nombres. Y arriba de todos, uno más, tachado y vuelto a escribir."]
+> Desde entonces cobra. Al que lo empuja, al que le miente, al que se ríe. Lleva diez años tachando gente, y el primer nombre de la lista no se deja tachar.
+[quita]
+[titulo "Kure"]
+
+=== Un plato de arroz | Bangkok, hace diez años
+[motivo "Es la regla de su familia: aquí el que quiere cenar, pelea. Kure sigue cuidando una puerta que ya no existe." "Zac trae dos días sin comer, y le acaban de decir que detrás de ese pájaro hay arroz."]
+[lugar bangkok recuerdo lluvia]
+[musica bangkok]
+[pon chico=cuervo -1 chico "Kure, 11 años"]
+[pon kla=cuervo 0.9 tono:150 "Kla"]
+> En el campamento peleaban por la cena. El que perdía también cenaba, pero le tocaba lavar.
+kla(orgullo): Codo arriba. Más. Si no te duele a ti, no le duele a nadie.
+chico: Kla, ¿por qué nos vendamos aunque no haya pelea?
+kla: Para que las manos no olviden de quién son.
+[objeto cinta "Cada cinta lleva un nombre por dentro."]
+chico(duda): Aquí dice «Kure».
+kla(alegre): Así le dicen, del otro lado del mar, a la hora en que se va el sol. Cuando los cuervos vuelven a casa.
+kla: Esta es tuya. No la sueltes nunca.
+[quita]
+[lugar bangkok tinta brasas]
+[musica acabalo]
+[tiembla]
+> Esa noche el campamento ardió. Llovía, y aun así ardió.
+[pon chico=cuervo -1.4 chico "Kure, 11 años"]
+[pon eco=cuervo 1.5 sombra "?"]
+[camara cara eco]
+chico(grita): ¡KLA!
+> Entre el humo había alguien con su misma cinta. No tenía ojos. Y le sonrió.
+[negro]
+[titulo "Diez años después"]
+[lugar bangkok noche lluvia]
+[musica bangkok]
+[pon cuervo -1.3]
+[entra perro 1.3]
+perro(alegre): Me dijeron que aquí se paga por pelear.
+cuervo(harto): Aquí se cobra.
+[gag trombon]
+perro: Mira, pajarito, traigo hambre, sueño y un gancho nuevo. ¿A quién hay que pegarle?
+cuervo(serio): Al que cuida la puerta.
+perro(duda): ¿Y quién cuida la puerta?
+[gag grillos]
+cuervo(harto): ...Yo.
+[signo perro alerta]
+[hace cuervo taunt]
+[vineta perro:mirada cuervo:grito perro:grito "¡PASA SI PUEDES!"]
+--- perro bangkok
+[lugar bangkok noche lluvia]
+[pon cuervo -0.8]
+[pon perro 0.9 herido]
+perro(sorpresa): Órale... ¿con qué me pegaste? ¿Con el codo o con un poste?
+cuervo: Toma. Arroz.
+perro(sorpresa): ¿Me ganas y me das de cenar?
+cuervo(orgullo): Regla de la casa.
+perro(alegre): ¿Y si me ganas dos veces?
+cuervo(serio): Postre.
+[signo perro foco]
+[objeto carta "Torneo del Equilibrio. El que gane escribe la última hoja. Lo que escriba, amanece cierto."]
+perro: ¿Y esa carta? A mí también me llegó.
+cuervo(serio): Te comiste dos platos y dijiste que era uno. Ya lo apunté.
+perro(sorpresa): ¿Apuntas eso?
+cuervo: Apunto todo.
+[sale cuervo]
+perro(rie): ¡Gracias por el arroz!
+
+=== Las que vuelan solas | Arena Canal
+[motivo "Alguien con máscara negra y sin ojos pasó por la arena. El Ajolote sabe adónde fue, y no lo suelta gratis." "La Muerte Rosa tiene lleno total y le falta un villano. Este entró con cara de funeral."]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0.6]
+[entra cuervo -1.7]
+ajolote(grita): ¡Señoras y señores! ¡En esta esquina, un pájaro muy serio!
+cuervo(harto): Baja la voz.
+ajolote(duda): ¿Qué clase de luchador entra sin saludar a la afición?
+cuervo: Uno que busca a alguien. Alguien que usa máscaras.
+ajolote(orgullo): Pues bienvenido a la Arena Canal. Somos cuatrocientos.
+[gag redoble]
+[camara cara cuervo]
+cuervo: Una máscara negra. Sin ojos.
+[silencio]
+[camara cara ajolote]
+ajolote(miedo): ...Vino hace un mes. Se sentó en la fila tres. No aplaudió. Y al otro día, mi compadre El Bagre ya no sabía hacer la quebradora.
+cuervo: ¿Se la robó?
+ajolote(miedo): Se la bebió, mano. Como agua.
+[musica arena]
+[camara dos]
+ajolote(alegre): Pero la función es la función. Gánate la información, que hoy hay lleno.
+--- ajolote arena
+[lugar arena noche chispas]
+[pon cuervo -0.8]
+[pon ajolote 0.8 herido]
+ajolote(alegre): Bravo. Rudo, rudo. La gente te odia. Eso es amor.
+[signo cuervo gota]
+cuervo(duda): ¿Me aventaron un zapato?
+ajolote(orgullo): ¡Y es de los nuevos! ¡Les encantaste!
+[gag redoble]
+cuervo: La máscara negra. ¿Adónde fue?
+ajolote: Hacia el norte, por el agua. Siempre va por el agua.
+ajolote: Oye. ¿Qué te quitó a ti?
+cuervo: Todo.
+ajolote: A mí me han quitado dos brazos. Vuelven. Lo demás también vuelve, pero hay que esperarlo despierto.
+
+=== El ojo que repite | Dojang de la nieve
+[motivo "Con dos invitaciones entraría su clan completo. Alguien le debe cinco lugares y hoy los va a cobrar." "Lucy oyó llegar a seis personas y solo vio a una. No piensa dejarlo ir sin saber quiénes son."]
+[lugar dojang noche nieve]
+[musica dojang]
+[pon gato 1]
+[entra cuervo -1.4]
+cuervo(enojo): Traes invitación.
+gato(picaro): Tú también.
+cuervo: Con dos entra mi clan.
+gato: Están afuera, en la nieve. Los oí llegar contigo.
+[camara cara cuervo]
+cuervo(enojo): No hay nadie afuera.
+gato: Entonces pisas muy pesado para ser uno.
+cuervo(grita): ¡Cállate y pelea!
+--- gato dojang
+[lugar dojang noche nieve]
+[pon cuervo -0.8 herido]
+[pon gato 0.9 herido]
+gato: ¿Cómo se llamaban?
+cuervo: ...Kla. Sorn. Nok. Pichai. Mali.
+gato: Kla. Sorn. Nok. Pichai. Mali.
+[camara cara cuervo]
+> Algo que llevaba diez años apretado aflojó un poco. Solo un poco.
+gato: Quédate con mi invitación.
+cuervo: No la quiero. Ya entraron contigo.
+
+=== Lo que no hace ruido | Terrazas de arroz
+[motivo "La sombra está a tres metros y Kure la quiere matar ya. El que se atraviese, va a la libreta." "La sombra se alimenta del coraje. Ryder ya perdió a doce por no actuar. A este lo va a parar a golpes."]
+[lugar arrozal noche petalos]
+[musica arrozal]
+[entra cuervo -1.4]
+> Siguió el rastro de tinta hasta donde el agua se queda quieta.
+@Voz entre la hierba: Ni un paso más, muchacho.
+[entra tigre 1.4]
+cuervo(enojo): Quítate. Lo tengo cerca.
+tigre(serio): Lo sé. Está a tres metros de ti.
+[camara cara cuervo]
+[tiembla]
+tigre(serio): No te muevas. Se alimenta del enojo. Lleva un rato cenando.
+cuervo(grita): ¡Suéltame!
+tigre: He visto a muchos correr hacia lo que los iba a matar. Tú no. Hoy te cansas conmigo.
+--- tigre arrozal luz:noche resiste
+[lugar arrozal amanecer petalos]
+[pon cuervo -0.8 herido]
+[pon tigre 0.9]
+tigre: Se fue. Cuando uno está cansado no sabe tan bien.
+cuervo: Era él. El que quemó el campamento.
+tigre: Tenía tu cara.
+cuervo: Lo sé.
+tigre: Una sombra copia lo último que uno sintió. ¿Qué sentiste tú esa noche?
+[camara cara cuervo]
+cuervo: ...Ganas de ganar la cena.
+[silencio]
+tigre(calma): Yo sentí alivio de que no fuera a mí. En la guerra. También me lo guardé mucho tiempo.
+> No le dijo que no era un crimen. Le sirvió arroz y se sentó de espaldas a él, cuidando el camino.
+
+=== El peso de los nombres | Palestra de Olimpia
+[motivo "El camino al torneo cruza la palestra y el oso no se mueve. Kure no sabe pedir permiso." "Adán sabe lo que es cargar muertos. No va a dejar que este niño se ahogue con los suyos."]
+[lugar palestra dia polvo]
+[musica palestra]
+[pon oso 1.1]
+[entra cuervo -1.5]
+oso(calma): Pequeño. Cargas mucho.
+cuervo(harto): No traigo nada.
+oso: Cinco. Quizá seis. Los llevas en los hombros. Yo cargo troncos. Sé ver.
+cuervo: Muévete. Voy al torneo.
+oso: Con ese peso te caes en la orilla.
+[camara dos]
+oso: Bájalos un rato. Yo te los cuido. Luego los vuelves a cargar mejor.
+cuervo: ¿Y cómo se bajan?
+oso(rie): Peleando sin ellos.
+--- oso palestra gigante
+[lugar palestra atardecer polvo]
+[pon cuervo -0.8]
+[pon oso 1 herido]
+oso: Bien. Ahora súbelos. ¿Pesan?
+cuervo(harto): Igual.
+oso(duda): ¿Pero?
+cuervo: Pero ya no me doblan.
+oso: Eso es una espalda.
+[objeto corona "Una rama de olivo."]
+oso: Llévale esto al más chico. ¿Cuántos años tenía?
+cuervo: Nueve. Se llamaba Mali.
+oso(amor): Buen nombre. Pesa bonito.
+
+=== El que llegó tarde | La estepa, de noche
+[motivo "Solo uno puede entrar por su reflejo. Kure lleva diez años esperando turno." "Tatti corrió una vez y no se lo ha contado a nadie. Si alguien va a entrar primero, es ella."]
+[lugar bosque noche]
+[musica estepa]
+[pon caballo 1.2]
+[entra cuervo -1.4]
+caballo(serio): Alto. No sigas. En este bosque la gente entra y sale su reflejo.
+cuervo: Por eso vine.
+caballo: O sea, yo también vine a lo mismo. Y vi salir a mi hermana. Me saludó con la mano equivocada.
+cuervo: ¿Y qué hiciste?
+[camara cara caballo]
+caballo(orgullo): Correr. Divino, por cierto.
+[silencio]
+caballo(pena): ...No se lo digas a nadie.
+cuervo: Yo también corrí.
+[camara dos]
+caballo(serio): Entonces entro yo primero. Y es una orden.
+cuervo: No recibo órdenes. Decidámoslo.
+--- caballo bosque furia
+[lugar bosque noche]
+[pon cuervo -0.8 herido]
+[pon caballo 0.9 herido]
+caballo(harto): Okey, ve tú. Yo cuido la entrada. Porque quiero, no porque ganaste.
+cuervo: ¿Y si sale mi reflejo?
+caballo(picaro): Le pregunto algo que solo tú sepas.
+cuervo: ¿Qué?
+caballo(picaro): ¿De qué era la cena?
+[camara cara cuervo]
+cuervo(pena): ...Arroz con huevo.
+caballo(duda): ¿El huevo estrellado o revuelto?
+cuervo(harto): Estrellado. Contra la pared. Cocinaba Pichai.
+[gag redoble]
+caballo: Suerte, Kure.
+
+=== Cenizas | El claro del bosque
+[motivo "La sombra dice que el incendio fue culpa de lo que él deseó esa noche. Y Kure tiene miedo de que sea cierto." "Es el coraje de un niño de once años que perdió la cena. No sabe hacer otra cosa que cobrar."]
+[lugar bosque tinta brasas]
+[musica acabalo]
+[pon cuervo -1.3]
+[pon eco=cuervo 1.3 sombra "El que quemó"]
+eco: Volviste por tu cena.
+cuervo: Tú prendiste el fuego.
+eco: Yo soy lo que sentiste. «Que pierdan todos. Que quede yo.» ¿Te acuerdas?
+[camara cara cuervo]
+> Se acordaba. Tenía once años y mucha hambre.
+cuervo: Me acuerdo.
+eco: Entonces es tu culpa.
+cuervo: Lo sentí un segundo. Tú lo llevas sintiendo diez años.
+[aura cuervo]
+[camara dos]
+cuervo: Kla. Sorn. Nok. Pichai. Mali. Hoy no vengo solo.
+--- cuervo~ bosque luz:tinta
+[lugar bosque amanecer]
+[musica bangkok]
+[pon cuervo -0.4 herido]
+[camara cerca cuervo]
+[objeto cinta "Debajo de la tinta había cinco cintas. Intactas."]
+> No se habían quemado. La sombra se las había bebido, y ahora las soltaba una por una.
+cuervo: ...
+[quita]
+cuervo: Falta uno.
+> Al fondo del mar, alguien seguía guardando.
+
+=== Simetría | La casa de la marea
+[motivo "Aquí está el último nombre de la lista. La tinta de este hombre se bebió a su familia." "Maestro Andre no sabía a quién le costó su biblioteca. Hoy se lo vienen a decir a la cara."]
+[lugar barco noche lluvia]
+[musica tension]
+[pon cuervo -0.8]
+[pon tigre 1]
+tigre(serio): Una pregunta, muchacho. Si el Pergamino te devuelve los nombres, ¿qué te va a cobrar?
+cuervo(serio): Lo que sea.
+[camara cara tigre]
+tigre: Así hablan los que no regresan.
+[camara cara cuervo]
+cuervo: ¿Tú de qué lado estás?
+tigre: Del que tenga la luz prendida.
+[camara dos]
+> Sellaron el trato sin darse la mano. Los dos sabían que uno de ellos iba a romperlo.
+[titulo "Alianza: la pluma y la lámpara"]
+[negro]
+[viaja cuervo pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.4]
+[entra cuervo -1.4]
+pulpo: Ocho miembros contra ocho brazos. Qué simetría tan triste.
+cuervo(orgullo): Mis codos no abrazan, viejo. Cortan.
+pulpo: Tu clan cayó porque solo sabía golpear.
+cuervo: Mi clan cayó por su tinta.
+[camara cara pulpo]
+[silencio]
+pulpo: ¿Cinco peleadores? ¿Hace diez años? ...Esa noche escribí el muay thai. No supe que alguien lo estaba usando.
+cuervo: Lo estábamos usando para vivir.
+[musica tatami]
+[camara dos]
+pulpo: No voy a pedirte perdón de pie.
+cuervo(grita): ¡Entonces lo tumbo!
+--- pulpo tatami +1
+[lugar tatami amanecer lluvia]
+[pon cuervo -0.7 herido]
+[pon pulpo 1 herido]
+pulpo: Perdón.
+> Lo dijo con la espalda en el suelo. En esa casa, era la única forma de decirlo en serio.
+[objeto hoja "Al Pergamino le quedaba una hoja en blanco."]
+cuervo: Présteme la tinta.
+pulpo: Lo que escribas ahí, amanece cierto. ¿Qué vas a pedir? ¿Un ejército?
+cuervo: Cinco nombres.
+[escribe cuervo "Kla. Sorn. Nok. Pichai. Mali"]
+
+=== FIN I | La cena que no se acaba
+[mundo cuervo "La cena que no se acaba"]
+[lugar bangkok cena ninguno]
+[musica recuerdo]
+[pon kla=cuervo -2 tono:150 "Kla"]
+[pon mali=cuervo 0.2 chico tono:-60 "Mali"]
+[pon pichai=cuervo 1.2 tono:200 "Pichai"]
+[camara lejos]
+> No había cenizas. Había un foco amarillo, una olla grande y cinco voces peleándose por la cena.
+[entra cuervo 2.7]
+[camara cara cuervo]
+cuervo(llora): Kla.
+[camara cara kla]
+kla(duda): ¿Te conozco, amigo?
+[silencio]
+> Había escrito cinco nombres. El suyo no cupo.
+mali(alegre): ¿Tienes hambre? Pásale. Pero el que no peleó, lava.
+cuervo(amor): Yo lavo.
+[negro]
+[lugar bangkok cena ninguno]
+[musica tristeza]
+[pon cuervo 0]
+[camara cerca cuervo]
+> Lavó los platos esa noche. Y la siguiente. Sacó la libreta y, por primera vez, no tuvo a quién apuntar.
+[objeto libreta "Una libreta con todas las hojas en blanco."]
+> Pasaron veinte años. Se le cayeron las plumas de las manos con tanto jabón. Mali seguía teniendo nueve.
+[quita]
+@Mali(alegre): Don, ¿usted no tiene familia?
+[camara cara cuervo]
+[silencio]
+cuervo(amor): Sí. Son bien ruidosos.
+@Mali(duda): ¿Y por qué no está con ellos?
+cuervo(triste): Sí estoy.
+[camara lejos]
+> Cada noche se queda en la puerta, bajo la lluvia, oyéndolos reír. Nadie de adentro sabe cómo se llama el que lava.
+[titulo "Final I: El deseo"]
+
+=== FIN II | Las cintas vuelven al cielo
+[mundo cuervo "La cena que no se acaba"]
+[lugar bangkok cena ninguno]
+[musica recuerdo]
+[pon kla=cuervo -2 tono:150 "Kla"]
+[pon sorn=cuervo -0.9 tono:60 "Sorn"]
+[pon mali=cuervo 0.2 chico tono:-60 "Mali"]
+[pon pichai=cuervo 1.2 tono:200 "Pichai"]
+[pon nok=cuervo -0.35 atras tono:100 "Nok"]
+[camara lejos]
+> No había cenizas. Había un foco amarillo, una olla grande y cinco voces peleándose por la cena.
+kla(alegre): ¡Codo arriba, Mali! ¡Más!
+mali(alegre): ¡Si no me duele a mí, no le duele a nadie!
+[entra cuervo 2.7]
+[camara cara cuervo]
+[silencio]
+cuervo(llora): Kla.
+[camara cara kla]
+kla(duda): ¿Te conozco, amigo?
+[camara dos]
+> Había escrito cinco nombres. El suyo no cupo.
+mali(alegre): ¿Tienes hambre? Pásale. Pero el que no peleó, lava.
+cuervo(amor): Yo lavo.
+[negro]
+[lugar bangkok cena ninguno]
+[musica tristeza]
+[pon cuervo -0.7]
+[pon mali=cuervo 0.8 chico tono:-60 "Mali"]
+> Lavó los platos esa noche. Y la siguiente. Y todas las de un año. Nadie se quemaba, nadie se iba, y Mali seguía teniendo nueve.
+cuervo: Mali. ¿Qué quieres ser cuando crezcas?
+[camara cara mali]
+[silencio]
+mali(duda): ¿Qué es «cuando crezcas»?
+[camara cara cuervo]
+cuervo(triste): ...Algo que no puedo darte aquí.
+[silencio]
+> Secó el último plato y lo puso en su lugar. Luego borró la hoja con su propia cinta, un nombre a la vez.
+cuervo(amor): Kla. Sorn. Nok. Pichai. Mali. Gracias por la cena.
+[destello]
+[negro]
+[lugar bangkok amanecer]
+[musica victoria]
+[pon cuervo 0]
+> Esa mañana dejó de llover en Bangkok. Los viejos no se acordaban de cuándo había empezado.
+[entra perro -1.8]
+[entra ajolote 1.8]
+perro(alegre): ¿Es aquí donde se pelea por la cena?
+ajolote: ¡Y con lleno total!
+[objeto cinta "Cada ring de Bangkok tiene ahora una cinta roja."]
+cuervo(orgullo): El que pierde lava.
+[quita]
+perro(rie): ¿Y si perdemos todos?
+[camara cara cuervo]
+cuervo(rie): Entonces lavamos todos.
+ajolote(sorpresa): ¡Se rio! ¡Alguien anote la fecha!
+[gag fanfarria]
+cuervo(enojo): No me reí.
+[gag redoble]
+[camara lejos]
+> En el poste más alto cuelgan cinco cintas. Por dentro llevan un nombre. Por fuera, el viento.
+> A la hora en que se va el sol, todos los cuervos de la ciudad vuelven a ese poste. Él también.
+[titulo "Kure: fin"]
+[negro]
+[lugar bangkok noche lluvia]
+[musica tension]
+[pon ajolote -0.8]
+[pon perro 0.8]
+perro(duda): Oye, ¿tú dejaste un plato servido allá afuera?
+ajolote(duda): Yo no.
+[camara lejos]
+[silencio]
+> Estaba vacío y muy bien lavado. Alrededor había huellas de tinta, chiquitas, que no se iban a ninguna parte.
+[titulo "La marea recuerda"]
+
+=== FIN III | El primer nombre de la lista
+[lugar tatami amanecer lluvia]
+[musica tatami]
+[pon cuervo -0.7 herido]
+[pon pulpo 1 herido]
+[camara dos]
+> Tenía el pincel en una mano y la libreta en la otra. Los dos servían para lo mismo: para no soltar.
+pulpo: ¿Me permites verla?
+cuervo(duda): Nadie la ha visto.
+pulpo(calma): Diez años cobrando. Y el primer nombre sigue ahí. ¿Quién es?
+[camara cara cuervo]
+[silencio]
+cuervo(triste): Yo.
+[musica tristeza]
+[camara cara pulpo]
+pulpo(serio): Hay algo que no te dije. La tinta ve lo que se bebe. Yo vi esa noche completa.
+cuervo(miedo): No.
+pulpo: Los cinco salieron, Kure. Todos. Salieron a la calle, tosiendo.
+[silencio]
+[camara cara cuervo]
+cuervo(sorpresa): ...¿Qué?
+pulpo: Los contaron. Y faltaba uno.
+[lugar bangkok tinta brasas]
+[musica tristeza]
+[pon kla=cuervo -0.9 tono:150 herido "Kla"]
+[pon mali=cuervo 0.5 chico tono:-60 "Mali"]
+[camara dos]
+mali(grita): ¡Falta mi hermano! ¡Está adentro! ¡Está lavando!
+kla(grita): ¡Todos! ¡Conmigo! ¡Nadie cena sin el niño!
+[corre kla 2.8]
+[negro]
+[silencio]
+> En una familia donde nadie decía «te quiero», cinco personas volvieron a entrar a una casa en llamas porque creían que él estaba lavando los platos.
+[lugar tatami amanecer lluvia]
+[pon cuervo 0 herido]
+[camara suelo]
+cuervo(llora): Yo estaba en la esquina.
+@Maestro Andre(calma): Estabas llorando en la esquina. Tenías once años. Es donde se llora.
+[camara cara cuervo]
+> Lloró de pie. Kla lo hubiera regañado. Pichai le habría pasado el arroz.
+[negro]
+[lugar bangkok noche]
+[musica esperanza]
+[pon cuervo -0.4]
+[camara cerca cuervo]
+[objeto lista "Un nombre hasta arriba. Una raya. Esta vez, derechita."]
+> Lo tachó. Luego volteó la libreta y empezó por atrás.
+cuervo(calma): «Lo que debo yo. Uno: a Zac, dos platos».
+[quita]
+[entra perro 1.4]
+[camara dos]
+perro(sorpresa): ¡Eran tres!
+cuervo(harto): Eran dos.
+perro(rie): ¿Y eso del otro lado, para quién es?
+[camara cara cuervo]
+[silencio]
+cuervo(amor): Mali me preguntó una vez dónde apuntaba lo que debo. Le tenía que contestar.
+[negro]
+[lugar bangkok cena]
+[musica victoria]
+[pon cuervo -0.5]
+[pon perro 1]
+[pon chico=perro 2 chico tono:40 "Un niño de la calle"]
+[camara lejos]
+> Reabrió el campamento en la misma esquina. Se entrena duro. Se grita mucho. Hay una sola regla nueva, escrita en el poste.
+chico(miedo): Perdí. ¿Entonces no ceno?
+[camara cara cuervo]
+cuervo(serio): Aquí se cena aunque pierdas.
+[silencio]
+cuervo(amor): Y si un día sales a llorar a la esquina, avisa. Para no contarte de menos.
+[camara lejos]
+[sonido desbloquea]
+[lamina cuervo verdad]
+> Cada noche, antes de servir, cuenta a los que están en la mesa. Los cuenta dos veces. Siempre están todos. Siempre pone cinco platos más.
+[titulo "Final III: La verdad"]
+[negro]
+[lugar pantano noche petalos]
+[musica recuerdo]
+[camara lejos]
+> Lejos de ahí, río abajo, una muchacha de diecinueve años lava los platos sin que nadie se lo pida. No sabe por qué. Trae una cinta roja en la muñeca.
+[titulo "Kure: fin"]

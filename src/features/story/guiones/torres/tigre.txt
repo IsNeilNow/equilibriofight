@@ -1,0 +1,105 @@
+=== 5 | La guardia de la noche | tope:perro | ¿Quién vigila mientras duermes?
+[lugar arrozal noche petalos]
+[musica arrozal]
+[pon tigre 0]
+[camara cerca tigre]
+> Se durmió sentado, como siempre. En el sueño también estaba de guardia.
+@Radio(calma): Harimau Uno, puede retirarse. Ya lo relevaron.
+tigre(serio): ¿Quién?
+@Radio: No dice.
+tigre: Entonces no me muevo.
+[silencio]
+> Subió cinco pisos a ver quién era el relevo. No iba a dejar el puesto a cualquiera.
+--- cima
+[lugar gimnasio noche]
+[pon tigre -1.2]
+[pon perro 1.2]
+[camara dos]
+perro(orgullo): ¡Presente, mi sargento! ¡Me toca de tres a seis!
+tigre(serio): Estás bostezando.
+perro(pena): Poquito.
+tigre: ¿Sabes qué se hace si oyes algo?
+perro(grita): ¡LADRAR!
+[silencio]
+[camara cara tigre]
+tigre(sorpresa): ...Correcto.
+--- final
+[lugar arrozal amanecer petalos]
+[musica esperanza]
+[pon tigre 0]
+[camara cara tigre]
+> Despertó con el sol en la cara. Se había resbalado de la silla. Estaba acostado.
+> Revisó el perímetro. No había pasado nada. Había dormido seis horas y no había pasado nada.
+tigre(duda): Hay que repetir la prueba.
+=== 9 | La calle de los tigres | tope:panda | ¿De qué lado de la calle caminas?
+[lugar calle dia]
+[musica tension]
+[pon tigre 0]
+[camara lejos]
+> En esta ciudad todos eran tigres. El panadero. La maestra. El señor de los globos. Y no había banqueta de enfrente.
+@El panadero tigre(alegre): ¡Buenos días, paisano!
+[signo tigre alerta]
+[camara cara tigre]
+> Buscó una salida. Todas las salidas las estaba deteniendo, muy amable, un tigre.
+@La maestra tigre(calma): Pase, pase. ¿De qué parte es usted?
+tigre(miedo): ...De ninguna.
+--- cima
+[lugar templo atardecer petalos]
+[pon tigre -1.2]
+[pon panda 1.2]
+[camara dos]
+panda(calma): ¿Qué te hicieron, muchacho?
+tigre(serio): Nada. Dieron los buenos días.
+panda: ¿Y eso te asustó?
+[silencio]
+[camara cara tigre]
+tigre(triste): Se ríen igual que ellos, maestro.
+--- final
+[lugar calle amanecer]
+[musica recuerdo]
+[pon tigre 0]
+[camara lejos]
+> Al otro día bajó al mercado. Venía un tigre en sentido contrario. Joven. Cargando sandías.
+> Ryder se fue acercando a la orilla. Puso un pie en la calle. Se detuvo.
+@El de las sandías(alegre): Buenos días.
+[silencio]
+[camara cara tigre]
+tigre(calma): ...Buenos días.
+> Le temblaron las manos hasta la hora de la comida. Lo reportó como victoria.
+=== 11 | El último pase de lista | tope:cuervo | ¿Cuándo se acaba una guerra?
+[lugar bosque niebla lluvia]
+[musica tension]
+[pon tigre 0]
+[camara lejos]
+> Esta torre era un monte. En cada piso, un papel clavado en un árbol. Todos decían lo mismo: «La guerra terminó».
+tigre(serio): Propaganda enemiga.
+> En el sexto piso el papel ya estaba amarillo. En el noveno, tenía fecha. Era de hacía doce años.
+[camara cara tigre]
+[silencio]
+tigre(duda): ...Nadie me avisó.
+@Radio: Te avisamos todos los días.
+--- cima
+[lugar bosque tinta lluvia]
+[musica acabalo]
+[pon tigre -1.2]
+[pon eco=tigre 1.2 sombra "El soldado"]
+[camara dos]
+eco: Si se acaba, ¿para qué se murieron?
+[silencio]
+[camara cara tigre]
+tigre(triste): No sé.
+eco(enojo): ¡Necesito que sepas!
+tigre(serio): Yo también. Llevamos doce años haciendo guardia para no tener que preguntarlo.
+--- final
+[lugar bosque amanecer]
+[musica esperanza]
+[pon tigre 0]
+[camara lejos]
+> Al amanecer se quitó la correa de la radio. La colgó en una rama. Le dejó pila, por si alguien más no se había enterado.
+[camara cara tigre]
+tigre(serio): Compañía. Rompan filas.
+[silencio]
+[sonido desbloquea]
+> Despertó. Afuera tronó un cuete. Contó uno. Contó dos. No contó más.
+@La abuela: Es la fiesta del pueblo, hijo.
+tigre(calma): Ya oí. ¿Hay sopa?

@@ -1,0 +1,99 @@
+=== 5 | El cobrador de lluvia | tope:gato | ¿Cuánto cuesta un perdón?
+[lugar bangkok noche lluvia]
+[musica bangkok]
+[pon cuervo 0]
+[camara cara cuervo]
+> Soñó que era de día y que todos le pagaban. El que lo empujó. El que se rio. El que nunca devolvió la olla.
+@Un deudor(pena): Aquí está. Con intereses.
+cuervo(serio): Bien. El que sigue.
+> Se acabó la fila. Se acabó la lista. Se quedó parado con las manos llenas y no supo en qué gastarlo.
+cuervo(duda): ¿Y ahora?
+--- cima
+[lugar dojang noche nieve]
+[pon cuervo -1.2]
+[pon gato 1.2]
+[camara dos]
+gato(picaro): ¿Ya eres rico?
+cuervo(harto): Tengo todo lo que me debían.
+gato: ¿Y cuánto pesa?
+[silencio]
+cuervo(triste): Lo mismo.
+gato: Entonces no era eso.
+--- final
+[lugar bangkok amanecer lluvia]
+[musica recuerdo]
+[pon cuervo 0]
+[camara cerca cuervo]
+> Despertó con los puños cerrados. Los abrió. No traía nada.
+> En la puerta alguien había dejado la olla. Lavada. Sin nota.
+cuervo(sorpresa): ...Yo ya no me acordaba de esta.
+> Era mentira. Pero le gustó decirlo.
+=== 9 | La mesa larga | tope:perro | ¿Quién se sienta en el lugar vacío?
+[lugar bangkok cena]
+[musica recuerdo]
+[pon cuervo 0]
+[camara lejos]
+> Soñó con una mesa de nueve pisos de largo. Había que caminarla por encima, con cuidado de no pisar los platos.
+@Un abuelo cuervo(serio): Espalda derecha. Aquí se sienta el que se lo gana.
+@Una tía cuervo(serio): Aquí no se llora.
+@Un abuelo cuervo: Aquí no se pide dos veces.
+[camara cara cuervo]
+cuervo(duda): ¿Y qué sí se puede?
+[silencio]
+> En toda la mesa, nadie supo contestarle.
+--- cima
+[lugar gimnasio noche chispas]
+[pon cuervo -1.2]
+[pon perro 1.2]
+[camara dos]
+perro(alegre): ¡Pajarito! ¡Pásame la sal!
+cuervo(enojo): ¡Quítate! ¡Ese lugar se gana!
+perro(duda): ¿Peleando?
+cuervo: Peleando.
+perro(rie): ¡Uy, haberlo dicho! ¡Yo creía que se ganaba comiendo!
+--- final
+[lugar bangkok amanecer]
+[musica bangkok]
+[pon cuervo 0]
+[camara cara cuervo]
+> Despertó con hambre. Puso la mesa: uno, dos, tres... Puso de más, como siempre.
+@Una niña de la calle(pena): ¿Ese está ocupado?
+[silencio]
+cuervo(serio): No. Te estaba esperando.
+> No era cierto. Pero hay cosas que se vuelven ciertas cuando uno ya las dijo.
+=== 11 | La torre de los nombres | tope:tigre | ¿Qué queda cuando ya no estás enojado?
+[lugar bangkok tinta lluvia]
+[musica tension]
+[pon cuervo 0]
+[camara bajo cuervo]
+> Cada piso llevaba escrito el nombre de alguien que le había hecho algo. Era una torre altísima.
+cuervo(orgullo): La hice yo.
+@Voz de la torre: Se nota. Está muy bien construida. ¿Y dónde vives tú?
+[camara cara cuervo]
+cuervo(duda): ...Abajo. En la entrada.
+@Voz de la torre: ¿Diez años en la entrada?
+[silencio]
+--- cima
+[lugar bosque tinta brasas]
+[musica acabalo]
+[pon cuervo -1.2]
+[pon eco=cuervo 1.2 sombra "El coraje"]
+[camara dos]
+eco: Sin mí no te hubieras levantado de la cama.
+[camara cara cuervo]
+cuervo: Es cierto.
+[silencio]
+cuervo(amor): Gracias. De veras. Ya me puedo levantar solo.
+eco(miedo): ¿Y yo qué hago?
+cuervo(calma): Descansa.
+--- final
+[lugar bangkok amanecer]
+[musica esperanza]
+[pon cuervo 0]
+[camara lejos]
+> La torre no se cayó. Le puso ventanas. Ahora ahí anidan cuervos de todo el barrio, que hacen un escándalo tremendo.
+[camara cara cuervo]
+> Despertó de buenas. Se asustó tantito.
+cuervo(duda): ¿Y esto qué es?
+[sonido desbloquea]
+> No lo apuntó. Quería ver si se acordaba solo.

@@ -1,0 +1,434 @@
+# Lo que se dicen antes de pelear. Una línea vacía separa un intercambio de otro.
+== gato cuervo
+cuervo: ¿Sigues repitiendo sus nombres?
+gato: Todas las noches. En orden.
+
+gato: ¿Hoy también vengo en la libreta?
+cuervo: Me debes un par de lentes.
+gato: Se te cayeron a ti.
+== gato panda
+panda: Llegas a tiempo. El té está a punto de enfriarse.
+gato: ¿Y si primero peleamos?
+panda: Entonces sí se enfría.
+
+gato: Maestro, no me la ponga fácil.
+panda: Eso sería una falta de respeto.
+== gato caballo
+caballo: O sea, ¿otra vez con esos lentes?
+gato: Con ellos te vi venir la última vez.
+
+gato: Avisas con el hombro derecho.
+caballo: Ya sé. Es para que admires.
+== gato perro
+perro: ¡Flaca! Hoy sí subo la izquierda.
+gato: Eso dijiste ayer.
+perro: Ayer aposté que no.
+
+gato: ¿Cenaste?
+perro: No.
+gato: Entonces rapidito.
+== gato oso
+oso: Eres muy chiquita. Me da miedo romperte.
+gato: A mí me decían lo mismo.
+oso: ¿Quiénes?
+gato: Los que ya no me dicen nada.
+
+gato: ¿Un abrazo antes?
+oso: Mejor después. Vas a estar cansada.
+== gato mono
+mono: ¡Ojo rayado! ¿Trajiste libro a la pelea?
+gato: Para cuando termine contigo.
+
+gato: Tu sombra. ¿Es la tuya?
+mono: Ya la revisé, chula. Paga renta.
+== gato tigre
+tigre: No te oí llegar.
+gato: Yo tampoco a ti. Vamos empatados.
+
+gato: ¿Terminaste el libro que te presté?
+tigre: Gritan mucho.
+gato: Por eso te lo di.
+== gato ajolote
+ajolote: ¡Quítate los zapatos, que ahora vienes a MI casa!
+gato: Tu casa está mojada.
+
+gato: ¿Hoy sí te quitas la máscara?
+ajolote: ¿Y tú los lentes, chula?
+== gato rana
+rana: Traes hambre. Se te nota en la guardia.
+gato: Se me fue el tiempo leyendo.
+rana: Eso no se hace.
+
+gato: ¿Empujas para abrir o para castigarte?
+rana: Hoy, para desayunar a tiempo.
+== gato pulpo
+pulpo: Interesante. Limpias los lentes cuando tienes miedo.
+gato: Y usted pregunta cuando lo tiene.
+
+gato: ¿A qué distancia está, Maestro?
+pulpo: Dímelo tú.
+gato: A un paso.
+== cuervo panda
+panda: Traes la mano cerrada, muchacho.
+cuervo: Así la necesito.
+
+cuervo: Usted nunca me ha hecho nada.
+panda: ¿Y eso te incomoda?
+cuervo: No sé dónde apuntarlo.
+== cuervo caballo
+caballo: ¿Siempre te vistes de funeral?
+cuervo: Tengo motivos.
+
+cuervo: Corriste.
+caballo: Tú también. Y yo me vi mejor.
+== cuervo perro
+perro: ¡Pajarito! ¿Hay arroz?
+cuervo: Si ganas.
+perro: ¿Y si pierdo?
+cuervo: También. Pero lavas.
+
+cuervo: Me debes dos platos.
+perro: ¡Eran tres! Digo... eran cero.
+== cuervo oso
+cuervo: Sigues en mi libreta, Abrazo.
+oso: Qué bueno. Quiere decir que no se te olvida.
+
+oso: Pesas menos que la última vez.
+cuervo: Bajé algunos nombres.
+== cuervo mono
+mono: ¡Una sonrisita! ¡Chiquita!
+cuervo: No.
+mono: ¡Ahí está! ¡Yo la vi!
+
+cuervo: Falta un reloj en mi casa.
+mono: Qué raro. Son las ocho y cuarto.
+== cuervo tigre
+tigre: ¿Sigo en tu lista?
+cuervo: Hasta arriba. Siéntate.
+
+cuervo: ¿Ya duermes acostado?
+tigre: De lado. Vamos mejorando.
+== cuervo ajolote
+ajolote: ¡Con ustedes, el rudo más rudo de la función!
+cuervo: No firmé nada.
+
+cuervo: Hoy no vengo a oírte.
+ajolote: Entonces pégame, mi pájaro. Es lo mismo.
+== cuervo rana
+rana: ¿Ya comiste?
+cuervo: ¿Todos en tu pueblo saludan así?
+rana: Los que valen la pena.
+
+cuervo: Quítate del camino.
+rana: Mídelo tú. Yo soy el camino.
+== cuervo pulpo
+pulpo: Kla. Sorn. Nok. Pichai. Mali.
+cuervo: Bien. Ahora defiéndase.
+
+pulpo: ¿Qué harías si un día se te acaba la lista?
+cuervo: Hoy no es ese día, viejo.
+== panda caballo
+caballo: ¿Y hoy qué calificación me pone?
+panda: Hoy no traje lápiz.
+
+panda: Más despacio, muchacha.
+caballo: Maestro, eso NO está en mi vocabulario.
+== panda perro
+perro: ¡Buenas! ¿Está abierto?
+panda: Para ti, siempre.
+perro: Entonces pégueme sin pena.
+
+panda: ¿Ya encontraste tu filosofía?
+perro: Sí. La dejé en el otro pantalón.
+== panda oso
+oso: Primo.
+panda: Primo.
+oso: ¿Empujamos?
+
+oso: Te traje una taza nueva.
+panda: Qué detalle. ¿Qué le pasó a la otra?
+oso: Se llamaba Ming.
+== panda mono
+mono: ¡Abuelo Pam Pam! ¿Hoy sí llega al tercero?
+panda: Pórtate bien y no lo averiguas.
+
+panda: ¿Entrenaste esta semana?
+mono: Pensé en hacerlo. Fue agotador.
+== panda tigre
+panda: ¿Dormiste, muchacho?
+tigre: Tres horas, maestro. Seguidas.
+panda: Eso merece un té.
+
+tigre: Con su permiso, maestro.
+panda: Permiso concedido, sargento.
+== panda ajolote
+ajolote: ¡Haga la risa de villano, don Pam Pam!
+panda: Jo. Jo. Jo.
+ajolote: Ya ni modo.
+
+panda: Buenas noches a todos.
+ajolote: ¡No sea tan educado, que se me va el público!
+== panda rana
+rana: Buen provecho, maestro.
+panda: Todavía no comemos.
+rana: Es que ya me anticipé.
+
+panda: No quisiera moverlo de su sitio.
+rana: No se preocupe. No va a pasar.
+== panda pulpo
+panda: Treinta años de cartas, viejo.
+pulpo: Las contesté todas.
+panda: Pero no las mandó.
+
+pulpo: Le falta azúcar a tu guardia.
+panda: Y a usted le sobra a su té.
+== caballo perro
+perro: Le aposté a un caballo como tú.
+caballo: ¿Y ganaste?
+perro: Se paró a saludar.
+
+caballo: Endereza la espalda. Es una orden.
+perro: Uy, flaca, ni mi casero me habla así.
+== caballo oso
+oso: Tengo tu medalla. La barnicé.
+caballo: ¿Barnizaste oro?
+oso: Quedó bonita.
+
+caballo: No me vayas a despeinar.
+oso: No prometo cosas que no puedo cumplir.
+== caballo mono
+mono: ¡Señorita de vitrina! ¿Hoy sí te sales de la línea?
+caballo: La línea está donde yo diga.
+
+caballo: Ese collar es mío.
+mono: Qué coincidencia. También era mío cuando lo encontré en tu cuello.
+== caballo tigre
+caballo: Límpiate las botas, sargento.
+tigre: Vienen limpias, comandante.
+caballo: ...Comandante. Me gusta.
+
+tigre: Miraste atrás antes de entrar.
+caballo: Obvio. Alguien me dijo que lo hiciera.
+== caballo ajolote
+caballo: Tanta lentejuela, por favor.
+ajolote: ¡Lo dice la de los listones, mi reina!
+
+ajolote: ¡Que griten, colega!
+caballo: Por fin alguien entiende las prioridades.
+== caballo rana
+caballo: Muévete, que tapas la luz.
+rana: Para eso salgo. Para taparla o para darla.
+
+rana: ¿Hoy sí volteaste?
+caballo: Dos veces. No te emociones.
+== caballo pulpo
+pulpo: ¿Para quién te arreglaste hoy?
+caballo: Para mí. ...¿Está bien esa respuesta?
+pulpo: Excelente.
+
+caballo: Me sé su página cuarenta.
+pulpo: Yo ya la arranqué.
+== perro oso
+oso: ¿Abrazo?
+perro: ¡Atrás, grandote! ¡Es martes! ¡Te toca los jueves!
+
+perro: Te apuesto una torta a que no me agarras.
+oso: Tengo hambre. Acepto.
+== perro mono
+mono: ¿Doble o nada, perrito?
+perro: Ya voy perdiendo ocho dobles.
+
+perro: ¿Ese no es mi reloj?
+mono: Imposible. Este sí funciona.
+== perro tigre
+perro: ¡No te oí llegar otra vez! ¿Y el cascabel?
+tigre: Lo traigo. Hoy no quería avisar.
+
+tigre: ¿Cuántos están durmiendo arriba?
+perro: Veinte.
+tigre: Entonces peleamos bajito.
+== perro ajolote
+ajolote: ¡Campeón! ¡Te conseguí la oportunidad de tu vida!
+perro: Si son licuadoras, te pego.
+
+perro: Izquierda, derecha, izquierda.
+ajolote: Ya me la sé. ¡Y me la sigues dando!
+== perro rana
+rana: ¿Quién es el casero?
+perro: ¿Para qué?
+rana: Para nada. Para empujarlo.
+
+perro: Yo invito la cena si pierdo.
+rana: Voy a necesitar que traigas a tu familia.
+== perro pulpo
+pulpo: ¿Por qué apuestas lo que no tienes?
+perro: Porque lo que tengo ya lo aposté.
+
+perro: No me pregunte cosas, Maestro.
+pulpo: ¿Por qué te molesta que te pregunten?
+perro: ¿Ve? ¡Ya empezó!
+== oso mono
+oso: Cuida tus manos. Yo cuido mis cosas.
+mono: ¿Yo? Grandote, me ofendes. ¿Esta foto es tuya?
+
+mono: ¡Agárrame si puedes!
+oso: La vez pasada pude.
+mono: Por eso lo digo de más lejos.
+== oso tigre
+tigre: ¿Ya mandaste la carta?
+oso: Ya compré el lápiz.
+
+oso: ¿Extrañas tu casa?
+tigre: Ya regresé. Te toca a ti.
+== oso ajolote
+oso: Señora máscara. Estoy en la fila nueve.
+ajolote: ¡Compadre, hoy estás arriba del ring!
+
+ajolote: ¡Suavecito, compadre!
+oso: Estoy practicando.
+ajolote: ...¿Desde cuándo?
+== oso rana
+rana: ¿Otra vez vienes a empujarme?
+oso: Eres lo único que no se rompe.
+
+oso: Traje mi plato.
+rana: Me caes muy bien.
+== oso pulpo
+pulpo: ¿A qué lugar estás tratando de no llegar?
+oso: Hoy, al suelo.
+
+oso: Ocho brazos y ninguno abrazando.
+pulpo: Estoy en terapia, Adán. Despacio.
+== mono tigre
+tigre: Estás haciendo ruido otra vez.
+mono: ¡Es mi personalidad, sargento!
+
+mono: ¿Tú nunca te diviertes?
+tigre: Una vez. En marzo.
+== mono ajolote
+mono: ¡COMADRE!
+ajolote: ¡COMPADRE!
+mono: ¿La penúltima?
+
+ajolote: Tu abuelo te hubiera regañado.
+mono: Ya sé. Por eso lo hago, comadre.
+== mono rana
+mono: ¡Señor panza! ¿Bailamos?
+rana: Es músculo.
+
+rana: Tienes todo el talento y ninguna gana.
+mono: Y aun así llegué a la final, qué injusto.
+== mono pulpo
+pulpo: ¿Qué tapas con tanta música?
+mono: El silencio, Mestre. ¿Qué, no lo oye?
+
+mono: Un, dos...
+pulpo: ¡Tres!
+mono: Tarde, Mestre. Pero con ganas.
+== tigre ajolote
+ajolote: ¡Mi sargento Susurros! ¡Un grito para la afición!
+tigre: Buenas noches.
+ajolote: ¡Bravo! ¡Mejoró muchísimo!
+
+tigre: ¿Te duele hoy?
+ajolote: Un montón. Gracias por preguntar.
+== tigre rana
+rana: Tu río ya llegó, soldado.
+tigre: Confirmado. Con todo y tu pez.
+
+tigre: No vine a pelear.
+rana: Yo tampoco. ¿Quién empieza?
+== tigre pulpo
+pulpo: Contaste las salidas al entrar.
+tigre: Tres. Y usted está parado enfrente de una.
+
+pulpo: ¿Qué oyes cuando nadie habla?
+tigre: Once nombres. Ya no me molestan.
+== ajolote rana
+rana: No soy un jitomate.
+ajolote: ¡Y yo no soy un pez! ¡A luchar, hermano!
+
+ajolote: ¡Tú cargas la puerta y yo nado!
+rana: Hoy la puerta eres tú.
+== ajolote pulpo
+pulpo: Haces reír para que no te pregunten.
+ajolote: ¡Ay, jefe! ¿Ya trajo su máscara de ocho agujeros?
+
+ajolote: ¿Le gustó mi entrada?
+pulpo: Incorrecta. Exagerada. Peligrosa. ¿La puedes repetir?
+== rana pulpo
+rana: Hoy sí avíseme.
+pulpo: Te voy a golpear con la tercera de la izquierda.
+rana: Gracias.
+
+pulpo: ¿Por qué te importan tanto los jóvenes?
+rana: Porque a mí un viejo me enseñó el sol.
+== gato gato
+gato: Tú también cuentas las caídas, ¿verdad?
+otro: Cuatrocientas trece.
+gato: Entonces sí soy yo.
+
+otro: ¿Qué estás leyendo?
+gato: Lo mismo que tú. No me cuentes el final.
+== cuervo cuervo
+cuervo: Yo ya te tenía apuntado.
+otro: Yo a ti desde antes.
+
+otro: ¿Quién lava?
+cuervo: Los dos.
+== panda panda
+panda: Después de usted.
+otro: No, no. Después de usted.
+
+otro: ¿Té?
+panda: Ya me lo serví yo mismo, gracias.
+== caballo caballo
+caballo: Ay, no. Traemos lo mismo.
+otro: Una de las dos se tiene que cambiar.
+
+otro: Aquí mando yo.
+caballo: O sea, exacto. Yo.
+== perro perro
+perro: Te apuesto a que gano yo.
+otro: Va. Yo le voy a los dos.
+
+otro: ¿Y tu filosofía?
+perro: ¿Mi qué? ¡Tú tampoco sabes!
+== oso oso
+oso: ¿Abrazo?
+otro: Abrazo.
+
+otro: Esas son mis cosas.
+oso: Son mías. Son... nuestras. ¿De quién son?
+== mono mono
+mono: ¡Por fin alguien guapo!
+otro: ¡Eso iba a decir yo!
+
+otro: Oye, mi reloj.
+mono: Oye, MI reloj.
+== tigre tigre
+tigre: Identifícate.
+otro: Tú primero.
+tigre: Correcto.
+
+otro: Cruzaste la calle cuando me viste.
+tigre: Tú también.
+== ajolote ajolote
+ajolote: ¡Máscara contra máscara!
+otro: ¡Y las dos somos las buenas!
+
+otro: ¿Lista para caerte?
+ajolote: ¡Para eso vine, comadre! Lo demás ya me lo sé.
+== rana rana
+rana: Quítate.
+otro: Quítate tú.
+rana: Vamos a estar aquí todo el día.
+
+otro: ¿Eso es músculo?
+rana: Gracias por preguntar.
+== pulpo pulpo
+pulpo: ¿Y usted desde cuándo se siente así?
+otro: Interesante. Me contestó con mi pregunta.
+
+otro: Son dieciséis brazos.
+pulpo: Y ninguno sabe qué hacer.

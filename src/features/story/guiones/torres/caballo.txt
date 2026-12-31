@@ -1,0 +1,96 @@
+=== 5 | El vestido que daba órdenes | tope:ajolote | ¿Quién eres con la ropa de ayer?
+[lugar palestra oro]
+[musica palestra]
+[pon caballo 0]
+[camara bajo caballo]
+> Soñó con el vestido más caro del mundo. Tenía cinco pisos de cola y opiniones.
+@El vestido(serio): Mentón arriba. Más. Sonríe. No tanto.
+caballo(orgullo): Por fin alguien que entiende.
+@El vestido: No te sientes. No comas. No corras.
+[camara cara caballo]
+caballo(duda): O sea... ¿y qué sí?
+@El vestido: Quedarte quieta. Para siempre.
+--- cima
+[lugar arena noche chispas]
+[pon caballo -1.2]
+[pon ajolote 1.2]
+[camara dos]
+ajolote(alegre): ¡Reina! ¡Qué chulada! ¿Te puedes mover con eso?
+caballo(pena): No.
+ajolote(sorpresa): ¿Y para qué lo quieres?
+[silencio]
+caballo(harto): ...Ayúdame con el cierre. ¡Y luego peleamos!
+--- final
+[lugar estepa amanecer polvo]
+[musica estepa]
+[pon caballo 0]
+[camara cerca caballo]
+> Despertó, abrió su clóset y vio todo lo que tenía. Escogió la chamarra vieja, la que tiene un hoyo en la manga.
+caballo(orgullo): Se llama «vintage».
+> Salió a correr. Se le hizo otro hoyo. Volvió encantada.
+=== 9 | Naran al micrófono | tope:pulpo | ¿Puedes aplaudir sin que te vean?
+[lugar palestra noche polvo]
+[musica recuerdo]
+[pon caballo 0]
+[camara lejos]
+> En este sueño, la gala era de Naran. Tatti tenía boleto en la última fila, detrás de una columna.
+caballo(harto): Perdón, ¿saben quién soy?
+@Un acomodador(calma): No, señorita. Fila nueve.
+[gag disco]
+[camara cara caballo]
+> Desde ahí no la veía nadie. Desde ahí, por primera vez, ella podía ver.
+--- cima
+[lugar tatami noche]
+[pon caballo -1.2]
+[pon pulpo 1.2]
+[camara dos]
+pulpo(duda): Interesante. Estás llorando y no revisaste si te están viendo.
+caballo(llora): Es que lo hizo perfecto.
+pulpo: ¿Te gustaría estar allá arriba?
+[silencio]
+[camara cara caballo]
+caballo(sorpresa): ...No. Qué horror. No.
+--- final
+[lugar estepa amanecer polvo]
+[musica esperanza]
+[pon caballo 0]
+[pon hermana=caballo 1.4 tono:13 "Naran"]
+[camara dos]
+hermana(duda): Estabas aplaudiendo dormida.
+caballo(orgullo): Obvio que no.
+hermana(rie): A destiempo.
+[silencio]
+caballo(amor): ...Es más difícil de lo que parece, ¿okey?
+=== 11 | El palacio de los espejos | tope:gato | ¿Qué ves cuando no te miras?
+[lugar palestra oro]
+[musica tension]
+[pon caballo 0]
+[camara cara caballo]
+> Once pisos de espejos. En el primero se veía divina. En el segundo, un poquito mejor.
+caballo(orgullo): Me encanta esta torre.
+> En el quinto ya no reconocía la sonrisa. En el octavo, el espejo se empezó a mover antes que ella.
+caballo(miedo): Yo no hice eso.
+@El espejo(orgullo): No. Pero te quedaba bien.
+--- cima
+[lugar palestra tinta]
+[musica acabalo]
+[pon caballo -1.2]
+[pon eco=caballo 1.2 sombra "La perfecta"]
+[camara dos]
+eco(orgullo): Yo nunca dudo. Yo nunca sudo. A mí nadie me dejó por irse a caminar.
+[camara cara caballo]
+[silencio]
+caballo(serio): A ti nadie te ha hecho reír, ¿verdad?
+eco(duda): ...¿Para qué?
+caballo(orgullo): Amiga. Hazte a un lado. Es una orden.
+--- final
+[lugar estepa amanecer polvo]
+[musica victoria]
+[pon caballo 0]
+[camara lejos]
+> Rompió los once pisos. Setenta y siete años de mala suerte, calculó. Le pareció un precio razonable.
+> Despertó con el pelo hecho un desastre. Buscó un espejo por costumbre. Luego buscó una ventana.
+[camara cara caballo]
+caballo(sorpresa): ¿Siempre ha estado ahí esa montaña?
+[sonido desbloquea]
+> Llevaba treinta y dos años viviendo enfrente.

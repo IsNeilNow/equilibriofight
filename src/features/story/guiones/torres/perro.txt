@@ -1,0 +1,100 @@
+=== 5 | La casa de las apuestas | tope:mono | ¿Qué apostarías si nadie te viera perder?
+[lugar calle noche lluvia]
+[musica gimnasio]
+[pon perro 0]
+[camara cara perro]
+> Zac se durmió con tres pesos en la bolsa y soñó con un casino de cinco pisos.
+@Un letrero(alegre): ¡Hoy se apuesta lo que más trabajo le costó!
+perro(duda): ¿Mis guantes? ¿Mi gimnasio?
+@Un letrero: No, joven. Eso se compra.
+[silencio]
+perro(miedo): ...Ah. Lo otro.
+--- cima
+[lugar roda noche chispas]
+[pon perro -1.2]
+[pon mono 1.2]
+[camara dos]
+mono(alegre): ¡Última mesa, perrito! ¿Qué pones?
+perro(orgullo): Que confío en la gente.
+mono(sorpresa): Uy. Eso vale mucho. ¿Seguro?
+perro(rie): Me tardé como veinte años en juntarlo. ¡Va!
+--- final
+[lugar gimnasio amanecer chispas]
+[musica gimnasio]
+[pon perro 0]
+[camara cerca perro]
+> Despertó. Los tres pesos seguían en la bolsa. Alguien le había puesto encima una cobija.
+perro(duda): ¿Quién fue?
+@Un chamaco(pena): Yo, profe. Tenía frío usted.
+[silencio]
+perro(amor): Híjole. Gané.
+=== 9 | El camión que no pasa | tope:oso | ¿A quién le sigues guardando lugar?
+[lugar calle niebla lluvia]
+[musica tristeza]
+[pon perro 0]
+[camara lejos]
+> En el sueño esperaba el camión en una banqueta. Llevaba ahí toda la noche con un lugar apartado a su lado, con la gorra encima.
+@Una señora(duda): ¿Está ocupado, joven?
+perro: Sí. Ahorita viene.
+@Una señora: Eso me dijo ayer. Y antier.
+[camara cara perro]
+perro(harto): Pues es que ya mero.
+> Pasó la señora. Pasó la noche. El camión tenía nueve pisos, y venía vacío.
+--- cima
+[lugar palestra noche nieve]
+[pon perro -1.2]
+[pon oso 1.2]
+[camara dos]
+oso(calma): ¿Me puedo sentar?
+perro(enojo): ¡Está ocupado!
+oso: Peso mucho. Me canso.
+[camara cara perro]
+[silencio]
+perro(triste): ...Es de mi hermano.
+oso: Se lo cuido parado, entonces. Pero primero me tumbas.
+--- final
+[lugar calle amanecer]
+[musica esperanza]
+[pon perro 0]
+[camara lejos]
+> Cuando salió el sol quitó la gorra. No porque se hubiera rendido. Porque la señora venía cargando bolsas.
+perro(alegre): Siéntese, siéntese. Yo voy bien aquí.
+> Despertó parado. Había un lugar libre, y no le dolió verlo.
+=== 11 | El ring sin cuerdas | tope:cuervo | ¿Quién te cuida a ti?
+[lugar gimnasio noche lluvia]
+[musica tension]
+[pon perro 0]
+[camara bajo perro]
+> Soñó con un ring del tamaño de una ciudad. No tenía cuerdas, ni campana, ni esquina.
+@Anunciador: En esta esquina... no hay nadie.
+perro(orgullo): Yo no necesito esquina. Yo soy la esquina de todos.
+[silencio]
+@Anunciador: ¿Y cuando se le abra la ceja, quién se la cierra?
+[camara cara perro]
+perro(duda): ...Yo aguanto.
+@Anunciador: Eso no fue lo que le pregunté.
+--- cima
+[lugar gimnasio tinta lluvia]
+[musica acabalo]
+[pon perro -1.2 herido]
+[pon eco=perro 1.2 sombra "El que aguanta"]
+[camara dos]
+eco: Si pides ayuda, van a ver que te duele.
+perro: Me duele.
+eco(miedo): ¡Cállate! ¡Se oye!
+[camara bajo perro]
+perro(grita): ¡PUES QUE SE OIGA! ¡ME DUELE UN BUEN!
+--- final
+[lugar gimnasio amanecer chispas]
+[musica victoria]
+[pon perro 0]
+[pon cuervo 1.4]
+[camara dos]
+> Despertó con un arroz enfrente y un pájaro muy serio sentado en la silla.
+cuervo(harto): Gritabas dormido. Que te dolía.
+perro(pena): ¿Y viniste desde Bangkok?
+cuervo: Pasaba.
+[gag grillos]
+perro(amor): Está bien lejos, pajarito.
+cuervo(harto): Cállate y cena.
+[sonido desbloquea]

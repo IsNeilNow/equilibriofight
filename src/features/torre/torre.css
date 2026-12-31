@@ -1,0 +1,35 @@
+/* Elegir torre */
+.torres__lema { font-size: 23px; color: var(--crema); max-width: 70ch; }
+.torres { flex: 1; min-height: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; align-items: end; padding: 6px; }
+.torres li { height: 100%; display: grid; align-items: end; }
+.torres button { position: relative; width: 100%; display: grid; gap: 6px; justify-items: start; align-content: end; padding: 20px 22px 18px; text-align: left; border: 5px solid var(--tinta-c); border-radius: 8px 8px 4px 4px; overflow: hidden; background: linear-gradient(0deg, #1a1426 0 38%, var(--cielo-torre) 130%); min-height: 60%; }
+.torres button[data-size='5'] { --cielo-torre: #ffb38a; height: 66%; } .torres button[data-size='9'] { --cielo-torre: #7cc7ff; height: 83%; } .torres button[data-size='11'] { --cielo-torre: #6a4bd8; height: 100%; }
+.torres button:is(:hover, :focus-visible) { outline: 0; box-shadow: 0 0 0 5px var(--aura); }
+.torres__pisos { position: absolute; right: 20px; top: 16px; bottom: 16px; width: 26%; display: flex; flex-direction: column-reverse; gap: 4px; } .torres__pisos i { flex: 1; min-height: 0; background: rgba(13, 10, 20, .55); border: 2px solid rgba(255, 240, 210, .28); border-radius: 4px 2px; } .torres__pisos i:last-child { background: var(--oro); border-color: var(--tinta-c); }
+.torres button[data-done='true'] .torres__pisos i { background: color-mix(in srgb, var(--aura) 62%, #17111a); }
+.torres__numero { font: 400 clamp(56px, 7vw, 118px)/.85 var(--pincel); color: var(--crema); text-shadow: var(--contorno); }
+.torres button strong { font: 400 clamp(23px, 2.1vw, 34px)/1.02 var(--titulo); max-width: 70%; } .torres button q { font-size: clamp(20px, 1.6vw, 26px); font-weight: 700; color: var(--oro); max-width: 70%; line-height: 1.1; } .torres button small { color: var(--tenue); font-size: 18px; max-width: 70%; line-height: 1.15; } .torres button em { font-style: normal; font-weight: 700; color: var(--aura); max-width: 70%; line-height: 1.1; }
+
+/* La torre por dentro */
+.torre { position: relative; grid-template-columns: minmax(300px, 380px) 1fr; }
+.torre::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: linear-gradient(90deg, rgba(12, 9, 20, .93) 0 30%, rgba(12, 9, 20, .5)), var(--cielo); background-size: cover; background-position: center; }
+.screen:has(.torre) > .screen__head, .screen:has(.pozo) > .screen__head, .screen:has(.infierno) > .screen__head { position: relative; z-index: 2; } .screen:has(.torre), .screen:has(.pozo), .screen:has(.infierno) { isolation: isolate; }
+.torre .torre__pisos { overflow-y: auto; justify-content: flex-start; gap: 4px; padding-right: 4px; }
+.torre .torre__pisos li { flex: 1 1 0; min-height: 44px; max-height: 82px; grid-template-columns: 52px 26px 1fr auto; padding: 2px 12px 2px 4px; column-gap: 10px; } .torre .torre__pisos li > span:nth-child(2) { align-self: center; font: 400 21px/1 var(--titulo); color: var(--oro); text-align: center; }
+.torre .torre__pisos .tower__face { grid-row: auto; width: 52px; height: 100%; max-height: 70px; } .torre .torre__pisos li strong { align-self: center; font-size: 20px; } .torre .torre__pisos li small { color: #ffb88f; font-size: 16px; line-height: 1; text-align: right; }
+.torre .torre__pisos li[data-ink='true'] .tower__face, .tower__next img[data-ink='true'] { filter: brightness(.12) drop-shadow(0 0 2px #b9a4ff) drop-shadow(0 0 12px rgba(150, 110, 255, .8)); }
+.torre__condicion { padding: 8px 18px; border-left: 6px solid var(--rojo); background: rgba(13, 12, 18, .72); }
+
+/* Infierno */
+.infierno { flex: 1; min-height: 0; display: grid; justify-items: center; align-content: center; gap: 18px; text-align: center; position: relative; }
+.infierno::before, .pozo::before { content: ''; position: fixed; inset: 0; z-index: -1; pointer-events: none; background: radial-gradient(circle at 50% 118%, rgba(255, 96, 28, .75), rgba(120, 12, 10, .45) 36%, rgba(9, 5, 10, .9) 72%), var(--fondo); background-size: cover; background-position: center; background-blend-mode: normal; }
+.infierno__sello { width: min(34vh, 300px); aspect-ratio: 1; border-radius: 50%; display: grid; place-items: center; color: var(--crema); border: 10px solid var(--tinta-c); background: repeating-conic-gradient(from 0deg, #3a0c0c 0 8deg, #1a0709 8deg 16deg); box-shadow: 0 0 0 5px #a5231f, 0 0 60px rgba(255, 80, 20, .5); }
+.infierno[data-open='true'] .infierno__sello { background: radial-gradient(circle, #fff0b8 0 6%, #ffa133 18%, #d3121e 42%, #2a0508 74%); animation: brasa 2.6s ease-in-out infinite alternate; }
+@keyframes brasa { from { box-shadow: 0 0 0 5px #a5231f, 0 0 40px rgba(255, 80, 20, .5); } to { box-shadow: 0 0 0 5px #ff6b2a, 0 0 110px rgba(255, 120, 30, .9); } }
+.infierno h2 { font-size: clamp(32px, 4vw, 62px); text-shadow: var(--contorno); max-width: 20ch; } .infierno p { font-size: 23px; max-width: 56ch; } .infierno .lockbar { width: min(520px, 80vw); }
+.pozo { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(280px, 380px) 1fr; gap: 40px; }
+.pozo__circulos { display: flex; flex-direction: column; gap: 4px; overflow-y: auto; } .pozo__circulos li { flex: 1 1 0; min-height: 40px; max-height: 74px; display: grid; grid-template-columns: 50px 1fr; gap: 12px; align-items: center; padding: 2px 12px 2px 4px; background: rgba(36, 12, 16, .92); border: 3px solid var(--tinta-c); border-radius: 10px 4px 12px 5px / 5px 12px 4px 9px; } .pozo__circulos li > :first-child { height: 100%; max-height: 62px; overflow: hidden; filter: brightness(.25) sepia(1) hue-rotate(-30deg) saturate(3); }
+.pozo__circulos li[data-state='actual'] { background: linear-gradient(90deg, #ff5a1f, #7a1414); } .pozo__circulos li[data-state='vencido'] { opacity: .55; text-decoration: line-through; } .pozo__circulos li[data-state='pendiente'] { opacity: .5; }
+.pozo section { display: grid; justify-items: start; align-content: center; gap: 14px; min-height: 0; } .pozo section img { max-height: 40vh; max-width: 80%; transform: scaleX(-1); filter: brightness(.16) drop-shadow(0 0 2px #ff9a4d) drop-shadow(0 0 18px rgba(255, 90, 20, .9)); } .pozo h2 { font-size: clamp(30px, 3.6vw, 54px); text-shadow: var(--contorno); } .pozo p { font-size: 23px; } .pozo__vida { width: min(440px, 100%); } .pozo__vida i { background: linear-gradient(#ffb84d, #c41f1f) !important; }
+@media (max-width: 860px) { .torres, .torre, .pozo { grid-template-columns: 1fr; } .torres button { height: auto !important; } }
+@media (prefers-reduced-motion: reduce) { .infierno__sello { animation: none !important; } }

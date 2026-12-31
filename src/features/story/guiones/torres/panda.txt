@@ -1,0 +1,94 @@
+=== 5 | El té que no se enfría | tope:mono | ¿Cuándo es demasiado tarde para llegar?
+[lugar templo atardecer petalos]
+[musica templo]
+[pon panda 0]
+[camara cerca panda]
+> Soñó con una tetera que decía la hora.
+@La tetera(serio): Faltan cinco minutos.
+panda(duda): ¿Para qué?
+@La tetera: No me acuerdo. Pero faltan cinco minutos.
+> Pam Pam nunca en su vida había llegado tarde a nada. Tampoco había llegado a muchas cosas.
+panda(serio): Con permiso. Voy a apurarme.
+[gag grillos]
+> Subió el primer escalón. Era lo más rápido que lo habían visto moverse en cuarenta años.
+--- cima
+[lugar roda atardecer petalos]
+[pon panda -1.2]
+[pon mono 1.2]
+[camara dos]
+mono(alegre): ¡Abuelo! ¡Ya acabó la fiesta!
+panda(pena): ¿Llegué tarde?
+mono: ¡Tardísimo! ¡Ya nomás quedo yo y un tambor roto!
+[camara cara panda]
+panda(calma): Entonces llegué. Toca.
+--- final
+[lugar templo amanecer petalos]
+[musica templo]
+[pon panda 0]
+[camara lejos]
+> Despertó. La tetera era una tetera. El té estaba helado.
+> Se lo tomó de todos modos. Luego bajó al pueblo a visitar a una señora a la que le debía una respuesta desde hacía once años.
+@La señora(sorpresa): ¡Pam Pam! ¿Y ese milagro?
+panda(pena): Vengo a decirle que sí. Que sí me gustó el pastel.
+=== 9 | Los nueve escalones de la paciencia | tope:rana | ¿Dónde se acaba tu paciencia?
+[lugar escalera dia nieve]
+[musica templo]
+[pon panda 0]
+[camara lejos]
+> En cada escalón de esta torre había alguien haciendo algo mal. Uno pateaba una puerta. Otro se burlaba de un viejo.
+panda(calma): Buenas tardes.
+> En el tercer escalón, uno le quitaba el pan a un niño.
+[camara cara panda]
+panda(serio): ...Buenas tardes.
+@Voz de la escalera: ¿No va a hacer nada, maestro?
+[silencio]
+panda(serio): Sí. Estoy escogiendo la mano.
+--- cima
+[lugar pantano dia petalos]
+[pon panda -1.2]
+[pon rana 1.2]
+[camara dos]
+rana(serio): Le devolví el pan al niño.
+panda(alegre): Se me adelantó.
+rana: Usted venía muy despacio.
+panda(picaro): Vengo desde muy lejos, joven. ¿Probamos quién llega primero a la otra mano?
+--- final
+[lugar templo atardecer petalos]
+[musica esperanza]
+[pon panda 0]
+[camara cerca panda]
+> Despertó con la palma abierta y el corazón rápido.
+> La paciencia, escribió, no es esperar a que se arregle. Es no tardarse, pero sin correr.
+> Leyó lo que escribió. Le pareció un poco presumido. Le agregó abajo: «y llevar pan».
+=== 11 | La montaña que se movió | tope:oso | ¿Qué harías si nadie te detuviera?
+[lugar templo noche]
+[musica tension]
+[pon panda 0]
+[camara bajo panda]
+> En esta torre no había enemigos. Todos se quitaban de su camino. Todos le tenían miedo.
+panda(pena): Con permiso. Perdón. No les voy a hacer nada.
+[silencio]
+> Nadie le contestó. Se había pasado la vida cuidándose las manos. Aquí eran todo lo que veían de él.
+panda(triste): De verdad no les voy a hacer nada.
+--- cima
+[lugar templo tinta]
+[musica acabalo]
+[pon panda -1.2]
+[pon eco=panda 1.2 sombra "El que sí cerró la mano"]
+[camara dos]
+eco: Yo no espero. Yo no pido permiso. Conmigo no se vuelven a llevar a ningún niño.
+[camara cara panda]
+panda: Es cierto. Contigo no.
+eco: ¿Entonces por qué me encerraste?
+panda(serio): Porque no sabías parar. Yo sí. Ven. Vamos a ser uno.
+--- final
+[lugar templo amanecer petalos]
+[musica victoria]
+[pon panda 0]
+[camara lejos]
+> Al despertar se vio las manos. Las cerró. Despacio, las dos. Las tuvo así un rato.
+> No pasó nada. Los pájaros siguieron cantando.
+[camara cara panda]
+panda(sorpresa): Miren nada más.
+[sonido desbloquea]
+> Las volvió a abrir. Pero esta vez no fue por miedo.

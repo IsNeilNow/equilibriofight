@@ -1,0 +1,551 @@
+=== ORIGEN | La Compañía Harimau · Lo que Ryder no le ha contado a nadie
+[lugar arrozal recuerdo petalos]
+[musica recuerdo]
+[pon abuela=tigre 0.9 canas "La abuela"]
+[pon chico=tigre -0.8 chico "Ryder, cachorro"]
+[camara lejos]
+> En las terrazas todos saben que hay que dejar una lámpara encendida. No es por miedo. Es para que alguien vuelva.
+abuela: Camina sin doblar la hierba.
+chico(duda): ¿Para que no me oigan?
+abuela(serio): Para que mañana siga de pie. La hierba y tú.
+[objeto lampara "La lámpara de la abuela."]
+> Aprendió tan bien que un día llegó un hombre de uniforme preguntando por el muchacho que no hacía ruido.
+[quita]
+[negro]
+[titulo "Doce años después. La frontera"]
+[lugar bosque noche lluvia]
+[musica tension]
+[pon tigre -0.6 "Sargento Ryder"]
+[pon cabo=tigre 1.1 tono:-14 "Cabo Bayu"]
+[camara dos]
+> Eran doce. Les decían la Compañía Harimau. Doce tigres, una sola radio y ninguna gana de estar ahí.
+cabo(alegre): Mi sargento. Cuando esto acabe voy a poner un puesto de sopa. Usted come gratis.
+tigre(serio): Baja la voz, Bayu.
+cabo(picaro): Eso no es un no.
+[camara cara tigre]
+> Le tocaba ir adelante. Siempre le tocaba. Era el único que no doblaba la hierba.
+@Radio: Harimau Uno, avance solo. Pase lo que pase, no haga ruido. Es una orden.
+tigre(serio): Enterado.
+[sale tigre]
+[camara lejos]
+[espera 1]
+[silencio]
+> A los cuatrocientos pasos los oyó. No venían hacia él. Venían hacia los otros once.
+[lugar bosque tinta lluvia]
+[musica acabalo]
+[pon tigre 0]
+[camara cara tigre]
+> Bastaba un grito. Uno solo. Todavía tenían tiempo de correr.
+[signo tigre alerta]
+@Radio: No haga ruido. Es una orden.
+[tiembla]
+[sonido gong]
+[destello]
+> Cumplió la orden.
+[negro]
+[lugar bosque amanecer lluvia]
+[musica tristeza]
+[pon tigre -0.4 herido]
+[camara suelo]
+> Al amanecer regresó por ellos. Contó once. Los volvió a contar. A la salida del bosque el sol le dio de frente, y detrás de él no apareció nada.
+[camara cara tigre]
+tigre(triste): Compañía. En pie.
+[silencio]
+[lamina tigre origen]
+> Su sombra se había quedado con ellos. Alguien tenía que quedarse.
+[lugar arrozal noche petalos]
+[musica arrozal]
+[pon tigre -1.2]
+[camara lejos]
+> Le dieron una medalla y un boleto de regreso. La medalla la tiró al río. El boleto lo usó.
+@La abuela: La dejé prendida.
+[camara cara tigre]
+tigre(triste): Llegué yo nada más.
+@La abuela: Entonces ya llegó uno.
+> Desde esa noche duerme sentado, habla poquito y cruza la calle cuando ve venir a otro tigre. No es que no los quiera. Es que todos se parecen a alguno.
+[titulo "Ryder"]
+
+=== La lámpara encendida | Terrazas de arroz
+[motivo "Quiere encontrar la sombra que dejó en la guerra. Es lo único que sabe dónde quedaron sus hombres." "Kure busca a alguien sin ojos y sin sombra. El tigre que tiene enfrente cumple la mitad."]
+[lugar arrozal noche petalos]
+[musica arrozal]
+[pon tigre -0.6]
+[camara cerca tigre]
+> Encendió la lámpara. La luz le dio de frente. Detrás de él, como todas las noches, nada.
+[tiembla]
+[pon eco=tigre 2.8 sombra atras "?"]
+[camara cara eco]
+[espera 1]
+[sale eco]
+[camara cara tigre]
+tigre(sorpresa): ...¿Bayu?
+[entra cuervo 1.6]
+[camara dos]
+cuervo: Busco una sombra.
+tigre(serio): Llegas tarde. Acaba de pasar.
+cuervo(enojo): ¿Cómo era?
+tigre: Como yo. Más joven. Todavía con la correa de la radio puesta.
+[camara cara cuervo]
+cuervo: La mía no tiene ojos. ¿Cómo sé que tú no eres ella?
+tigre(serio): Las sombras no sangran, muchacho. Ven a comprobarlo.
+[signo cuervo vena]
+--- cuervo arrozal luz:noche
+[lugar arrozal noche petalos]
+[pon tigre -0.8]
+[pon cuervo 0.8 herido]
+cuervo: Sangras.
+tigre: Más de lo que me gusta. Buen codo.
+cuervo: Van hacia el mar. Todas. Las llama algo.
+[objeto carta "Torneo del Equilibrio. El que gane escribe la última hoja. Lo que escriba, amanece cierto."]
+[camara cara tigre]
+tigre(serio): Entonces hay misión.
+[quita]
+@La abuela: ¿Y quién cuida la lámpara?
+tigre(calma): Usted, mi generala.
+@La abuela: Así me gusta. Trae a los que puedas.
+
+=== El que oye botas | Gimnasio de la azotea
+[motivo "Necesita saber si alguien vio pasar a su sombra por la ciudad. Zac cuida una puerta que da a la calle." "Zac tiene veinte chamacos dormidos arriba. Nadie con cara de guerra entra de noche a su gimnasio."]
+[lugar gimnasio noche chispas]
+[musica gimnasio]
+[pon perro 1]
+[entra tigre -1.4]
+[hace perro hp]
+[sonido hit-heavy]
+[tiembla]
+[camara cara tigre]
+[signo tigre alerta]
+> Era un costal. Nada más un costal. Pero él ya estaba pecho a tierra, buscando a los suyos.
+tigre(grita): ¡AL SUELO! ¡CÚBRANSE!
+[gag grillos]
+[camara cara perro]
+perro(sorpresa): ...¿De quién?
+[silencio]
+[camara dos]
+tigre(pena): De nadie. Perdón. El ruido.
+perro(duda): ¿Eres soldado?
+tigre(serio): Era.
+perro(pena): Yo tuve un amigo que se metía abajo de la mesa cuando tronaban los cuetes. Le poníamos la cobija y ya.
+[camara cara tigre]
+tigre: ¿Y servía?
+perro(picaro): No. Pero ya éramos dos abajo de la mesa.
+[camara dos]
+perro(serio): Arriba hay chamacos durmiendo. Así que vas a hacer una cosa: me pegas a mí, y se te baja lo bravo.
+--- perro gimnasio
+[lugar gimnasio noche chispas]
+[pon tigre -0.8]
+[pon perro 0.8 herido]
+perro(harto): Oye, y ponte un cascabel, mano. No te oí ni entrar.
+[objeto cascabel "Un cascabel de collar viejo, un poco abollado."]
+[camara cara tigre]
+tigre(duda): ¿Era tuyo?
+perro(orgullo): De mi hermano Pulga. Cuando sonaba, sabíamos que seguía ahí.
+[silencio]
+> En doce años nadie le había dado algo que hiciera ruido. Se lo amarró a la muñeca.
+tigre(amor): Enterado.
+perro(rie): Se dice «gracias», mi sargento.
+
+=== La que sí lo oyó | Dojang de la nieve
+[motivo "Lucy fue la única que notó que llegó sin huella. Quiere que alguien que ve tan bien le diga qué le falta." "Lucy no deja que nadie se esconda en su academia. Ni siquiera el que se esconde de sí mismo."]
+[lugar dojang noche nieve]
+[musica dojang]
+[pon gato 1]
+[entra tigre -1.4]
+gato: Llegaste hace diez minutos.
+[camara cara tigre]
+tigre(sorpresa): Me oíste.
+gato: No. Dejé de oír la nieve donde estabas.
+[camara dos]
+tigre(serio): Buen oído. Tú habrías servido de vigía.
+gato(calma): Leo mucho. En los libros el que habla poquito siempre trae algo encima.
+tigre: ¿Y qué traigo yo?
+[camara cara gato]
+gato(serio): Once personas.
+[silencio]
+[camara cara tigre]
+> No le había dicho el número a nadie.
+tigre(duda): ¿Cómo sabes?
+gato: Entraste y sostuviste la puerta. La sostuviste mucho rato.
+[camara dos]
+tigre(serio): Pelea conmigo. Con luz. Necesito que me veas todo.
+--- gato dojang luz:amanecer
+[lugar dojang amanecer nieve]
+[pon tigre -0.8 herido]
+[pon gato 0.8 herido]
+tigre: Me viste todas las entradas.
+gato: Me dejaste ver tres.
+tigre: ¿Cuáles?
+gato: Las que te dolieron.
+[camara cara tigre]
+tigre: Me enseñaron a no hacer ruido. Creo que lo aprendí demasiado bien.
+gato(picaro): Te presto un libro. Es de un señor que grita en todas las páginas.
+
+=== La fiesta | Ladera de Bahía
+[motivo "Marc y La Muerte Rosa vieron a la sombra en el puerto. No sueltan la información si no se queda a la fiesta." "Para Marc nada es tan serio. Y un sargento que no baila le parece el mejor reto del mes."]
+[lugar roda atardecer petalos]
+[musica roda]
+[pon mono 0.8]
+[pon ajolote 2.1]
+[entra tigre -1.6]
+[sonido gong]
+[camara cara tigre]
+[signo tigre alerta]
+> Cuetes. Verdes, rojos, amarillos. Contó hasta diez, como le enseñaron. Siguió de pie.
+[camara dos]
+ajolote(grita): ¡LLEGÓ EL SARGENTO SUSURROS!
+mono(alegre): ¡Un trago para el sargento! ¡Lo paga el dueño de esta casa, que no sabe que estoy aquí!
+tigre(serio): Busco a uno que se parece a mí. No proyecta. Lo proyectan.
+mono(duda): ¿Eso fue un chiste?
+tigre: No.
+[gag grillos]
+[camara cara ajolote]
+ajolote(pena): Pasó anoche, mi sargento. Iba formado. Venían otros once atrás de él.
+[camara cara tigre]
+[silencio]
+tigre(miedo): ...¿Once?
+[camara dos]
+mono(picaro): Te decimos por dónde. Pero aquí la información se baila.
+tigre(harto): No sé bailar.
+ajolote(grita): ¡PUES ENTONCES SE LUCHA, QUE ES LO MISMO PERO CON PISO!
+--- mono+ajolote roda
+[lugar roda noche petalos]
+[pon tigre -0.8]
+[pon mono 0.7 herido]
+[pon ajolote 1.8 herido]
+[sonido ovacion]
+> Aplaudieron. A él. Esperó a que pasara el peligro, y no era peligro.
+ajolote(alegre): Se fueron por la estepa, mi sargento. Y oiga: ellos también le estaban aplaudiendo.
+[camara cara tigre]
+tigre(duda): ¿Quiénes?
+ajolote(sorpresa): Los once.
+[camara cara mono]
+mono(pena): ...Yo no los vi. Pero esta no miente cuando se pone seria.
+[sonido desbloquea]
+> En la muñeca, sin que él la moviera, sonó el cascabel.
+
+=== La huella | La estepa
+[motivo "Tatti encontró el rastro de la compañía. Ryder necesita seguirlo antes de que el viento lo borre." "Tatti no comparte nada gratis: el que quiera ir adelante en su estepa, que le gane."]
+[lugar estepa noche polvo]
+[musica estepa]
+[pon caballo 1.1]
+[entra tigre -1.5]
+caballo(orgullo): O sea, alto. Aquí la que dice por dónde se camina soy yo.
+tigre(serio): ¿Tienes el rastro?
+caballo(orgullo): Obvio que lo tengo. Doce pares de botas horribles. En fila. Con ese pantalón, ya me imagino.
+[camara cara tigre]
+tigre: Doce.
+caballo(duda): Once y uno que va aparte. Va caminando al lado de tus huellas, por cierto. Desde hace tres días.
+[tiembla]
+[pon eco=tigre -2.9 sombra atras "?"]
+[camara cara eco]
+[espera 1]
+[sale eco]
+[camara cara tigre]
+tigre(sorpresa): Me venía cuidando la espalda.
+[camara dos]
+caballo(picaro): Qué tierno. Ahora escúchame, sargento: adelante voy yo.
+tigre(serio): Adelante va el que sabe que hay minas.
+[camara cara caballo]
+caballo(sorpresa): ...¿Hay minas?
+tigre(calma): No. Pero ya te hiciste para atrás.
+[signo caballo vena]
+[gag redoble]
+--- caballo estepa viento
+[lugar estepa amanecer polvo]
+[pon tigre -0.8]
+[pon caballo 0.9 herido]
+caballo(pena): Okey. Ve tú. Pero que conste que me despeinaste.
+[camara cara tigre]
+tigre: Tienes madera de comandante.
+caballo(orgullo): Ya lo sé. Me lo dicen siempre.
+tigre(triste): Entonces aprende esto antes que yo: si ves venir algo, grita. Aunque te ordenen que no.
+[camara cara caballo]
+caballo(serio): ...Lo apunto.
+> Miró atrás. En la tierra había dos filas de huellas. Una era suya.
+
+=== El que no levantó la mano | Patio del Tai Chi
+[motivo "Quiere que alguien lo castigue por haberse callado. Pam Pam es el único juez que conoce." "Pam Pam no castiga a nadie. Pero tampoco va a dejar que un hombre bueno se siga pegando solo."]
+[lugar templo noche petalos]
+[musica templo]
+[pon panda 1]
+[entra tigre -1.4]
+panda: Hoy traes ruido.
+tigre: Es un cascabel, maestro.
+panda(alegre): Me gusta. ¿Té?
+[objeto te "Había trece tazas."]
+[camara cara tigre]
+tigre(sorpresa): ¿Espera a alguien?
+panda: Tú sabrás. Yo sirvo las que hacen falta.
+[quita]
+[silencio]
+tigre: Maestro. ¿Qué se le hace a un hombre que oyó venir la muerte de los suyos y no gritó?
+[camara cara panda]
+panda(serio): ¿Le ordenaron callarse?
+tigre: Sí.
+panda: ¿Y qué quiere ese hombre? ¿Un perdón o un castigo?
+tigre(triste): El castigo ya se lo sabe.
+[camara dos]
+panda(serio): Una vez vi a un cachorro bajo la lluvia y no hice nada. A mí no me ordenaron callarme. A mí me dio flojera el alma. No me pidas que te juzgue, muchacho.
+tigre(enojo): ¡Alguien tiene que hacerlo!
+panda(calma): Entonces empuja. Y cuando te canses de empujarte a ti, me avisas.
+--- panda templo furia
+[lugar templo amanecer petalos]
+[pon tigre -0.8 herido]
+[pon panda 0.8 herido]
+[camara cara tigre]
+tigre(llora): Se llamaban Bayu. Adi. Joko. Surya. Los dos Wayan. Rendra. Eko. Tirto. Gading. Y Lintang, que mentía con su edad.
+[silencio]
+panda(amor): Buenas noches, muchachos.
+> Pam Pam sirvió las trece tazas. Se tomaron el té con el sol saliendo y nadie levantó las que quedaron llenas.
+
+=== Compañía, en pie | Terrazas de arroz
+[motivo "Su sombra se quedó en el bosque para que él pudiera irse. Viene a relevarla." "La sombra lleva doce años cumpliendo la última orden: no hacer ruido. Y no piensa desobedecer."]
+[lugar bosque tinta lluvia]
+[musica acabalo]
+[pon tigre -1.2]
+[pon eco=tigre 1.2 sombra "El que se quedó"]
+[camara dos]
+eco: Alto. Identifíquese.
+tigre: Sargento Ryder. Compañía Harimau.
+eco: Aquí no hay ruido. Es una orden.
+[camara cara eco]
+eco: Yo los oí venir. Yo también. Tú te fuiste y yo sigo aquí, oyéndolos venir. Todas las noches.
+[camara cara tigre]
+[silencio]
+tigre(triste): Ya sé. Yo te dejé de guardia.
+eco: ¿Vienes a dar una orden nueva?
+[camara bajo tigre]
+[sonido desbloquea]
+tigre(serio): Vengo a dar la que no di.
+[aura tigre]
+[camara dos]
+tigre(grita): ¡COMPAÑÍA! ¡CORRAN! ¡CORRAN TODOS!
+[tiembla]
+> Llegó doce años tarde. Pero en ese bosque, por fin, alguien gritó.
+--- tigre~ bosque luz:tinta
+[lugar arrozal amanecer petalos]
+[musica arrozal]
+[pon tigre 0 herido]
+[camara cerca tigre]
+> La lámpara le dio de frente. Detrás de él, larga, rayada y despeinada, estaba su sombra. Llegó arrastrando las botas.
+tigre(amor): Descansen, soldado.
+
+=== Diez pasos | La casa de la marea
+[motivo "La tinta de esta casa se bebió a sus hombres y ahora quiere a los demás. Esta vez no se va a quedar callado." "Maestro Andre estudia a cada uno que entra. A Ryder lo quiere curar, y cree que curar es escribirlo y guardarlo."]
+[lugar escalera noche nieve]
+[musica tension]
+[pon tigre -0.6]
+[entra cuervo 1.2]
+cuervo: Querías decirme algo.
+[camara cara tigre]
+tigre(serio): La noche de tu incendio yo estaba en Bangkok. Acababa de volver de la guerra.
+[silencio]
+[camara cara cuervo]
+cuervo: ¿Qué?
+[musica traicion]
+tigre: Vi el humo. Me quedé parado, esperando que alguien me diera la orden. Ya no había quién me la diera.
+[camara dos]
+[ataca cuervo tigre hp]
+tigre: No me voy a defender.
+[camara cara cuervo]
+[musica tristeza]
+cuervo(enojo): Está en la lista. Tu nombre va en la lista.
+tigre: Ponlo hasta arriba.
+[silencio]
+> Kure sacó el cuaderno. Mojó el lápiz. Se quedó mirando la hoja un buen rato.
+cuervo(harto): ...Ya no cabe. Siéntate.
+> No lo perdonó. Se sentó junto a él, que a veces es lo mismo pero más lento.
+[negro]
+[viaja tigre pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.4]
+[entra tigre -1.4]
+pulpo(orgullo): Te escuché desde el tercer escalón.
+tigre(picaro): Quería que escuchara tres. Los otros siete no los contó.
+[camara cara pulpo]
+pulpo(duda): Interesante. Duermes sentado. Revisas las salidas. Y cruzas la calle cuando viene uno de los tuyos. ¿Desde cuándo, sargento?
+[camara cara tigre]
+tigre(serio): No vine a consulta.
+pulpo(calma): Puedo quitártelo. Lo escribo aquí, y mañana ya no te pesa. La guerra completa.
+[silencio]
+tigre: ¿Y ellos?
+pulpo: Se van con ella.
+[camara dos]
+tigre(enojo): Entonces no me está curando. Me está pidiendo que los deje otra vez.
+pulpo(grita): ¡Te estoy ofreciendo dormir acostado!
+tigre(serio): Ya estoy detrás de usted, Maestro.
+[signo pulpo alerta]
+--- pulpo tatami luz:noche +1
+[lugar tatami amanecer]
+[pon tigre -0.7 herido]
+[pon pulpo 0.9 herido]
+> Cuando el Maestro abrió los ojos, había tres rayas en su sombrero y ninguna en su piel.
+[objeto sombrero "Tres rayas. Ni una de más."]
+pulpo: Pudiste cortarme a mí.
+tigre(serio): Ya corté bastante.
+[quita]
+pulpo: Te toca la última hoja. Lo que escribas, amanece cierto.
+[camara cara tigre]
+> Pudo escribir once nombres. Pero sabía lo que es volver de la guerra, y no se lo deseaba a nadie. Pidió lo que pedía todas las noches.
+[escribe tigre "Que ya nadie haga ruido"]
+
+=== FIN I | El mundo sin ruido
+[mundo tigre "El mundo sin ruido"]
+[lugar arrozal niebla ninguno]
+[musica recuerdo]
+[pon tigre -1]
+[pon cuervo 0.7]
+[pon perro 1.9]
+[camara lejos]
+> Amaneció bajito. Las puertas ya no sonaban. Los cuetes subían, se abrían y se apagaban sin decir nada.
+cuervo(calma): Pase usted.
+perro(calma): No, no. Pase usted.
+[camara cara tigre]
+tigre(alegre): Nadie grita.
+> Esa noche, por primera vez en doce años, Ryder durmió acostado.
+[lugar arrozal niebla ninguno]
+[musica tristeza]
+[pon tigre 0]
+[camara cerca tigre]
+[hace tigre taunt]
+[silencio]
+> Movió la muñeca. El cascabel se movió también. Ya no sonaba.
+@La abuela(calma): ¿Buscas algo, hijo?
+tigre(duda): Se me olvidó qué.
+[camara lejos]
+> Durmió bien toda la vida. Nunca supo a quiénes dejó de extrañar. En un bosque, muy lejos, once sombras siguen formadas, esperando que alguien pase lista.
+[titulo "Final I: El deseo"]
+
+=== FIN II | La luz de la montaña
+[mundo tigre "El mundo sin ruido"]
+[lugar arrozal niebla ninguno]
+[musica recuerdo]
+[pon tigre -1]
+[pon cuervo 0.7]
+[pon perro 1.9]
+[camara lejos]
+> Amaneció bajito. Las puertas ya no sonaban. Los cuetes subían, se abrían y se apagaban sin decir nada.
+cuervo(calma): Pase usted.
+perro(calma): No, no. Pase usted.
+[camara cara tigre]
+tigre(alegre): Nadie grita.
+[silencio]
+tigre(duda): ...Huele a humo.
+[lugar bangkok guerra brasas]
+[musica tension]
+[pon tigre -1]
+[pon cuervo 1]
+[camara dos]
+> Era un incendio. La gente hacía fila para avisar, y nadie podía. En ese mundo no existía la palabra «auxilio».
+cuervo(calma): Creo que se está quemando mi casa. Pero ya es muy tarde para hacer ruido.
+[camara cara tigre]
+[silencio]
+> Era la misma noche. Era el mismo humo. Y otra vez él estaba ahí, bien callado, cumpliendo la orden.
+[aura tigre]
+[camara bajo tigre]
+tigre(grita): ¡FUEGO! ¡DESPIÉRTENSE TODOS! ¡AFUERA! ¡YO CUBRO LA PUERTA!
+[sonido desbloquea]
+[tiembla]
+[destello]
+[lugar tatami amanecer]
+[musica tatami]
+[pon tigre -0.7 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+pulpo(sorpresa): ¿Por qué gritas?
+tigre(orgullo): Porque hacía falta.
+pulpo: Entonces, ¿qué quieres?
+tigre: La lámpara de su dojo. Me la llevo.
+[negro]
+[lugar arrozal noche petalos]
+[musica victoria]
+[pon tigre -0.4]
+[entra abuela=tigre 1 canas "La abuela"]
+[objeto lampara "Dos lámparas. Se ven desde el mar."]
+abuela: Te oí llegar desde el valle.
+tigre: Es el cascabel.
+abuela(orgullo): Ya era hora.
+[quita]
+[entra pulpo 2.4]
+pulpo(pena): Con permiso. Me perdí. Vi la luz.
+abuela(harto): ¿Ocho brazos y ningún mapa?
+[gag redoble]
+[camara cara tigre]
+tigre: Pase, Maestro. Aquí al que se pierde se le guarda arroz. Es reglamento.
+[camara lejos]
+> Los pescadores dicen que en la montaña hay una luz que nunca se apaga. La abuela dice que son dos.
+[titulo "Final II: El regreso"]
+[negro]
+[lugar arrozal noche petalos]
+[musica tension]
+[pon tigre 0]
+[camara cerca tigre]
+> Esa noche contó las lámparas: dos. Contó los platos: tres. Contó las sombras y no le alcanzaron.
+tigre(serio): Abuela. ¿Usted vio salir a alguien?
+@La abuela: Se fueron formados. Dijeron que los llamaban del mar.
+[titulo "La marea recuerda"]
+
+=== FIN III | El puesto de sopa
+[lugar arrozal amanecer petalos]
+[musica arrozal]
+[pon tigre -0.6]
+[pon abuela=tigre 0.9 canas "La abuela"]
+[camara dos]
+> Esta vez no soñó. Borró la hoja antes de que amaneciera, le devolvió el pincel al Maestro y tomó el camino largo a casa.
+abuela: Vinieron a buscarte.
+tigre(duda): ¿Quién?
+abuela(serio): Un tigre.
+[camara cara tigre]
+[silencio]
+tigre(miedo): Dígale que no estoy.
+abuela: Ya le serví sopa.
+[lugar calle atardecer]
+[musica tristeza]
+[pon tigre -1]
+[pon madre=tigre 1 canas "La madre de Bayu"]
+[camara dos]
+madre: ¿Usted es el sargento Ryder?
+tigre(serio): Sí, señora.
+[camara cara madre]
+madre(triste): Mi hijo escribía de usted. Que comía sin decir si le gustaba.
+[camara cara tigre]
+> Llevaba doce años con la frase ensayada. No le salió ninguna de las palabras.
+tigre(llora): Los oí venir. Me ordenaron callarme y me callé. Fui yo, señora. Yo no grité.
+[silencio]
+[camara cara madre]
+> La señora no gritó tampoco. Puso una carta arrugada sobre la mesa.
+[objeto papel "«Mamá: si un día no vuelvo, dile al sargento que no fue él. Siempre cree que es él.»"]
+[quita]
+madre(amor): La escribió una semana antes. Me tardé doce años en encontrarlo a usted. Cruza la calle cada que ve a un tigre.
+[camara cara tigre]
+[silencio]
+tigre(llora): ...Sí me gustaba. La sopa. Dígale que sí me gustaba.
+madre: Dígaselo usted. El puesto está vacío.
+[negro]
+[lugar calle noche]
+[musica victoria]
+[pon tigre 0]
+[pon madre=tigre -1.3 canas "La madre de Bayu"]
+[camara lejos]
+> En una esquina de la avenida abrió un puesto de sopa con once bancos. Los primeros en sentarse fueron tigres. Él no cruzó la calle.
+[entra cuervo 2.2]
+[entra perro 3.1]
+cuervo(harto): ¿Aquí es donde el que pierde lava?
+tigre(picaro): Aquí lavan todos. Es una orden.
+perro(alegre): ¿Y cómo se llama el puesto, mi sargento?
+[camara cara tigre]
+[objeto lampara "En el letrero: «Compañía Harimau. Se habla fuerte»."]
+tigre(orgullo): ¡QUE CÓMO SE LLAMA, PREGUNTA!
+[quita]
+[camara lejos]
+[sonido desbloquea]
+[lamina tigre verdad]
+> Cada noche, antes de cerrar, pasa lista. Once nombres en voz alta. Y toda la calle, que ya se los sabe, contesta: «presente».
+[titulo "Final III: La verdad"]
+[negro]
+[lugar bosque noche]
+[musica recuerdo]
+[camara lejos]
+> En el bosque de la frontera ya no hay nadie formado. Solo hierba. Está doblada, como cuando pasa mucha gente contenta.
+[titulo "Ryder: fin"]

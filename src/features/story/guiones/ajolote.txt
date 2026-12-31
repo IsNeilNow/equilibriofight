@@ -1,0 +1,570 @@
+=== ORIGEN | La que siempre se levanta · La Muerte Rosa, antes de la máscara
+[lugar arena recuerdo chispas]
+[musica arena]
+[pon mama=ajolote 0 tono:-12 "La primera Muerte Rosa"]
+[camara bajo mama]
+@Anunciador: ¡Y con ustedes... LA MUERTE ROSAAA!
+[hace mama victory]
+[sonido ovacion]
+> Antes de que hubiera una Muerte Rosa, hubo otra. Volaba más alto, gritaba más fuerte, y en la fila uno siempre tenía a la misma muchacha echándole porras con la boca llena de elote.
+[lugar muelle noche]
+[musica recuerdo]
+[pon mama=ajolote -0.8 tono:-12 "Su mamá"]
+[pon ajolote 0.8 "Su hija, sin máscara"]
+[camara dos]
+ajolote(alegre): ¡Te dejaste caer bien feo, jefa! ¡Creí que no te parabas!
+mama(rie): Ese es el chiste, mija. Que lo crean.
+ajolote(duda): ¿Y si un día no te levantas?
+[camara cara mama]
+[silencio]
+mama(picaro): Pues ahí te hablo.
+[gag redoble]
+[camara dos]
+> Vivían en una trajinera, entre flores, deudas y vecinos. Cada domingo había fiesta. Si no había motivo, se inventaba uno. Si no había dinero, se bailaba más.
+mama(amor): La fiesta no es porque todo esté bien, mija. Es para que los demás aguanten el lunes.
+[negro]
+[lugar muelle tinta lluvia]
+[musica tension]
+[tiembla]
+[pon mama=ajolote -0.6 tono:-12 "Su mamá"]
+[pon ajolote 1.4]
+[camara dos]
+> Una noche el canal se puso negro. Se volteó una trajinera con doce personas. Su mamá traía puesto el vestuario de la función.
+mama(grita): ¡Tú jala la cuerda! ¡Yo los voy aventando!
+[corre mama -3]
+[silencio]
+[camara cara ajolote]
+> Salió uno. Salieron cuatro. Salieron once. Ella contaba y jalaba, contaba y jalaba, con las manos abiertas en carne viva.
+ajolote(grita): ¡Falta uno, jefa! ¡Falta uno y ya!
+[tiembla]
+[sonido ovacion]
+> Salió el doce.
+[silencio]
+[espera 1]
+[lamina ajolote origen]
+ajolote(miedo): ...¿Jefa?
+[negro]
+[lugar muelle amanecer]
+[musica tristeza]
+[pon ajolote 0]
+[camara cerca ajolote]
+[objeto mascara "La máscara regresó sola, flotando."]
+> El canal entero estaba en la orilla, sin saber qué decir. Era domingo. Había función a las ocho.
+[quita]
+[camara cara ajolote]
+[silencio]
+> Pensó en los que se habían salvado. En el lunes. En los chiquitos, que preguntaban si La Muerte Rosa ya se iba a levantar.
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0]
+[camara bajo ajolote]
+@Anunciador(llora): Con ustedes... con ustedes...
+ajolote(grita): ¡LA MUERTE ROSA, HOMBRE! ¡YA DILO, QUE HAY GENTE ESPERANDO!
+[sonido ovacion]
+> Le quedaba grande. Se la amarró fuerte. Desde esa noche hace reír a todo el mundo, y no le ha contado a nadie que sigue jalando la cuerda.
+[titulo "La Muerte Rosa"]
+
+=== Lleno total | Arena Canal
+[motivo "Necesita a alguien que le pegue de a de veras antes de irse al torneo. Hay un niño dormido por el agua negra." "Le ofrecieron comida al que aguante tres caídas. Zac no preguntó de quién."]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0]
+[sonido ovacion]
+@Anunciador: ¡Y con ustedes... la reina de los canales... LA AJOLOTA ENMASCARADA!
+[hace ajolote victory]
+ajolote(grita): ¡BUENAS NOCHES, XOCHIMILCO!
+[espera 1]
+[lugar muelle amanecer]
+[musica recuerdo]
+> De día vende flores en una trajinera. Nadie sabe que es ella. Algunos sospechan por la cola.
+[pon ajolote -0.8]
+> Una niña llamada Xóchitl se asoma por la orilla.
+[signo ajolote gota]
+@Xóchitl: ¿Me da una flor para La Muerte Rosa?
+ajolote(pena): ¿Y quién es esa?
+@Xóchitl: La que siempre se levanta.
+[camara cara ajolote]
+[silencio]
+@Xóchitl: Mi hermanito no se ha levantado. Tomó agua del canal y se puso negro.
+[objeto tinta "El agua del canal amaneció negra."]
+ajolote: ...
+[quita]
+[camara dos]
+[musica arena]
+[entra perro 2.6]
+perro(alegre): ¡Ey! ¡La de las flores! ¿Dónde se anota uno para luchar? Me urge comer.
+[camara cara ajolote]
+ajolote(picaro): La Muerte Rosa paga bien al que le aguante tres caídas. Trae hambre, ¿verdad?
+perro(duda): ¿Y tú cómo sabes tanto de ella?
+ajolote(pena): ...Le vendo flores.
+[gag grillos]
+--- perro arena
+[lugar arena noche chispas]
+[pon ajolote -0.8]
+[pon perro 0.8 herido]
+perro: ¿Y para qué necesitas entrenar tanto, si ya eres la reina?
+ajolote: Porque hay un premio lejos. El que gane escribe cómo amanece el mundo. Con eso alcanza para limpiar un canal.
+perro: ¿Y si pierdes?
+[camara cara ajolote]
+ajolote(orgullo): Mano, yo he perdido dos brazos, una pierna y media cola. Los tengo todos.
+[signo perro alma]
+> Esa noche colgó un letrero en la taquilla: «Función suspendida por causas de fuerza menor. Regreso. Siempre regreso».
+
+=== A cara descubierta | Dojang de la nieve
+[motivo "Quiere saber si su lucha sirve sin luces y sin público. Escogió el lugar más callado del mundo." "Lucy no le cree a la máscara. Quiere que se levante la que está abajo."]
+[lugar dojang dia nieve]
+[musica dojang]
+[pon gato 1]
+[entra ajolote -1.4]
+ajolote(grita): ¡Tiembla, montaña! ¡Ha llegado el terror de...!
+[gag disco]
+gato(serio): Zapatos.
+[camara cara ajolote]
+ajolote(pena): Perdón. Sí. Los zapatos.
+[gag trombon]
+[camara dos]
+gato: La máscara también.
+ajolote(orgullo): Ah, no. Eso no, chula. La máscara no se quita. La máscara se gana.
+gato: ¿Qué escondes?
+ajolote: Nada. Es lo que no entienden. No tapa a alguien. Pone a alguien.
+[camara cara gato]
+gato: ¿A quién?
+ajolote(orgullo): A la que se levanta.
+--- gato dojang
+[lugar dojang atardecer nieve]
+[pon ajolote -0.8 herido]
+[pon gato 0.9 herido]
+gato: Caíste nueve veces.
+ajolote: ¿Y cuántas me levanté?
+gato: Nueve.
+ajolote(picaro): Entonces vamos empatados, y el empate lo gana el público.
+[camara cara gato]
+gato: No hay público.
+[gag grillos]
+ajolote(picaro): Tú estabas viendo.
+[silencio]
+gato(pena): ...Bien peleado, Enmascarada.
+[lugar club atardecer]
+[musica esperanza]
+[pon gato 1]
+[pon ajolote -0.9]
+[camara lejos]
+> Antes de irse, Lucy la llevó a ver una pared.
+ajolote: ¿Y esa rosa?
+gato: Es de las que entrenamos aquí. Quiere decir fortaleza.
+[camara cara ajolote]
+ajolote: Yo vendo rosas. A las mías les quitan las espinas para que no estorben.
+[camara cara gato]
+gato: A esta no. Los pétalos son la belleza, la gracia, lo que sientes. Las espinas son la fuerza, la determinación y saber defenderte.
+ajolote: ¿Y cuál de las dos es la flor?
+gato: Las dos. Es la misma.
+[silencio]
+[camara cara ajolote]
+ajolote(amor): Chula... me acabas de explicar el nombre.
+[musica arena]
+> Desde esa noche hay una rosa pintada en la lona de la Arena Canal. Nadie se ha atrevido a quitarle las espinas.
+
+=== Lucha en lodo | Terrazas de arroz
+[motivo "Aquí el agua corre limpia. Necesita que alguien le enseñe cómo, y el que sabe solo contesta en el lodo." "Ryder reconoce a los que se ríen en la trinchera. Quiere saber qué está tapando tanta risa."]
+[lugar arrozal dia petalos]
+[musica arrozal]
+[pon tigre 1]
+[entra ajolote -1.4]
+ajolote(alegre): ¡Agua limpia! ¡Mira nada más qué chulada! ¿Me puedo meter, mi sargento?
+tigre(serio): Identifícate. ¿Eres un pez?
+[gag disco]
+[signo ajolote vena]
+ajolote(grita): ¡AN-FI-BIO!
+tigre: Anotado. Anfibio.
+[signo tigre gota]
+ajolote(harto): Un día me voy a mandar a hacer una playera.
+[camara cara ajolote]
+ajolote: ¿Cómo le hacen para que no se ensucie?
+tigre: La abrimos cada mañana. El agua que corre no guarda rencores.
+[camara dos]
+ajolote: En mi casa alguien cerró la llave.
+tigre: En la mía se llevó mi sombra. Pelea conmigo. Aquí se cae blandito.
+--- tigre arrozal contrarreloj
+[lugar arrozal atardecer petalos]
+[pon ajolote -0.7]
+[pon tigre 0.8 herido]
+tigre(serio): En mi compañía había uno así. Contaba chistes toda la noche. ¿Te duele? Cuando te sale otro brazo.
+[camara cara ajolote]
+[silencio]
+ajolote: Un montón.
+tigre: Nunca lo dices en el ring.
+ajolote: El público paga por ver que sale. No que duele.
+tigre(calma): Yo no pagué.
+[musica recuerdo]
+ajolote: ...Duele un montón, Susurros. Cada vez.
+
+=== El rudo | Bangkok
+[motivo "Se le está llenando la máscara de cosas que no dice. Con el rudo no tiene que hacerse la chistosa." "Kure no da consejos. Pega, y luego escucha. A veces es lo que uno anda buscando."]
+[lugar bangkok noche lluvia]
+[musica bangkok]
+[pon cuervo 1.1]
+[entra ajolote -1.4]
+ajolote(alegre): ¡Ahí está! ¡El rudo más rudo! ¡Te traigo contrato!
+cuervo(serio): No.
+[gag grillos]
+ajolote(alegre): ¡Capa, pirotecnia, cuatrocientas personas que te odian!
+cuervo(harto): Ya tengo eso. Menos la capa.
+ajolote(picaro): ¿Y si la capa trae capucha?
+cuervo(duda): ...¿De qué color?
+[signo ajolote foco]
+[camara cara ajolote]
+ajolote: Oye. ¿Tú nunca descansas la cara?
+cuervo(duda): ¿Y tú la sonrisa?
+[silencio]
+[camara dos]
+ajolote: Touché, mi pájaro.
+cuervo: Hay una cosa ahí afuera que se alimenta de lo que callas. Llevas la máscara muy llena.
+ajolote: Entonces vacíamela. A golpes, que hablando me da pena.
+--- cuervo bangkok
+[lugar bangkok noche lluvia]
+[pon ajolote -0.8 herido]
+[pon cuervo 0.8 herido]
+ajolote(triste): Tengo miedo de llegar y que el chamaquito ya no despierte.
+cuervo: Ya.
+ajolote(triste): Y tengo miedo de que un día no me salga el brazo.
+cuervo: Ya.
+ajolote: ¿No vas a decir nada?
+cuervo: No. Estoy oyendo.
+[camara cara ajolote]
+ajolote: ...Qué buen rudo eres.
+
+=== La pareja del año | Palestra de Olimpia
+[motivo "Dos compadres contra ella sola. Nunca ha aceptado ayuda, y no piensa empezar hoy." "Marc y Adán creen que nadie debería levantarse sola tantas veces. Se lo van a explicar luchando."]
+[lugar palestra dia polvo]
+[musica palestra]
+[pon oso 0.9]
+[pon mono 2.2]
+[entra ajolote -1.6]
+mono(grita): ¡COMADRE!
+ajolote(grita): ¡COMPADRE!
+oso(serio): Comadre.
+[gag grillos]
+[camara cara oso]
+> Nadie sabía si Adán era compadre de alguien. Nadie se lo discutió.
+[camara dos]
+mono(alegre): Armamos lucha de parejas: Adán y yo contra La Muerte Rosa y su orgullo.
+ajolote(orgullo): ¡Mi orgullo pesa como dos!
+oso(amor): ¿Puedo hacer la quebradora?
+ajolote(miedo): ¡Puede hacer lo que quiera, compadre, pero suavecito!
+oso(pena): No tengo suavecito.
+[gag trombon]
+--- mono+oso palestra
+[lugar palestra atardecer polvo]
+[pon ajolote -0.8 herido]
+[pon oso 0.8 herido]
+[pon mono 1.9 herido]
+ajolote: Creo que perdí una costilla.
+oso(amor): Te la cuido.
+mono: ¡Le vuelve a salir, grandote!
+[camara cara oso]
+oso: ¿Y si un día no?
+[silencio]
+[camara cara ajolote]
+ajolote: Entonces me cargan.
+oso: Sí.
+mono: Obvio, comadre.
+> No se le había ocurrido. En veinte años de levantarse sola, no se le había ocurrido.
+
+=== El árbitro | La estepa
+[motivo "Una mujer con listones le dijo que lo suyo es teatro. Eso en Xochimilco se contesta desde la tercera cuerda." "Tatti no soporta que le aplaudan a alguien más en su estepa. Y menos con máscara."]
+[lugar estepa dia polvo]
+[musica estepa]
+[pon caballo 1.1]
+[entra ajolote -1.5]
+caballo(orgullo): O sea, lo tuyo no es un arte marcial. Es teatro. Y el vestuario... no.
+ajolote(alegre): ¡Gracias!
+[signo caballo gota]
+caballo(harto): No era un cumplido.
+ajolote(picaro): Oye, reina, a ti te decían «coreografía», ¿verdad?
+[camara cara caballo]
+[silencio]
+caballo(pena): ...Qué oso. Sí.
+ajolote: ¿Y te dolían las rodillas en las noches, después de la «coreografía»?
+caballo: Todas.
+[camara dos]
+ajolote: A mí también. Entonces no nos hagamos, colega.
+caballo(risa): Colega.
+[hace caballo taunt]
+caballo(orgullo): Te advierto que yo no sé perder bonito.
+ajolote(grita): ¡NI YO, MI REINA!
+--- caballo estepa viento
+[lugar estepa atardecer polvo]
+[pon ajolote -0.8]
+[pon caballo 0.9 herido]
+caballo(sorpresa): Te aventaste de cabeza. Podrías matarte.
+ajolote: Por eso aplauden.
+caballo(pena): No. Yo creo que aplauden porque a ti sí te importan. Yo ni los volteo a ver.
+[camara cara ajolote]
+ajolote(alegre): ...Lo voy a poner en un cartel. ¿Me das permiso?
+
+=== Máscara contra máscara | Arena Canal
+[motivo "Le quieren quitar la máscara. Debajo está la que no pudo sacar a su mamá del agua." "El Sin Rostro sabe lo que ella piensa cuando se apaga la luz: que abajo de la máscara no hay nadie."]
+[lugar arena tinta]
+[musica acabalo]
+[pon ajolote -1.2]
+[pon eco=ajolote 1.2 sombra "El Sin Rostro"]
+> Volvió a casa por su capa. La arena estaba llena. Nadie aplaudía. Nadie tenía ojos.
+eco: Quítatela.
+ajolote: Gánamela.
+eco: ¿Para qué? Abajo no hay nadie. Tú lo sabes. Si te la quitas, se ve que no hay nadie.
+[camara cara ajolote]
+[silencio]
+ajolote: Abajo hay una señora que vende flores.
+eco: ¿Y quién le aplaude a esa?
+@Xóchitl(grita): ¡YO!
+[camara cara ajolote]
+[aura ajolote]
+[camara dos]
+ajolote(grita): ¡LUCHARÁAAN A DOS DE TRES CAÍDAS!
+--- ajolote~ arena luz:tinta
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0 herido]
+[sonido ovacion]
+@Xóchitl(orgullo): Ya sabía que eras tú.
+[camara cara ajolote]
+ajolote(sorpresa): ¿Desde cuándo?
+@Xóchitl: Desde la cola.
+[gag redoble]
+[camara dos]
+@Xóchitl: ¿Y mi hermanito?
+ajolote: Voy por el agua. Guárdame las flores.
+
+=== La buena | La casa de la marea
+[motivo "La tinta de este señor se llevó a su mamá y durmió a los niños. Hoy es en serio, y se le nota." "En mil años no ha visto regresar nada de lo que se pierde. Quiere que ella le demuestre que se equivoca."]
+[lugar barco atardecer]
+[musica alianza]
+[pon ajolote -0.7]
+[pon rana 1.1]
+rana: ¿Por qué no te la quitas ni para dormir?
+[camara cara ajolote]
+[musica tristeza]
+ajolote: Porque la primera Muerte Rosa fue mi mamá. Sacó a doce del canal. La máscara regresó sola, flotando.
+[silencio]
+ajolote: Si me la quito, se acaba. Si me la pongo, sigue luchando.
+[camara cara rana]
+rana: Entonces somos tres los que vamos.
+[camara dos]
+[objeto carta "Una carta con olor a pino: «Coma algo antes de pelear. Mandé tamales. Firma: el papá de Bruna»."]
+ajolote(rie): ¡Y con tamales!
+[quita]
+[titulo "Alianza: el agua de los dos"]
+[negro]
+[viaja ajolote pasillo]
+[lugar tatami noche]
+[musica tatami]
+[pon pulpo 1.4]
+[entra ajolote -1.4]
+pulpo: Quítate la máscara. Quiero ver a quién voy a derrotar.
+ajolote(picaro): Gánemela, Maestro. A dos de tres caídas.
+pulpo: En mi tatami solo hay una.
+ajolote: Entonces que sea la buena.
+[camara cara pulpo]
+pulpo: ¿Tanto por un premio?
+[camara cara ajolote]
+ajolote(serio): Su tinta llegó a mi canal. Se llevó a mi mamá. Y ahora hay un niño dormido.
+[silencio]
+[camara cara pulpo]
+pulpo: ...No sabía que llegaba tan lejos.
+[camara dos]
+ajolote: Pues ya sabe. Y le toca limpiar.
+pulpo: Primero demuéstrame que lo que se pierde vuelve. Mil años y no lo he visto.
+ajolote(grita): ¡PARA ESO VINE, MAESTRO!
+--- pulpo tatami furia +1
+[lugar tatami amanecer]
+[pon ajolote -0.7 herido]
+[pon pulpo 0.9 herido]
+[sonido ovacion]
+> El réferi contó tres y la casa de la marea entera golpeó el piso.
+pulpo(sorpresa): Te arranqué el brazo.
+ajolote(picaro): Ahorita sale otro.
+[espera 1.5]
+[camara cara pulpo]
+pulpo: ...Vuelve. De verdad vuelve.
+ajolote: Duele un montón. Pero vuelve.
+> Maestro Andre se quedó mirando ese brazo nuevo, chiquito y rosa, como se mira el amanecer.
+pulpo: Ganaste la última hoja. ¿Qué vas a escribir?
+[camara cara ajolote]
+ajolote(pena): Una cosita nada más, Maestro. Una chiquita.
+[escribe ajolote "Que ya no duela"]
+
+=== FIN I | La lucha que no duele
+[mundo ajolote "La lucha que no duele"]
+[lugar arena perfecto ninguno]
+[musica recuerdo]
+[pon ajolote -0.7]
+[pon cuervo 0.9]
+[camara dos]
+ajolote(grita): ¡BUENAS NOCHES, RESPETABLE PÚBLICO!
+[gag grillos]
+> Había cuatrocientas personas. Estaban cómodas. Nada más.
+[ataca cuervo ajolote hp cae]
+[levanta ajolote]
+ajolote(sorpresa): ...No sentí nada.
+cuervo(calma): Yo tampoco. ¿Otra vez?
+[negro]
+[lugar muelle perfecto ninguno]
+[musica recuerdo]
+[pon ajolote 0.7]
+[pon mama=ajolote -0.8 tono:-12 "Su mamá"]
+[camara dos]
+mama(calma): Hola, mija.
+[silencio]
+[camara cara ajolote]
+> Había esperado diez años ese «hola». Buscó adentro las ganas de llorar. No estaban.
+ajolote(calma): Hola, jefa.
+mama(calma): ¿Me extrañaste?
+ajolote(duda): ...No me acuerdo.
+[silencio]
+[camara lejos]
+> Se sentaron juntas en la trajinera, viendo pasar el agua. No dolía nada. No dolía ni tantito. Podían haber sido dos desconocidas.
+[lugar arena perfecto ninguno]
+[musica tristeza]
+[pon ajolote 0]
+> Los domingos hay función. Se cae alguien, se levanta alguien. Nadie grita. Ya nadie tiene que aguantar el lunes, así que a nadie le hace falta el domingo.
+[titulo "Final I: El deseo"]
+
+=== FIN II | El canal despierto
+[mundo ajolote "La lucha que no duele"]
+[lugar arena perfecto ninguno]
+[musica recuerdo]
+[pon ajolote -0.7]
+[pon cuervo 0.9]
+[camara dos]
+ajolote(grita): ¡BUENAS NOCHES, RESPETABLE PÚBLICO!
+[gag grillos]
+> Había cuatrocientas personas. Estaban cómodas. Nada más.
+[ataca cuervo ajolote hp cae]
+[levanta ajolote]
+ajolote(sorpresa): ...No sentí nada.
+cuervo(calma): Yo tampoco. ¿Otra vez?
+> Se cayó nueve veces y se levantó nueve. Nadie llevó la cuenta.
+[camara cara ajolote]
+ajolote(duda): Xóchitl, ¿no vas a gritar?
+@Xóchitl(calma): ¿Para qué? Aquí se levantan todos.
+ajolote: Se me cayó un brazo.
+@Xóchitl(calma): Ah. Bueno.
+[gag trombon]
+ajolote(miedo): ¿Y tu hermanito? ¿Ya despertó?
+[silencio]
+@Xóchitl(calma): No. Pero ya no duele.
+[silencio]
+> Toda la vida quiso que no doliera. Nunca pensó que lo demás se iba a ir con el dolor.
+[aura ajolote]
+[camara bajo ajolote]
+ajolote(grita): ¡PUES DEVUÉLVANME MIS GOLPES! ¡YO ME LOS GANÉ!
+[destello]
+[lugar tatami amanecer]
+[musica tatami]
+[pon ajolote -0.7 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+ajolote(alegre): ¡Ay! ¡Ay, ay, ay! ¡Qué bonito duele!
+pulpo(duda): ¿Estás bien?
+ajolote(rie): ¡No! ¡Vámonos a limpiar canales!
+[negro]
+[lugar muelle dia petalos]
+[musica victoria]
+[pon ajolote -0.6]
+> Con el premio limpiaron los canales. El Maestro trajo ocho escobas y no se quejó. Se quejó un poco.
+@Su hermanito: ¿Tú eres La Muerte Rosa?
+[camara cara ajolote]
+ajolote(pena): No, joven. Yo vendo flores.
+@Xóchitl: Se le ve la cola.
+[gag disco]
+ajolote(harto): Es... de adorno.
+[gag trombon]
+[camara dos]
+[entra pulpo 2.9]
+pulpo(orgullo): Encargué una máscara. Me la hicieron con ocho agujeros. No sé para qué tantos.
+[signo ajolote foco]
+[objeto mascara "Talla única. Más o menos."]
+ajolote(rie): ¡Ya tenemos rudo para el domingo!
+[quita]
+[camara lejos]
+> El agua volvió a estar como para vivir en ella. Los domingos hay función. Pierde alguien, se levanta, y todos hacen como que no sabían que se iba a levantar.
+[titulo "La Muerte Rosa: fin"]
+[negro]
+[lugar arena noche]
+[musica tension]
+[pon ajolote 0]
+[camara lejos]
+> La arena ya estaba vacía cuando alguien aplaudió. Una sola vez. Desde la fila tres.
+ajolote(alegre): ¡Ya cerramos, compadre! ¡Vuelva el domingo!
+[silencio]
+[camara cara ajolote]
+ajolote(miedo): ...¿Compadre?
+> En el asiento quedó un charquito negro. Goteaba hacia el canal.
+[titulo "La marea recuerda"]
+
+=== FIN III | Suelta la cuerda
+[lugar tatami amanecer]
+[musica tatami]
+[pon ajolote -0.7 herido]
+[pon pulpo 0.9 herido]
+[camara dos]
+ajolote(picaro): Fíjese que no, Maestro. Mejor límpieme el canal con escoba. A mí me gusta que duela tantito. Así sé dónde estoy.
+[camara cara pulpo]
+pulpo(serio): Sigues jalando.
+ajolote(duda): ¿Qué cosa?
+pulpo: La cuerda. Tienes las manos cerradas desde que llegaste. ¿A cuántos sacaste esa noche?
+[camara cara ajolote]
+[silencio]
+ajolote(triste): A doce.
+pulpo: ¿Y a cuántos cuentas?
+[silencio]
+ajolote(llora): Me falta una.
+[negro]
+[lugar muelle noche petalos]
+[musica tristeza]
+[pon ajolote 0]
+[camara lejos]
+> Regresó al canal la noche en que los muertos vienen de visita. Había velas, flores, pan y música en todas las trajineras. Menos en la suya. La suya llevaba diez años diciendo «cerrado por función».
+[camara cara ajolote]
+ajolote(triste): Nunca te puse altar, jefa. Es que si te ponía altar...
+[silencio]
+@Xóchitl: Si le pone altar, ya no se levanta.
+ajolote(llora): Ándale, chamaca. Eso mero.
+[silencio]
+@Xóchitl(calma): Mi hermanito y yo le trajimos algo. Y mi tía. Y los de allá.
+[camara lejos]
+[objeto lampara "Doce velas. Una por cada persona que salió del agua."]
+> Se acercaron en silencio, en doce trajineras. El que había salido primero ya tenía canas. La última en salir traía un bebé.
+[camara cara ajolote]
+@La número doce(llora): Se llama Rosa. Como su mamá de usted. Como usted.
+[silencio]
+[camara suelo]
+> Llevaba diez años contando a la que faltaba. Nunca se había dado permiso de contar a los que estaban.
+[quita]
+[camara cara ajolote]
+ajolote(llora): Ya, jefa. Ya salieron todos. Ya puedes descansar.
+[silencio]
+[lamina ajolote verdad]
+> Y abrió las manos.
+[negro]
+[lugar arena noche chispas]
+[musica arena]
+[pon ajolote 0]
+[camara bajo ajolote]
+@Anunciador(grita): ¡Y CON USTEDES... LA MUERTE ROSAAA!
+[sonido ovacion]
+ajolote(grita): ¡BUENAS NOCHES, XOCHIMILCO!
+[camara lejos]
+> Luchó contra un pulpo con una máscara de ocho agujeros. La tiraron nueve veces. A la novena se quedó en la lona un segundo de más, y toda la arena se puso de pie.
+[camara suelo]
+@Público(grita): ¡LEVÁNTATE! ¡LEVÁNTATE! ¡LEVÁNTATE!
+[camara cara ajolote]
+ajolote(amor): ¿Oye, jefa? Ahora me jalan ellos.
+[hace ajolote victory]
+[sonido ovacion]
+[camara lejos]
+[sonido desbloquea]
+> En la fila uno hay un asiento que no se vende. Tiene una vela, un elote y una máscara vieja. Cada domingo, La Muerte Rosa le brinda la primera caída. Las demás, a los vivos.
+[titulo "Final III: La verdad"]
+[espera 1]
+[titulo "La Muerte Rosa: fin"]

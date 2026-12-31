@@ -1,0 +1,101 @@
+=== 5 | El banquete infinito | tope:oso | ¿Cuándo es suficiente?
+[lugar pantano oro]
+[musica pantano]
+[pon rana 0]
+[camara cara rana]
+> Soñó con una torre de cinco pisos hecha de comida. Los escalones eran de tamal.
+rana(amor): Con permiso.
+[gag grillos]
+> Se comió el primer piso. Se comió el segundo. En el tercero, oyó un ruidito.
+@Una vocecita(pena): ¿Va a dejar tantito?
+[camara cara rana]
+rana(sorpresa): ¿Quién anda ahí?
+@Una vocecita: Los del cuarto piso.
+--- cima
+[lugar palestra dia polvo]
+[pon rana -1.2]
+[pon oso 1.2]
+[camara dos]
+oso(miedo): ¿Te vas a comer mi escalón?
+rana(serio): No.
+oso: ¿Y por qué lo estás viendo así?
+rana(pena): Estoy calculando para cuántos alcanza.
+--- final
+[lugar pantano amanecer petalos]
+[musica esperanza]
+[pon rana 0]
+[camara lejos]
+> Repartió lo que quedaba. Alcanzó para todos y sobró un tamal. Se lo dieron a él.
+> Despertó con hambre, como siempre. Pero ese día puso cuarenta y cuatro ollas en vez de cuarenta y tres.
+rana(serio): La última es para el que llegue tarde.
+=== 9 | Los nueve buscapleitos | tope:perro | ¿Por qué siempre te toca a ti?
+[lugar calle dia]
+[musica gimnasio]
+[pon rana 0]
+[camara lejos]
+> En esta torre, en cada piso, alguien le decía algo. «Jitomate». «Gordo». «A ver, muévete».
+rana(calma): Buenas tardes.
+> No contestó ninguna. En el cuarto piso ya le dolía la mandíbula de no contestar.
+@Uno de lentes(risa): ¿Qué, no oyes, panzón?
+[silencio]
+[camara cara rana]
+rana(harto): Oigo perfectamente, joven. Es lo que más trabajo me cuesta.
+--- cima
+[lugar gimnasio noche chispas]
+[pon rana -1.2]
+[pon perro 1.2]
+[camara dos]
+perro(orgullo): ¿Tú eres el que nadie mueve?
+rana(harto): ¿Tú también?
+perro(sorpresa): ¡No, no! ¡Yo vengo a pedirte clases! Pero no me sé otra manera de acercarme.
+[silencio]
+[camara cara rana]
+rana(sorpresa): ...¿Todos querían eso?
+--- final
+[lugar pantano atardecer petalos]
+[musica pantano]
+[pon rana 0]
+[camara cerca rana]
+> Al día siguiente un grandulón le bloqueó el camino. Tenía cara de pleito y los zapatos rotos.
+rana(calma): ¿Ya comiste?
+@El grandulón(sorpresa): ...No.
+rana: Ven. Y me cuentas a quién le estás ganando.
+=== 11 | El día que no salió el sol | tope:pulpo | ¿Quién alumbra al que alumbra?
+[lugar pantano niebla ninguno]
+[musica tension]
+[pon rana 0]
+[camara lejos]
+> Eran las seis. Neil levantó la pierna, la dejó caer, y no amaneció.
+[hace rana shiko]
+[tiembla]
+[silencio]
+[camara cara rana]
+rana(duda): Otra vez.
+[hace rana shiko]
+> Nada. Abajo, el pueblo prendió velas y se puso a esperar. Nadie se quejó. Eso era lo peor.
+rana(serio): Yo voy por él. No se muevan.
+--- cima
+[lugar abismo tinta]
+[musica acabalo]
+[pon rana -1.2]
+[pon eco=rana 1.2 sombra "El sol apagado"]
+[camara dos]
+eco: Ya no puedo. Siempre soy yo. Siempre soy yo el que se para.
+[silencio]
+[camara cara rana]
+rana(triste): Yo también estoy cansado.
+eco(sorpresa): ¿Tú?
+rana: Muchísimo. ¿Nos sentamos?
+--- final
+[lugar pantano amanecer petalos]
+[musica victoria]
+[pon rana 0]
+[camara lejos]
+> Regresó sin el sol, arrastrando los pies, a pedir disculpas.
+> Desde la orilla vio una luz. Eran las velas. Todo el pueblo las había juntado en el círculo. Parecía de día.
+@Ume(alegre): ¡Hermano! ¡Hoy salimos nosotros! ¡Tú duérmete!
+[camara cara rana]
+[silencio]
+rana(llora): ...Cinco minutos.
+[sonido desbloquea]
+> Despertó a las once de la mañana. Afuera había un solazo. Nadie lo había llamado.

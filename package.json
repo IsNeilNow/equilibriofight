@@ -1,0 +1,44 @@
+{
+  "name": "equilibriofight",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "predev": "node scripts/revisa.mjs",
+    "dev": "vite",
+    "start": "npm run dev",
+    "typecheck": "tsc --noEmit",
+    "pretest": "node scripts/imagenes.mjs saca",
+    "test": "vitest run",
+    "prebuild": "node scripts/imagenes.mjs saca",
+    "build": "tsc --noEmit && vite build",
+    "golpes": "node scripts/golpes.mjs",
+    "build:single": "node scripts/imagenes.mjs junta && node scripts/golpes.mjs && vite build --mode single",
+    "reparte": "npm run build:single && node -e \"require('fs').copyFileSync('dist-single/index.html','JUGAR.html')\" && python3 scripts/reparte.py",
+    "preview": "vite preview",
+    "assets": "python3 scripts/arte/empaca.py"
+  },
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "peerjs": "^1.5.5",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0",
+    "trystero": "^0.27.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "peer": "^1.0.2",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.5",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2",
+    "ws": "^8.23.4"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  }
+}

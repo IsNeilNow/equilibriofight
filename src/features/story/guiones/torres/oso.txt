@@ -1,0 +1,94 @@
+=== 5 | El almacén de las cosas perdidas | tope:perro | ¿Qué te llevarías si solo cabe una cosa?
+[lugar palestra noche nieve]
+[musica recuerdo]
+[pon oso 0]
+[camara lejos]
+> Soñó con un almacén de cinco pisos donde estaba todo lo que alguien había perdido. Paraguas. Dientes. Un domingo entero.
+oso(alegre): Qué bonito. ¿Puedo pasar?
+@El encargado(calma): Pase. Pero se sale con una sola cosa.
+[camara cara oso]
+oso(miedo): ¿Una?
+@El encargado: Una.
+[silencio]
+> Adán, que quería mucho a sus cosas, tuvo que sentarse a pensar.
+--- cima
+[lugar gimnasio noche chispas]
+[pon oso -1.2]
+[pon perro 1.2]
+[camara dos]
+perro(harto): ¡Es mía! ¡Yo la vi primero!
+oso(duda): ¿Qué cosa?
+perro(pena): ...No sé. Pero la estaba abrazando muy fuerte, y dije: ha de ser importante.
+oso(calma): Yo también hacía eso.
+--- final
+[lugar palestra amanecer nieve]
+[musica esperanza]
+[pon oso 0]
+[camara cerca oso]
+> Salió con las manos vacías. El encargado le preguntó si no había encontrado nada.
+oso(alegre): Sí. Me encontré con hambre.
+> Despertó. Sacó la foto de cuatro, la vio y la volvió a guardar. Era la única cosa que nunca había sido de otro.
+=== 9 | La nieve que hablaba | tope:tigre | ¿Qué le dirías a tu hija si no tuvieras miedo?
+[lugar palestra hielo nieve]
+[musica tristeza]
+[pon oso 0]
+[camara cerca oso]
+> En esta torre la nieve repetía lo que uno pensaba. Era muy incómodo.
+@La nieve: Ya creció. Ya no se va a acordar.
+oso(triste): Yo no dije eso.
+@La nieve: Lo pensaste fuerte.
+[silencio]
+@La nieve: A lo mejor le caigo mal.
+oso(pena): ...Bueno. Eso sí lo dije.
+--- cima
+[lugar bosque noche nieve]
+[pon oso -1.2]
+[pon tigre 1.2]
+[camara dos]
+tigre(serio): Alto. ¿Contraseña?
+[camara cara oso]
+oso(llora): Bruna, perdón. Me fui para que no aprendieras a ser como yo. Y aprendiste a que tu papá se va.
+[silencio]
+[camara cara tigre]
+tigre(calma): ...Esa no era. Pero pásale, grandote.
+--- final
+[lugar palestra amanecer nieve]
+[musica recuerdo]
+[pon oso 0]
+[camara lejos]
+> Despertó y buscó un lápiz. Se le rompieron tres. Con el cuarto escribió lo de la contraseña, completito, antes de que se le quitara el valor.
+> No la mandó. Pero tampoco la rompió. En él, eso era avanzar nueve pisos.
+=== 11 | El hombre más fuerte | tope:rana | ¿Para qué sirve ser fuerte?
+[lugar palestra tinta nieve]
+[musica tension]
+[pon oso 0]
+[camara bajo oso]
+> En esta torre todos le pedían que cargara algo. Un mueble. Una casa. Una culpa.
+@Alguien: Tú que puedes.
+@Alguien más: Tú que puedes.
+[camara cara oso]
+> Cargó con todo. Siempre decía que sí. Era más fácil que decir a dónde iba.
+oso(harto): Me tengo que ir a mi casa.
+@Alguien: ¿Con todo eso?
+--- cima
+[lugar muelle tinta]
+[musica acabalo]
+[pon oso -1.2]
+[pon eco=oso 1.2 sombra "El que cobraba"]
+[camara dos]
+eco: Tú y yo servimos para apretar.
+oso: No.
+eco: ¿Entonces para qué?
+[silencio]
+[camara cara oso]
+oso(amor): Para que se duerman encima y no se caigan.
+--- final
+[lugar palestra amanecer nieve]
+[musica esperanza]
+[pon oso 0]
+[camara lejos]
+> Fue dejando cosas por la escalera. El mueble. La casa. La culpa la dejó hasta el último, en un lugar donde no estorbara a nadie.
+> Despertó ligero. Se asustó y se tocó los brazos, a ver si todavía los traía.
+oso(alegre): Aquí están.
+[sonido desbloquea]
+> Vacíos. Que es como tienen que estar para abrazar a alguien.
