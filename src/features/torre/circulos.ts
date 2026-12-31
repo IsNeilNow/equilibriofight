@@ -21,7 +21,7 @@ const RIVAL_LIFE = 1.3;
 
 const CIRCLES: readonly Circle[] = [
   { name: 'Los que callaron', rival: 'tigre', stage: 'arrozal', rule: 'Tu rival llega con dos barras cargadas.', rules: { meter: [0, 200] } },
-  { name: 'Los que corrieron', rival: 'caballo', stage: 'estepa', rule: 'El viento sopla en tu contra.', rules: { wind: 0.02 } },
+  { name: 'Los que corrieron', rival: 'caballo', stage: 'estepa', rule: 'El viento sopla en tu contra.', rules: { wind: -0.02 } },
   { name: 'Los que presumieron', rival: 'mono', stage: 'roda', rule: 'Tienes 45 segundos. Si se acaban, pierdes.', rules: { timeWinner: 1 }, seconds: 45 },
   { name: 'Los que cerraron la puerta', rival: 'panda', stage: 'templo', rule: 'Aguanta mucho más de lo que crees.', rules: { vitality: [1, 1.6] } },
   { name: 'Los que cobraron', rival: 'oso', stage: 'palestra', rule: 'Es enorme.', rules: { vitality: [1, 1.5] }, scale: 1.18 },
@@ -46,7 +46,7 @@ export function circleConfig(hero: CharacterId, tone: Tone, index: number, life:
   return {
     mode: 'historia', players: [hero, rival], stage, mood: 'guerra', weather: 'brasas', opponent: 'cpu', difficulty: 'infierno', roundSeconds: seconds ?? 99,
     rules: { ...DEFAULT_RULES, ...rules, rounds: 1, vitality: [1, vitality], start: [Math.min(life, rules.start?.[0] ?? 1), rules.start?.[1] ?? 1] },
-    looks: [{ tone }, { ink: true, scale: scale ?? 1 }], label: `Círculo ${index + 1} de ${CIRCLES.length}`,
+    looks: [{ tone }, { ink: true, scale: scale ?? 1 }], oneTake: true, label: `Círculo ${index + 1} de ${CIRCLES.length}`,
   };
 }
 export const lifeAfter = (life: number): number => Math.min(1, life + REST);

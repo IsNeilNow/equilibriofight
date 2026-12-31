@@ -16,10 +16,12 @@ export interface Door {
 export interface Caller { readonly onLink: (link: Link) => void; /** Ese código ya lo está usando otra sala. */ readonly onTaken?: () => void }
 
 const APP = 'equilibriofight';
-/** Ayudan a cada computadora a saber por dónde se le llega; los dos últimos reenvían si no hay manera de hablar directo. */
+/**
+ * Ayudan a cada computadora a saber por dónde se le llega. No reenvían nada: si las dos redes son muy cerradas, no hay conexión.
+ * Los reenvíos gratuitos de PeerJS (eu-0 y us-0.turn.peerjs.com) ya no existen; para tener uno hace falta una cuenta propia, y va aquí.
+ */
 const HELPERS: RTCIceServer[] = [
   { urls: ['stun:stun.l.google.com:19302', 'stun:stun1.l.google.com:19302', 'stun:stun.cloudflare.com:3478'] },
-  { urls: ['turn:eu-0.turn.peerjs.com:3478', 'turn:us-0.turn.peerjs.com:3478'], username: 'peerjs', credential: 'peerjsp' },
 ];
 
 /** Solo para las pruebas: lugares en esta misma computadora en vez de los públicos. */

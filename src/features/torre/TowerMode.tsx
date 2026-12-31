@@ -2,6 +2,7 @@ import { useCallback, useEffect, useState } from 'react';
 import { backdropLayers, poseUrl } from '../../shared/lib/assets';
 import { getSettings, updateSettings } from '../../shared/lib/settings';
 import { Choices, Screen, SlantButton } from '../../shared/ui/controls';
+import { LeaveDialog } from '../../shared/ui/LeaveDialog';
 import { Icon } from '../../shared/ui/Icon';
 import { Portrait, SelectIcon } from '../../shared/ui/Portrait';
 import { audio } from '../audio/audioEngine';
@@ -64,28 +65,34 @@ function TowerView({ view, go, onExit }: { view: View; go: (next: View) => void;
       const tale = towerTale(climb.hero, climb.size);
       const steps = part === 'intro' ? tale.intro : part === 'cima' ? tale.summit : tale.end;
       const next: View = part === 'intro' ? { at: 'mapa', climb } : part === 'cima' ? fightOn(climb) : { at: 'despierta', climb };
-      return <SceneScreen key={part} chronicle={packOf(climb.hero)} steps={steps} label={`${TOWERS[climb.size].name}: ${tale.title}`} onDone={() => go(next)} onExit={() => go({ at: 'torres', hero: climb.hero, tone: climb.tone })} />;
+      return <SceneScreen key={part} chronicle={packOf(climb.hero)} steps={steps} label={`${TOWERS[climb.size].name}: ${tale.title}`} onDone={() => go(next)} onExit={() => go(part === 'intro' ? { at: 'torres', hero: climb.hero, tone: climb.tone } : part === 'cima' ? { at: 'mapa', climb } : next)} />;
     }
     case 'mapa': return <TowerMap climb={view.climb} onFight={() => go(enter(view.climb))} onExit={() => go({ at: 'torres', hero: view.climb.hero, tone: view.climb.tone })} />;
     case 'pelea': {
       const { climb, config } = view;
-      return <FightScreen config={config} exitLabel="Salir a la torre" onExit={() => go({ at: 'mapa', climb })} onFinish={(result) => go(afterFloor(climb, config, result))} />;
+      return <FightScreen config={config} exitLabel={climb.wakes === null ? 'Salir a la torre' : 'Rendirse: cuenta como caída'} onExit={() => go(climb.wakes === null ? { at: 'mapa', climb } : fall(climb))} onFinish={(result) => go(afterFloor(climb, config, result))} />;
     }
     case 'cae': return <Fallen climb={view.climb} onAgain={() => go({ at: 'mapa', climb: { ...view.climb, floor: 0, wakes: TOWERS[view.climb.size].wakes, fell: false } })} onExit={() => go({ at: 'torres', hero: view.climb.hero, tone: view.climb.tone })} />;
     case 'despierta': return <Awake climb={view.climb} onNext={() => go({ at: 'torres', hero: view.climb.hero, tone: view.climb.tone })} onExit={onExit} />;
   }
 }
 
+/** Una caída menos; con la última, se despierta. */
+function fall(climb: Climb): View {
+  const { wakes } = climb;
+  if (wakes !== null && wakes <= 1) return { at: 'cae', climb };
+  return { at: 'mapa', climb: { ...climb, wakes: wakes === null ? null : wakes - 1, fell: true } };
+}
+
 function afterFloor(climb: Climb, config: FightConfig, result: FightResult): View {
-  const { hero, size, floor, difficulty, wakes } = climb;
+  const { hero, size, floor, difficulty } = climb;
   const won = result.winner === 0;
   const cleared = won && floor + 1 >= size;
   noteFight(config, result, won);
   recordFight({ won, clean: result.roundsLost === 0, fatality: result.fatality !== null, throws: result.throws, combo: result.combo, tower: cleared, summit: cleared && isSummit(size, difficulty) });
   if (cleared) { clearTower(hero, size); return { at: 'sueno', part: 'final', climb }; }
   if (won) return { at: 'mapa', climb: { ...climb, floor: floor + 1, fell: false } };
-  if (wakes !== null && wakes <= 1) return { at: 'cae', climb };
-  return { at: 'mapa', climb: { ...climb, wakes: wakes === null ? null : wakes - 1, fell: true } };
+  return fall(climb);
 }
 
 const DIFFICULTY = CHOICES.map((value) => ({ value, label: DIFFICULTIES[value].label }));
@@ -125,8 +132,10 @@ function TowerMap({ climb, onFight, onExit }: { climb: Climb; onFight: () => voi
   const floors = floorsOf(hero, size);
   const now = floors[floor]!;
   const rival = getCharacter(now.rival);
+  const [leaving, setLeaving] = useState(false);
+  const stay = useCallback(() => setLeaving(false), []);
   return (
-    <Screen title={TOWERS[size].name} onBack={onExit} aside={wakes === null ? `Piso ${floor + 1} de ${size}` : `Te ${wakes === 1 ? 'queda' : 'quedan'} ${wakes} ${wakes === 1 ? 'caída' : 'caídas'}`}>
+    <Screen title={TOWERS[size].name} onBack={() => { if (floor > 0) setLeaving(true); else onExit(); }} aside={wakes === null ? `Piso ${floor + 1} de ${size}` : `Te ${wakes === 1 ? 'queda' : 'quedan'} ${wakes} ${wakes === 1 ? 'caída' : 'caídas'}`}>
       <div className="tower torre" data-size={size} style={{ '--cielo': backdropLayers(now.stage).join(', ') } as React.CSSProperties}>
         <ol className="tower__steps torre__pisos">
           {floors.map((f, i) => (
@@ -147,6 +156,7 @@ function TowerMap({ climb, onFight, onExit }: { climb: Climb; onFight: () => voi
           </div>
         </section>
       </div>
+      {leaving && <LeaveDialog title="¿Despertar ya?" stay="Seguir subiendo" leave="Dejar la torre" onStay={stay} onLeave={onExit}>Vas en el piso {floor + 1} de {size}. Si te vas, la próxima vez empiezas desde abajo.</LeaveDialog>}
     </Screen>
   );
 }

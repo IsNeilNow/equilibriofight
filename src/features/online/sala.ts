@@ -41,6 +41,8 @@ const LOOK_FOR_MS = 45_000;
 const GREET_WITHIN_MS = 8000;
 /** Cada cuánto se repite el saludo mientras no contesten. */
 const KNOCK_MS = 350;
+/** Al mismo rival se le puede encontrar por dos caminos: si uno dice «llena», quizá el otro ya viene con «pasa». */
+const SECOND_WAY_MS = 1500;
 const BEAT_MS = 2000;
 /** Con el canal abierto llega algo cada dos segundos; tanto silencio es que ya no está. */
 const SILENCE_MS = 14_000;
@@ -149,13 +151,15 @@ export class Sala {
   private greet(link: Link): void {
     if (this.link) { link.say({ k: 'llena' }); setTimeout(() => link.close(), 400); return; }
     const host = this.room.side === 0;
+    const { attempt } = this;
+    const current = (): boolean => attempt === this.attempt;
     // Mi lado del canal puede abrir antes que el suyo, y lo que se diga entonces se pierde: se saluda hasta que conteste.
     const knocking = host ? undefined : setInterval(() => link.say(this.greeting('hola')), KNOCK_MS);
     const calm = (): void => { clearTimeout(impatient); clearInterval(knocking); };
     const impatient = setTimeout(() => { calm(); link.close(); }, GREET_WITHIN_MS);
     link.onClosed = calm;
     link.onMessage = (message) => {
-      if (message.k === 'llena' && !host) { calm(); if (!this.link) this.fail('Esa sala ya está llena: solo caben dos.'); return; }
+      if (message.k === 'llena' && !host) { calm(); setTimeout(() => { if (current() && !this.link) this.fail('Esa sala ya está llena: solo caben dos.'); }, SECOND_WAY_MS); return; }
       if (message.k !== (host ? 'hola' : 'pasa')) return;
       calm();
       // El mismo rival puede tocar por los dos caminos: se queda el primero.
@@ -163,7 +167,7 @@ export class Sala {
       if (host) link.say(this.greeting('pasa'));
       if (message.version !== RELEASE) {
         const trouble = `Tu rival tiene la versión ${cleanName(message.version, 'desconocida')} del juego y tú la ${RELEASE}. Los dos necesitan la misma.`;
-        setTimeout(() => { link.close(); this.fail(trouble); }, 300);
+        setTimeout(() => { link.close(); if (current()) this.fail(trouble); }, 300);
         return;
       }
       this.settle(link, cleanName(message.nombre), message.gusto);
@@ -268,4 +272,6 @@ export class Sala {
 type Fight = Omit<Bout, 'n' | 'seed' | 'roundSeconds' | 'rules'>;
 
 export const sala = new Sala();
+// Si cierra la pestaña o recarga, se despide: el otro se entera al momento y no tras un largo silencio.
+if (typeof window !== 'undefined') window.addEventListener('pagehide', () => { if (sala.look().phase !== 'puerta') sala.leave(); });
 export const useSala = (): Room => useSyncExternalStore(sala.subscribe, sala.look);

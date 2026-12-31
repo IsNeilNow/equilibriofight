@@ -240,7 +240,7 @@ describe('la sala', () => {
     // La puerta de la sala ya cerró, pero el aviso pudo venir en camino.
     (host as unknown as { greet(link: Link): void }).greet(ends[0]);
     knocks.at(-1)!.caller.onLink(ends[1]);
-    await vi.advanceTimersByTimeAsync(60);
+    await vi.advanceTimersByTimeAsync(1700);
     expect(third.look().trouble).toContain('llena');
     expect(host.look().phase).toBe('eleccion');
     host.leave(); guest.leave(); third.forget();
@@ -248,6 +248,23 @@ describe('la sala', () => {
     await vi.advanceTimersByTimeAsync(46_000);
     expect(third.look()).toMatchObject({ phase: 'puerta', broken: false });
     expect(third.look().trouble).toContain('No encontré la sala ZZZZZ');
+  });
+
+  it('si el mismo rival aparece por dos caminos, un «llena» que se adelanta no echa a nadie', async () => {
+    const { host, guest, knocks, cable } = pairOfRooms();
+    host.create('KRT7X'); guest.join('KRT7X');
+    await vi.advanceTimersByTimeAsync(5);
+    const call = (isHost: boolean): Caller => knocks.find((k) => k.host === isHost)!.caller;
+    const [first, second] = [cable(), cable()];
+    // Por el segundo camino contestan «llena» antes de que llegue el «pasa» del primero.
+    call(false).onLink(second[1]);
+    second[0].say({ k: 'llena' });
+    await vi.advanceTimersByTimeAsync(20);
+    expect(guest.look().trouble).toBeNull();
+    call(true).onLink(first[0]); call(false).onLink(first[1]);
+    await vi.advanceTimersByTimeAsync(2500);
+    expect([host.look().phase, guest.look().phase]).toEqual(['eleccion', 'eleccion']);
+    host.leave(); guest.leave();
   });
 
   it('lo que llega roto no pasa', async () => {

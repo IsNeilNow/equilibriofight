@@ -40,9 +40,11 @@ export interface FightConfig {
   readonly label?: string;
   /** Pelea entre dos computadoras: con qué arranca y por dónde llegan los botones del otro. */
   readonly online?: { readonly seed: number; readonly net: NetPlay };
+  /** Las caídas se cuentan: no se puede volver a empezar desde la pausa. */
+  readonly oneTake?: boolean;
 }
 
-/** Cómo le fue a quien juega (lado 1). */
+/** Cómo le fue a quien juega: el lado 1 o, en línea, el que le tocó. */
 export interface FightResult {
   readonly winner: Side;
   /** Vida que le quedó, 0..1. */
@@ -119,7 +121,10 @@ export interface HudState {
   readonly banner: Banner | null;
   readonly words: LastWords | null;
   readonly cinematic: boolean;
+  /** Toca dictar sentencia, y la dicta quien juega aquí. */
   readonly finish: boolean;
+  /** De qué lado está quien juega en esta pantalla. */
+  readonly side: Side;
   readonly bloodRush: number;
   readonly report: MoveReport | null;
   readonly inputs: readonly string[];
@@ -372,6 +377,10 @@ export class FightSession {
   }
 
   private get net(): NetPlay | null { return this.options.config.online?.net ?? null; }
+  /** De qué lado está quien juega en esta pantalla. */
+  private get me(): Side { return this.net?.side ?? 0; }
+  /** Entre dos personas en el mismo equipo, los dos lados son de casa. */
+  private isMine(side: Side): boolean { return side === this.me || (this.options.config.opponent === 'humano' && !this.net); }
 
   /** Los botones de los dos para el cuadro que sigue; null si falta que lleguen los del otro. */
   private hands(): readonly [InputMask, InputMask] | null {
@@ -425,7 +434,8 @@ export class FightSession {
   private readonly feats: { throws: number; combo: number; holds: [unknown, unknown] } = { throws: 0, combo: 0, holds: [null, null] };
   private countFeats(): void {
     const { feats, state: { fighters } } = this;
-    for (const side of this.options.config.opponent === 'humano' ? ([0, 1] as const) : ([0] as const)) {
+    for (const side of [0, 1] as const) {
+      if (!this.isMine(side)) continue;
       const { action } = fighters[side];
       // El mismo agarre se ve durante muchos cuadros: cuenta una vez.
       if (action.kind === 'attack' && action.grabbed && feats.holds[side] !== action) { feats.holds[side] = action; feats.throws++; }
@@ -475,7 +485,9 @@ export class FightSession {
   }
 
   private result(winner: Side): FightResult {
-    const { fighters: [hero, rival] } = this.state;
+    const me = this.me;
+    const hero = this.state.fighters[me];
+    const rival = this.state.fighters[me === 0 ? 1 : 0];
     return { winner, life: Math.max(0, hero.hp / hero.maxHp), roundsLost: rival.wins, bySuper: winner === 0 && this.lastKind === 'super', fatality: this.fatality, said: this.said, throws: this.feats.throws, combo: this.feats.combo, lost: this.state.fighters[winner === 0 ? 1 : 0].lost };
   }
 
@@ -539,8 +551,7 @@ export class FightSession {
         const detail = findTagline(id, event.cinematic === 'oculto' ? 'oculto' : 'definitivo');
         this.show(event.title, event.cinematic === 'ultimate' ? 'oro' : 'sangre', event.cinematic === 'oculto' ? 95 : 75, { artist, ...(detail && { detail }) });
         const { secrets } = getSettings();
-        const mine = this.net ? event.attacker === this.net.side : event.attacker === 0 || this.options.config.opponent === 'humano';
-        if (event.cinematic === 'oculto' && mine && !secrets.includes(id)) { updateSettings({ secrets: [...secrets, id] }); audio.unlockSecret(); }
+        if (event.cinematic === 'oculto' && this.isMine(event.attacker) && !secrets.includes(id)) { updateSettings({ secrets: [...secrets, id] }); audio.unlockSecret(); }
         break;
       }
       case 'charge': {
@@ -601,7 +612,7 @@ export class FightSession {
     return {
       rounds: state.rules.rounds, label: this.options.config.label ?? null,
       seconds: state.timerEnabled ? Math.max(0, Math.ceil(state.timer / FPS)) : null, fighters: [read(0), read(1)], banner: this.banner?.banner ?? null, words: this.talking?.words ?? null,
-      cinematic: state.phase.kind === 'cinematic', finish: state.phase.kind === 'finish', bloodRush: this.bloodRush, report: this.report, inputs: this.inputs,
+      cinematic: state.phase.kind === 'cinematic', finish: state.phase.kind === 'finish' && this.isMine(state.phase.winner), side: this.me, bloodRush: this.bloodRush, report: this.report, inputs: this.inputs,
       net: this.net && { ping: this.net.ping, waiting: this.net.waiting, rival: this.net.names[this.net.side === 0 ? 1 : 0] },
     };
   }

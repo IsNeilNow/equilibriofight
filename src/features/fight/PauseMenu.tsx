@@ -14,10 +14,11 @@ interface PauseMenuProps {
   readonly character: CharacterId;
   readonly tone?: Tone | undefined;
   readonly onResume: () => void;
-  readonly onRestart: () => void;
+  /** Sin esto no se puede reiniciar: en línea, o donde las caídas se cuentan. */
+  readonly onRestart?: (() => void) | undefined;
   readonly onExit: () => void;
   readonly exitLabel: string;
-  /** Entre dos computadoras no se puede detener ni reiniciar. */
+  /** Entre dos computadoras no se puede detener. */
   readonly online?: boolean;
 }
 
@@ -35,7 +36,7 @@ export function PauseMenu({ character, tone, onResume, onRestart, onExit, exitLa
           <SlantButton onClick={() => setPanel('movimientos')}>Lista de movimientos</SlantButton>
           <SlantButton onClick={() => setPanel('controles')}>Controles</SlantButton>
           <SlantButton onClick={() => setPanel('opciones')}>Audio y gráficos</SlantButton>
-          {!online && <SlantButton onClick={onRestart}>Reiniciar combate</SlantButton>}
+          {!online && onRestart && <SlantButton onClick={onRestart}>Reiniciar combate</SlantButton>}
           <SlantButton onClick={onExit}>{exitLabel}</SlantButton>
         </div>
       )}

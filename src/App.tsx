@@ -73,7 +73,7 @@ function finishFight({ config }: Extract<GameState, { at: 'combate' }>, result: 
   const mine = config.online ? winner === config.online.net.side : winner === 0 || config.opponent === 'humano';
   if (config.mode !== 'practica') {
     noteFight(config, result, mine);
-    recordFight({ won: mine, clean: winner === 0 && roundsLost === 0 && mine, fatality: fatality !== null && (mine || !config.online), throws, combo });
+    recordFight({ won: mine, clean: mine && roundsLost === 0 && (winner === 0 || config.online !== undefined), fatality: fatality !== null && (mine || !config.online), throws, combo });
   }
   return { at: 'resultado', config, winner, fatality, said, lost };
 }
@@ -185,7 +185,7 @@ export function App() {
   const [state, dispatch] = useReducer(reducer, START);
   const [origin, setOrigin] = useState<MenuTarget>('historia');
   const { overlay, run } = useTransition();
-  const go = useCallback((next: GameState): void => run(transitionTo(next), () => dispatch(next)), [run]);
+  const go = useCallback((next: GameState): void => run(transitionTo(next), () => dispatch(next), next.at === 'resultado' || (next.at === 'combate' && next.config.online !== undefined)), [run]);
   useEffect(startNavigation, []);
   useEffect(startFeedback, []);
   useEffect(() => {

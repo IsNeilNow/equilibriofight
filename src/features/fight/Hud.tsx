@@ -106,7 +106,7 @@ export function Hud({ session, training, filming }: { session: FightSession; /**
   const [left, right] = hud.fighters;
   return (
     <div className={`hud${hud.cinematic || filming ? ' hud--cinematic' : ''}${hud.words ? ' hud--palabras' : ''}`}>
-      <div className="hud__blood" style={{ opacity: Math.max(hud.bloodRush, left.tier === 'critico' && !hud.cinematic ? 0.32 : 0) }} />
+      <div className="hud__blood" style={{ opacity: Math.max(hud.bloodRush, hud.fighters[hud.side].tier === 'critico' && !hud.cinematic ? 0.32 : 0) }} />
       <div className="hud__bars-cine" aria-hidden="true" />
       <div className="hud__top">
         <LifeBar fighter={left} side="izq" rounds={hud.rounds} twins={left.id === right.id} />

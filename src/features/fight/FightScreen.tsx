@@ -70,6 +70,7 @@ export function FightScreen({ config, onFinish, onExit, exitLabel = 'Salir al me
   const [splash, setSplash] = useState(true);
   const [load, setLoad] = useState<{ readonly part: number; readonly what: string }>({ part: 0, what: 'Trayendo los dibujos' });
   const session = useFightSession(container, config, () => { if (!splash) setPaused((p) => !p); }, onFinish, () => setReady(true), (part, what) => setLoad({ part, what }));
+  const me = config.online?.net.side ?? 0;
   const isTraining = config.mode === 'practica';
   const sentence = useSentenceSequence(session);
   useAnnouncer(session, sentence, config);
@@ -91,7 +92,7 @@ export function FightScreen({ config, onFinish, onExit, exitLabel = 'Salir al me
       {session && !paused && !splash && <Hud session={session} training={isTraining ? <TrainingPanel options={training} onChange={setTraining} /> : null} filming={sentence.phase !== 'idle'} />}
       {!paused && !splash && <SentenceOverlay sentence={sentence} config={config} />}
       {!paused && !splash && <button type="button" className="fight__pause" onClick={() => setPaused(true)}>{config.online ? 'Menú' : 'Pausa'} <kbd>Esc</kbd></button>}
-      {paused && <PauseMenu character={config.players[0]} tone={config.looks?.[0].tone} onResume={() => setPaused(false)} onRestart={restart} onExit={onExit} exitLabel={config.online ? 'Abandonar la pelea' : exitLabel} online={!!config.online} />}
+      {paused && <PauseMenu character={config.players[me]} tone={config.looks?.[me].tone} onResume={() => setPaused(false)} onRestart={config.oneTake ? undefined : restart} onExit={onExit} exitLabel={config.online ? 'Abandonar la pelea' : exitLabel} online={!!config.online} />}
     </main>
   );
 }

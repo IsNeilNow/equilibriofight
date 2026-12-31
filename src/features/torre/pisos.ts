@@ -68,6 +68,6 @@ export function floorConfig(hero: CharacterId, tone: Tone, size: TowerSize, floo
   const rules: MatchRules = { ...DEFAULT_RULES, start: [twist === 'herido' ? 0.75 : 1, 1], vitality: [1, giant ? 1.2 : ink ? 1.15 : 1], meter: [0, twist === 'furia' ? 200 : 0], timeWinner: twist === 'reloj' ? 1 : null, wind: twist === 'viento' ? 0.016 : 0 };
   return {
     mode: 'historia', players: [hero, rival], stage, mood, ...(weather && { weather }), opponent: 'cpu', difficulty: floorDifficulty(difficulty, floor, size), roundSeconds: twist === 'reloj' ? 50 : roundSeconds, rules,
-    looks: [{ tone }, { ink, scale: giant ? 1.15 : 1 }], label: `Piso ${floor + 1} de ${size}`,
+    looks: [{ tone }, { ink, scale: giant ? 1.15 : 1 }], label: `Piso ${floor + 1} de ${size}`, oneTake: TOWERS[size].wakes !== null,
   };
 }

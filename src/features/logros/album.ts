@@ -92,14 +92,16 @@ const PAIRS: Readonly<Record<string, string>> = { 'ajolote>rana': 'anfibio', 'pe
 export function noteFight(config: FightConfig, result: FightResult, mine: boolean, now: Date = new Date()): void {
   const marks = new Set(current.marks);
   if (mine) {
-    const [hero, rival] = config.players;
+    const side = config.online?.net.side ?? 0;
+    const other = side === 0 ? 1 : 0;
+    const [hero, rival] = [config.players[side], config.players[other]];
     if (config.opponent === 'cpu' || config.online) {
       if (result.life >= 0.999 && result.roundsLost === 0) marks.add('sin-rasguno');
       else if (result.life >= 0.975) marks.add('casi-perfecto');
       if (result.life <= 0.05) marks.add('ultimo-aliento');
       if (config.difficulty === 'leyenda' && !config.online) marks.add('leyenda');
       const pair = PAIRS[`${hero}>${rival}`];
-      if (pair && !config.looks?.[1].ink) marks.add(pair);
+      if (pair && !config.looks?.[other].ink) marks.add(pair);
       if (hero === rival) marks.add('espejo');
     }
     if (config.online) marks.add('en-linea');

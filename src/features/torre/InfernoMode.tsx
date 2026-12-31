@@ -1,6 +1,7 @@
 import { useCallback, useEffect, useState } from 'react';
 import { backdropLayers, poseUrl } from '../../shared/lib/assets';
 import { Screen, SlantButton } from '../../shared/ui/controls';
+import { LeaveDialog } from '../../shared/ui/LeaveDialog';
 import { Icon } from '../../shared/ui/Icon';
 import { SelectIcon } from '../../shared/ui/Portrait';
 import { audio } from '../audio/audioEngine';
@@ -48,7 +49,7 @@ function InfernoView({ view, go, onExit }: { view: View; go: (next: View) => voi
     case 'escena': {
       const { descent, part } = view;
       const next: View = part === 'intro' ? { at: 'mapa', descent } : part === 'summit' ? fightOn(descent) : { at: 'sale', descent };
-      return <SceneScreen key={part} chronicle="infierno" steps={infernoTale(descent.hero)[part]} label="Infierno" onDone={() => go(next)} onExit={() => go({ at: 'puerta' })} />;
+      return <SceneScreen key={part} chronicle="infierno" steps={infernoTale(descent.hero)[part]} label="Infierno" onDone={() => go(next)} onExit={() => go(part === 'intro' ? { at: 'puerta' } : part === 'summit' ? { at: 'mapa', descent } : next)} />;
     }
     case 'mapa': return <Pit descent={view.descent} onFight={() => go(view.descent.circle === CIRCLE_COUNT - 1 ? { at: 'escena', part: 'summit', descent: view.descent } : fightOn(view.descent))} onExit={() => go({ at: 'puerta' })} />;
     case 'pelea': {
@@ -110,8 +111,10 @@ function Gate({ onEnter, onExit }: { onEnter: () => void; onExit: () => void }) 
 function Pit({ descent, onFight, onExit }: { descent: Descent; onFight: () => void; onExit: () => void }) {
   const circles = circlesOf(descent.hero);
   const now = circles[descent.circle]!;
+  const [leaving, setLeaving] = useState(false);
+  const stay = useCallback(() => setLeaving(false), []);
   return (
-    <Screen title="Infierno" onBack={onExit} aside={`Círculo ${descent.circle + 1} de ${CIRCLE_COUNT}`}>
+    <Screen title="Infierno" onBack={() => { if (descent.circle > 0) setLeaving(true); else onExit(); }} aside={`Círculo ${descent.circle + 1} de ${CIRCLE_COUNT}`}>
       <div className="pozo" style={{ '--fondo': backdropLayers(now.stage).join(', ') } as React.CSSProperties}>
         <ol className="pozo__circulos">
           {circles.map((c, i) => <li key={c.name} data-state={i < descent.circle ? 'vencido' : i === descent.circle ? 'actual' : 'pendiente'}><SelectIcon id={c.rival} /><span>{i <= descent.circle ? c.name : '…'}</span></li>)}
@@ -124,6 +127,7 @@ function Pit({ descent, onFight, onExit }: { descent: Descent; onFight: () => vo
           <SlantButton tone="principal" icon="jugar" autoFocus onClick={onFight}>Seguir bajando</SlantButton>
         </section>
       </div>
+      {leaving && <LeaveDialog title="¿Subir ya?" stay="Seguir aquí abajo" leave="Rendirme y subir" onStay={stay} onLeave={onExit}>Vas en el círculo {descent.circle + 1} de {CIRCLE_COUNT}. Aquí no se guarda la partida: si subes, empiezas otra vez desde el primero.</LeaveDialog>}
     </Screen>
   );
 }
