@@ -21,6 +21,7 @@ import type { NetPlay } from '../online/duelo';
 import { startMetronome } from '../online/metronomo';
 import { getSettings, updateSettings } from '../../shared/lib/settings';
 import { InputReader, type Bindings } from './bindings';
+import { Smoother } from './suavizado';
 
 export type DummyBehavior = 'quieto' | 'agachado' | 'saltar' | 'bloquear' | 'bloquear-tras-golpe' | 'cpu';
 
@@ -194,6 +195,9 @@ export class FightSession {
   private disposed = false;
   private last = 0;
   private accumulator = 0;
+  private readonly smoother = new Smoother();
+  /** Entre qué dos cuadros de la pelea se está dibujando: 1 = el último. */
+  private part = 1;
   private slowmo = 0;
   /** En qué parte va la sentencia y desde cuándo. Mientras dura, nadie controla a nadie. */
   private sentence: SentencePhase = 'idle';
@@ -339,16 +343,21 @@ export class FightSession {
     if (this.paused || !this.started) {
       const realDelta = this.elapsed(now) / STEP_MS;
       // En pausa no avanza nada: las viñetas y la cámara de un especial siguen donde se quedaron.
-      this.renderer.render(this.state, 0, this.paused ? 0 : realDelta);
+      this.paint(0, this.paused ? 0 : realDelta);
       return;
     }
     const { realDelta, speed } = this.advance(now);
     // Al animar se usa el tiempo real escalado: la cámara lenta se ve fluida aunque la lógica vaya a saltos.
-    this.renderer.render(this.state, realDelta * speed, realDelta);
+    this.part = this.smoother.helps(speed) ? this.accumulator / STEP_MS : 1;
+    this.paint(realDelta * speed, realDelta);
     if (this.sinceHud < HUD_EVERY) return;
     this.sinceHud = 0;
     this.publish();
   };
+
+  private paint(delta: number, realDelta: number): void {
+    this.smoother.between(this.state, this.part, () => this.renderer.render(this.state, delta, realDelta));
+  }
 
   /** Milisegundos desde la última vez. */
   private elapsed(now: number): number {
@@ -364,7 +373,9 @@ export class FightSession {
     const tempo = PHASE_TEMPO[this.sentence];
     const speed = (tempo < 1 ? tempo : this.slowmo > 0 ? KO_SPEED : 1) * (this.net?.pace ?? 1);
     this.slowmo = Math.max(0, this.slowmo - realDelta);
-    this.accumulator = Math.min(this.accumulator + elapsed * speed, STEP_MS * MAX_CATCH_UP);
+    // En línea cada quien lleva su reloj: ahí no se redondea.
+    const beat = this.smoother.beat(elapsed, STEP_MS);
+    this.accumulator = Math.min(this.accumulator + (this.net ? elapsed : beat) * speed, STEP_MS * MAX_CATCH_UP);
     let stalled = false;
     while (this.accumulator >= STEP_MS) {
       if (!this.tick()) { stalled = true; this.accumulator = STEP_MS; break; }
@@ -414,6 +425,7 @@ export class FightSession {
     if (!hands) return false;
     const [p1, p2] = hands;
     this.recordInputs(p1);
+    this.smoother.remember(this.state);
     this.tell(stepMatch(this.state, hands));
     const fixed = this.net?.settle(this.state);
     if (fixed) this.adopt(fixed);

@@ -125,3 +125,32 @@ export function Hud({ session, training, filming }: { session: FightSession; /**
     </div>
   );
 }
+
+/** Todo lo que el marcador puede llegar a enseñar, a la vez. */
+const EVERYTHING = { player: null, hp: 0.6, recoverable: 0.7, guard: 0.3, meter: 250, wins: 1, max: 0.5, awake: true, tier: 'alto', body: 'hrpshrpshrpshrps', combo: { hits: 8, damage: 120 }, note: 'Torso ya herido: duele más' } as const;
+/**
+ * El marcador completo, para el ensayo general (`flow/Ensayo.tsx`): así el primer combo, el primer aviso y el primer súper no
+ * detienen la pelea mientras la tarjeta aprende a pintarlos.
+ */
+export function HudRehearsal({ players }: { players: readonly [FighterHud['id'], FighterHud['id']] }) {
+  const [left, right] = players.map((id, i): FighterHud => ({ ...EVERYTHING, id, tone: 0, name: 'Ensayo', ink: false, hp: i ? 0.2 : 0.6 })) as [FighterHud, FighterHud];
+  // Una barra llena, una a medias y una casi vacía se pintan de tres maneras distintas.
+  const whole = { hp: 1, recoverable: 1, guard: 1, meter: 40, max: 0, awake: false, tier: 'ileso', body: 's'.repeat(16) } as const;
+  return (
+    <>
+      {(['', 'fight--noir'] as const).map((look) => (
+        <div key={look} className={look}>
+          <div className="hud">
+            <div className="hud__blood" style={{ opacity: 0.32 }} />
+            <div className="hud__top"><LifeBar fighter={{ ...left, ...whole }} side="izq" rounds={2} twins={false} /><div className="reloj"><i /><span>60</span></div><LifeBar fighter={{ ...right, ...whole, hp: 0.93 }} side="der" rounds={2} twins={false} /></div>
+            <div className="hud__top"><LifeBar fighter={left} side="izq" rounds={2} twins={false} /><div className="reloj" data-tarde><i /><span>99</span></div><LifeBar fighter={right} side="der" rounds={2} twins={false} /></div>
+            <ComboCounter fighter={left} side="izq" /><ComboCounter fighter={right} side="der" />
+            <BannerText banner={{ id: 0, text: '¡Pelea!', tone: 'neutro' }} /><BannerText banner={{ id: 1, text: 'K.O.', tone: 'sangre', detail: 'Ensayo' }} />
+            <div className="hud__bottom"><MeterBar fighter={left} side="izq" /><MeterBar fighter={{ ...right, meter: 300, max: 0 }} side="der" /></div>
+            <div className="hud__bottom"><MeterBar fighter={{ ...left, ...whole }} side="izq" /><MeterBar fighter={{ ...right, ...whole, meter: 100 }} side="der" /></div>
+          </div>
+        </div>
+      ))}
+    </>
+  );
+}

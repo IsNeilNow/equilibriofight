@@ -223,7 +223,8 @@ gato(triste): Lo vi. Y me fui.
 [motivo "Le ofrecieron oír la voz de su hermana. Sabe que es mentira y no puede soltar el pincel." "Lucy se quedó una vez viendo cómo un amigo se perdía. No piensa quedarse viendo otra vez."]
 [lugar boveda tinta]
 [musica abismo]
-[viaja cuervo boveda]
+[viaja cuervo boveda tinta]
+[lugar boveda tinta]
 [pon cuervo -0.6]
 [camara lejos]
 > Mil años de técnicas, enrolladas hasta el techo. En el centro, una sola hoja en blanco.

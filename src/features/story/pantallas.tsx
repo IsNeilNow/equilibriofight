@@ -218,7 +218,7 @@ export function Retry({ fight, relay, losses, onRetry, onEasier, onLeave }: { fi
   );
 }
 
-export function ChapterDone({ id, chapter, stars, last, onNext, onLeave }: { id: ChronicleId; chapter: number; stars: number; last: boolean; onNext: () => void; onLeave: () => void }) {
+export function ChapterDone({ id, chapter, stars, next, onNext, onLeave }: { id: ChronicleId; chapter: number; stars: number; next: string; onNext: () => void; onLeave: () => void }) {
   const { title, fight } = getChronicle(id).chapters[chapter]!;
   useEffect(() => { audio.play('victoria'); const timers = Array.from({ length: stars }, (_, i) => window.setTimeout(() => audio.blows.play('perfect-block', { rate: 1 + i * 0.12 }), 500 + i * 340)); return () => timers.forEach((t) => window.clearTimeout(t)); }, [stars]);
   return (
@@ -228,7 +228,7 @@ export function ChapterDone({ id, chapter, stars, last, onNext, onLeave }: { id:
         <p>Capítulo {chapter + 1} completo</p>
         <h1>{title}</h1>
         <ul className="done__stars">{STAR_WORDS.map((word, i) => <li key={word} data-on={i < stars}><i /><span>{word}</span></li>)}</ul>
-        <SlantButton tone="principal" icon="jugar" autoFocus onClick={onNext}>{last ? 'Ver el final' : 'Siguiente capítulo'}</SlantButton>
+        <SlantButton tone="principal" icon="jugar" autoFocus onClick={onNext}>{next}</SlantButton>
         <SlantButton onClick={onLeave}>Ver los capítulos</SlantButton>
         <NextGoal lead="Sigue" slim />
       </section>

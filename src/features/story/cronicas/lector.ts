@@ -22,6 +22,8 @@ class Reader {
   private line = 0;
   /** Quién está en escena; se vacía con cada `[lugar …]`. */
   private cast = new Map<string, Casting>();
+  /** En un viaje solo se ve a quien viaja: para que alguien entre o se mueva hay que situar otro lugar. */
+  private onRoad = false;
 
   constructor(private readonly id: ChronicleId, private readonly text: string) {}
 
@@ -59,12 +61,12 @@ class Reader {
         close();
         const [title = '', subtitle = ''] = line.slice(3).split('|').map((part) => part.trim());
         open = { title, subtitle, before: [], fight: null, after: [], motive: null };
-        this.cast = new Map();
+        this.cast = new Map(); this.onRoad = false;
       } else if (!open) this.fail('falta la línea «=== Título»');
       else if (line.startsWith('---')) {
         if (open.fight) this.fail('solo cabe una pelea por capítulo');
         open.fight = this.fight(line.slice(3).trim());
-        this.cast = new Map();
+        this.cast = new Map(); this.onRoad = false;
       } else if (line.startsWith('[motivo')) open.motive = this.motive(line);
       else (open.fight ? open.after : open.before).push(this.step(line));
     }
@@ -95,9 +97,9 @@ class Reader {
         close();
         const [size, title = '', top = '', question = ''] = line.slice(3).split('|').map((part) => part.trim());
         open = { size: TOWER_SIZES.find((n) => String(n) === size) ?? this.fail(`no hay torre de «${size ?? ''}»`), title, question, top: this.character(top.replace('tope:', '')), parts: [[], [], []], at: 0 };
-        this.cast = new Map();
+        this.cast = new Map(); this.onRoad = false;
       } else if (!open) this.fail('falta la línea «=== 5 | Título | tope:quién | ¿Pregunta?»');
-      else if (line.startsWith('---')) { open.at = this.pick(line.slice(3).trim(), ['cima', 'final'] as const, 'parte de la torre') === 'cima' ? 1 : 2; this.cast = new Map(); }
+      else if (line.startsWith('---')) { open.at = this.pick(line.slice(3).trim(), ['cima', 'final'] as const, 'parte de la torre') === 'cima' ? 1 : 2; this.cast = new Map(); this.onRoad = false; }
       else open.parts[open.at].push(this.step(line));
     }
     close();
@@ -139,6 +141,7 @@ class Reader {
     const quote = /"([^"]*)"/.exec(body)?.[1] ?? null;
     const [name = '', ...args] = body.replace(/"[^"]*"/, '').trim().split(/\s+/);
     const [a, b] = args;
+    if (this.onRoad && ['pon', 'entra', 'corre', 'sale', 'va', 'salta', 'cae', 'levanta', 'ataca', 'hace'].includes(name)) this.fail(`después de un viaje falta «[lugar …]» antes de «${name}»`);
     switch (name) {
       case 'lugar': return this.place(args);
       case 'musica': return { do: 'musica', song: this.pick(a, Object.keys(SONGS) as SongId[], 'canción') };
@@ -189,6 +192,7 @@ class Reader {
 
   private place([stage, ...options]: readonly string[]): Step {
     this.cast = new Map();
+    this.onRoad = false;
     let mood: Mood = 'dia';
     let weather: Weather | null = null;
     for (const option of options) {
@@ -202,6 +206,7 @@ class Reader {
   private travel([who = '', stage, ...options]: readonly string[], name: string | null): Step {
     const place = this.place([stage ?? '', ...options]);
     const cast = this.casting([who, '0'], false, name);
+    this.onRoad = true;
     return place.do === 'lugar' ? { do: 'viaja', cast, stage: place.stage, mood: options.length > 0 ? place.mood : 'noche', weather: place.weather } : this.fail('viaje sin lugar');
   }
 

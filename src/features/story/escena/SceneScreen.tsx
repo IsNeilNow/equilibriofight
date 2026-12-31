@@ -108,6 +108,7 @@ export function SceneScreen({ chronicle, steps, label, cinema = false, onDone, o
     return () => window.removeEventListener('keydown', onKey);
   }, []);
   useEffect(() => { if (!panel) next.current?.focus(); }, [panel]);
+  useEffect(() => player?.hold(panel !== null), [player, panel]);
 
   const color = line?.speaker ? getCharacter(line.speaker.id).palette.aura : '#ffd12b';
   return (

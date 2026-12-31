@@ -62,6 +62,8 @@ export class ScenePlayer {
   private readonly listeners = new Set<() => void>();
   private resume: (() => void) | null = null;
   private stopped = false;
+  private held = false;
+  private wake: (() => void) | null = null;
   private lineId = 0;
   private wasCovered = false;
   private cast = new Map<string, Casting>();
@@ -77,11 +79,16 @@ export class ScenePlayer {
   /** Quien juega pide seguir. */
   advance(): void { this.resume?.(); }
   skip(): void { if (this.view.done) return; this.finish(); }
-  dispose(): void { this.stopped = true; audio.hushLine(); this.resume?.(); }
+  dispose(): void { this.stopped = true; audio.hushLine(); this.resume?.(); this.hold(false); }
+  /** Con la pausa o el historial puestos la escena no avanza ni se acaba por detrás. */
+  hold(on: boolean): void { this.held = on; if (!on) { this.wake?.(); this.wake = null; } }
+  private free(): Promise<void> { return this.held && !this.stopped ? new Promise((resolve) => { this.wake = resolve; }) : Promise.resolve(); }
 
   async play(): Promise<void> {
-    for (let i = 0; i < this.steps.length && !this.stopped;) i = await this.perform(i);
+    for (let i = 0; i < this.steps.length && !this.stopped;) { await this.free(); if (!this.stopped) i = await this.perform(i); }
+    await this.free();
     if (!this.stopped) { this.patch({ covered: true, line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null }); await this.pause(COVER_MS, false); }
+    await this.free();
     if (!this.stopped) this.finish();
   }
 
@@ -89,6 +96,7 @@ export class ScenePlayer {
     this.stopped = true;
     audio.hushLine();
     this.resume?.();
+    this.hold(false);
     this.patch({ done: true, line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null });
     this.onDone();
   }
@@ -211,7 +219,7 @@ export class ScenePlayer {
     this.cast = new Map([[cast.slot, cast]]);
     director.enter(cast);
     director.travel(cast.slot);
-    await ready;
+    await ready.catch(() => undefined);
     if (this.stopped) return;
     director.settle();
     this.patch({ covered: false, line: null, prop: null });
@@ -247,6 +255,8 @@ export class ScenePlayer {
       else if (step.do === 'silencio') audio.hush();
       else if (step.do === 'camara') this.director.frame(step.shot, step.slot);
     }
+    // Si lo primero es un viaje, el telón sigue abajo: no se asoma el lugar vacío.
+    if (this.steps[next]?.do === 'viaja') { void ready.catch(() => undefined); return next; }
     // Los golpes de la escena se cargan antes de levantar el telón.
     for (let j = next; j < this.steps.length; j++) {
       const step = this.steps[j]!;
@@ -254,7 +264,8 @@ export class ScenePlayer {
       if (step.do === 'ataca') { this.director.rehearse(step.slot, [step.clip, 'run']); this.director.rehearse(step.target, ['hit-high', 'launched', 'block', 'down']); }
       if (step.do === 'hace') this.director.rehearse(step.slot, [step.clip]);
     }
-    await ready;
+    // Si un dibujo no llega, la historia sigue: nadie se queda con el telón abajo.
+    await ready.catch(() => undefined);
     if (this.stopped) return next;
     this.director.settle();
     this.patch({ covered: false, line: null, prop: null });

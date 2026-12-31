@@ -131,6 +131,8 @@ export interface GoreLook { readonly blood: number; readonly damage: boolean; re
 
 /** Luz del choque: blanco cálido. */
 const SPARK = new THREE.Color(1, 0.84, 0.6);
+/** Cuánto le falta al cuerpo, cuadro tras cuadro, para acomodarse sobre el pie que pisa. */
+const GLIDE = 0.78;
 /** Con cuántos cuadros de ventaja se piden los dibujos de una escena. */
 const FORESIGHT = 75;
 /** Orden de la energía de los dos: detrás de cualquier cuerpo, delante del telón oscurecido. */
@@ -165,6 +167,8 @@ export class FightRenderer {
   /** El delantal de la entrada, para cada lado que lleve a Neil. */
   /** Quien apoya un pie o una mano no patina. */
   private readonly footings: readonly [Footing, Footing];
+  /** Lo que ya se corrió el cuerpo por sus apoyos: llega de a poco, para que caminar sea parejo y no a tirones con cada dibujo. */
+  private readonly glide: [number, number] = [0, 0];
   /** El último paso para que el golpe toque, sea del tamaño que sea el rival. */
   private readonly lunges: readonly [Lunge, Lunge] = [new Lunge(), new Lunge()];
   private readonly aprons: readonly (Apron | null)[];
@@ -1021,13 +1025,14 @@ export class FightRenderer {
     // En un agarre las manos ya van donde está el otro: ahí no se corrige nada.
     const gripped = f.action.kind === 'held' || (f.action.kind === 'attack' && f.action.grabbed) || f.hidden;
     const { ahead } = this.lunges[index].step(gripped ? 1 : realDelta);
-    if (gripped) { this.footings[index].reset(); this.lunges[index].reset(); }
+    if (gripped) { this.glide[index] = 0; this.footings[index].reset(); this.lunges[index].reset(); }
     else {
       sprite.root.position.x += ahead * f.facing;
       // En el aire el rival sube o baja hasta donde llega el golpe; en el piso, no se despega.
       if (f.y > 0.05) sprite.root.position.y += this.lunges[index === 0 ? 1 : 0].lifted;
       const { shift, landings } = this.footings[index].step(poseAt(f.id, clip, frame), f.x, f.y, f.facing, frozen ? 0 : delta);
-      sprite.root.position.x += shift;
+      this.glide[index] += (shift - this.glide[index]) * (1 - GLIDE ** (frozen ? 0 : delta));
+      sprite.root.position.x += this.glide[index];
       if (delta > 0 && !frozen && (move || state.phase.kind === 'cinematic')) for (const { x, hand } of landings) this.effects.dust(x + ahead * f.facing, hand ? 2 : 3);
     }
     this.aprons[index]?.watch(f.id, clip, frame, sprite.root);

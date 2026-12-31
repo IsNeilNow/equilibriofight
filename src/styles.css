@@ -287,7 +287,7 @@ canvas { display: block; }
 .fight--noir .hud__blood { opacity: 0 !important; }
 .fight--noir .banner span { color: #fff !important; -webkit-text-fill-color: #fff; } .fight--noir .banner span::after { display: none; }
 .fight--noir .hud__top, .fight--noir .hud__bottom, .fight--noir .banner, .fight--noir .fight__pause, .fight--noir .hint { filter: grayscale(1) contrast(1.2); }
-.hud__blood { position: absolute; inset: 0; background: radial-gradient(ellipse at center, transparent 48%, rgba(110, 2, 9, .5) 78%, rgba(74, 0, 6, .95)); }
+.hud__blood { position: absolute; inset: 0; will-change: opacity; background: radial-gradient(ellipse at center, transparent 48%, rgba(110, 2, 9, .5) 78%, rgba(74, 0, 6, .95)); }
 .fighter { display: flex; gap: 0; }
 .fighter--der { flex-direction: row-reverse; }
 .fighter__face { position: relative; flex: none; width: 104px; height: 104px; padding: 8px; z-index: 1; }
@@ -402,7 +402,6 @@ button.keycap:is(:hover, :focus-visible), .keycap[data-waiting='true'] { backgro
 .pad { justify-self: center; display: flex; align-items: center; gap: 22px; } .pad svg { width: min(440px, 36vw); } .controls .pad li { display: flex; gap: 10px; font-weight: 700; } .pad__list { display: grid; gap: 7px; } .pad__list--izq li { flex-direction: row-reverse; }
 .pad__body { fill: #39344a; stroke: var(--tinta-c); stroke-width: 8; } .pad__stick { fill: #17151f; stroke: #5b5470; stroke-width: 5; } .pad__mid { fill: #f0dfc3; stroke: var(--tinta-c); stroke-width: 4; } .pad__start { font: 700 13px var(--texto); fill: #2a0d06; text-anchor: middle; }
 .pad__btn :is(circle, rect) { stroke: var(--tinta-c); stroke-width: 4; fill: #57606e; } .pad__btn text { font: 700 17px var(--texto); fill: #fff; text-anchor: middle; } .pad__btn--dir circle { fill: #f0dfc3; } .pad__btn--dir text { fill: #2a0d06; } .pad__btn--lp circle { fill: #2f86cf; } .pad__btn--hp circle { fill: #1c4db0; } .pad__btn--lk circle { fill: #d2602a; } .pad__btn--hk circle { fill: #ab1a22; } .pad__btn--th rect { fill: #7a48ad; } .pad__btn--sp rect { fill: #b57a07; } .pad__btn--ta rect { fill: #2f8449; }
-.credits { width: min(640px, 100%); margin: 6vh auto; display: grid; gap: 18px; font-size: 24px; }
 
 /* Historia */
 .panels { --aura: var(--oro); --tinta: var(--rojo); position: relative; height: 100%; display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; overflow: clip; background: linear-gradient(105deg, var(--tinta) 0 46%, transparent 46.2%), linear-gradient(rgba(16, 14, 22, .9), rgba(16, 14, 22, .96)), var(--fondo-dojang) center / cover; }

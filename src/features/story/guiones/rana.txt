@@ -254,6 +254,7 @@ rana: Trato.
 [musica muelle]
 [viaja rana barco]
 > El barco salió con once pasajeros. Al amanecer, Neil contó doce sombras.
+[lugar barco amanecer]
 [pon rana -1.2]
 [pon mono 1]
 mono(alegre): ¡Señor panza! ¿Jugamos?
@@ -293,7 +294,8 @@ rana: Marc cae a tiempo. Todos lo dicen.
 [motivo "Trae un secreto en la palma cerrada, y la única que puede leerle la llave no lo va a ayudar sin saberlo." "Lucy no carga puertas con mentirosos. Quiere saber si Neil empuja para abrir o para castigarse."]
 [lugar escalera amanecer nieve]
 [musica dojang]
-[viaja rana escalera]
+[viaja rana escalera amanecer nieve]
+[lugar escalera amanecer nieve]
 [pon gato 0.9]
 [entra rana -1.4]
 gato: Tú eres el que quiere la llave.

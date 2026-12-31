@@ -11,6 +11,8 @@
 
 .carga--entera { position: fixed; inset: 0; z-index: 60; gap: 1.6vh; background: radial-gradient(circle at 50% 40%, #262a3c, #12131b 62%, #0b0b11); transition: opacity .45s ease-in; }
 .carga--entera[data-leaving='true'] { opacity: 0; }
+/* Se pinta de verdad, pero no se nota: con opacidad cero el navegador ni lo prepararía. */
+.ensayo { position: fixed; inset: 0; z-index: 61; overflow: hidden; opacity: .012; pointer-events: none; } .ensayo .wipe { pointer-events: none; }
 .carga--entera .carga__aro { --lado: min(46vh, 60vw); }
 .carga--entera .carga__que { font-size: clamp(18px, 1.5vw, 26px); }
 .carga__titulo { font-family: var(--pincel); font-size: clamp(38px, 6.4vw, 104px); line-height: .95; text-transform: uppercase; color: var(--hueso); text-shadow: var(--contorno); }

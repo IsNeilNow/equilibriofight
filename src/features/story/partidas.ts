@@ -109,9 +109,11 @@ function update(index: SlotIndex, id: ChronicleId, change: (progress: ChronicleP
   put(index, { ...slot, last: id, updated: Date.now(), progress: { ...slot.progress, [id]: change(progressOf(slot, id)) } });
 }
 
+/** En otra vuelta todos los capítulos están abiertos: jugar uno de más adelante no se salta los que faltan. */
+const skipsAhead = (p: ChronicleProgress, chapter: number): boolean => isDone(p) && chapter > p.chapter && !(chapter === p.chapter + 1 && p.beat === 'despues');
 /** Guarda por dónde va. Repetir un capítulo viejo no hace retroceder la partida. */
 export function saveBeat(index: SlotIndex, id: ChronicleId, chapter: number, beat: Beat): void {
-  update(index, id, (p) => (p.finished || chapter < p.chapter || (chapter === p.chapter && BEATS.indexOf(beat) < BEATS.indexOf(p.beat)) ? p : { ...p, chapter, beat }));
+  update(index, id, (p) => (p.finished || skipsAhead(p, chapter) || chapter < p.chapter || (chapter === p.chapter && BEATS.indexOf(beat) < BEATS.indexOf(p.beat)) ? p : { ...p, chapter, beat }));
 }
 export function saveStars(index: SlotIndex, id: ChronicleId, chapter: number, stars: number): void {
   update(index, id, (p) => ({ ...p, stars: Array.from({ length: Math.max(p.stars.length, chapter + 1) }, (_, i) => Math.max(p.stars[i] ?? 0, i === chapter ? stars : 0)) }));
@@ -124,8 +126,13 @@ export const rankFor = (difficulty: Difficulty): Rank => (difficulty === 'facil'
 /** A qué final va esta vuelta. Las campañas tienen uno solo. */
 export function rankOf(slot: SaveSlot | null, id: ChronicleId): Rank {
   if (isCampaign(id)) return 0;
-  return rankFor(progressOf(slot, id).floor ?? slot?.difficulty ?? 'normal');
+  const { floor, finished, endings } = progressOf(slot, id);
+  const rank = rankFor(floor ?? slot?.difficulty ?? 'normal');
+  // Una vuelta cerrada ya tuvo su final: cambiar la dificultad después no regala otro.
+  return finished && !endings.includes(rank) ? endings.at(-1) ?? rank : rank;
 }
+/** Esta vuelta ya ganó todos los capítulos y solo le falta ver ese final. */
+export const isDue = (slot: SaveSlot | null, id: ChronicleId, rank: Rank): boolean => { const { chapter, finished } = progressOf(slot, id); return !finished && chapter >= getChronicle(id).chapters.length && rankOf(slot, id) === rank; };
 export function saveEnding(index: SlotIndex, id: ChronicleId, rank: Rank): void {
   update(index, id, (p) => ({ ...p, chapter: getChronicle(id).chapters.length, beat: 'antes', finished: true, endings: [...new Set([...p.endings, rank])].sort() }));
 }

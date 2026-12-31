@@ -11,7 +11,7 @@ import { getAlbum, mark, noteFight, seeEnding, seeOrigin } from '../logros/album
 import { SceneScreen } from './escena/SceneScreen';
 import { Briefing, ChapterDone, ChapterList, ChronicleMap, EndingCard, Retry } from './pantallas';
 import { SaveSlots } from './SaveSlots';
-import { addPlaytime, getSlot, isDone, isOpen, progressOf, rankOf, restart, saveBeat, saveEnding, saveFloor, saveStars, setDifficulty, useSlots, type Beat, type SlotIndex } from './partidas';
+import { addPlaytime, getSlot, isDone, isDue, isOpen, progressOf, rankOf, restart, saveBeat, saveEnding, saveFloor, saveStars, setDifficulty, useSlots, type Beat, type SlotIndex } from './partidas';
 import { isUnlocked, recordChronicle, recordFight } from '../progreso/desbloqueo';
 import { relayLife, starsFor, storyConfig, storyDifficulty } from './reglas';
 
@@ -25,7 +25,7 @@ type View =
   | ({ readonly at: 'aviso' } & Place)
   | { readonly at: 'origen'; readonly slot: SlotIndex; readonly id: ChronicleId; readonly then: View }
   | ({ readonly at: 'pelea'; readonly relay: number; readonly losses: number; readonly config: FightConfig } & Place)
-  | ({ readonly at: 'derrota'; readonly relay: number; readonly losses: number } & Place)
+  | ({ readonly at: 'derrota'; readonly relay: number; readonly losses: number; readonly difficulty: Difficulty } & Place)
   | ({ readonly at: 'hecho'; readonly stars: number } & Place)
   | { readonly at: 'final' | 'cierre'; readonly slot: SlotIndex; readonly id: ChronicleId; readonly rank: Rank };
 
@@ -118,15 +118,18 @@ function StoryView({ view, go, onExit }: { view: View; go: (next: View) => void;
     case 'aviso': return <Briefing key={`${view.id}-${view.chapter}`} id={view.id} chapter={getChronicle(view.id).chapters[view.chapter]!} onFight={() => go(fightView(view))} onBack={() => go({ at: 'capitulos', slot: view.slot, id: view.id })} />;
     case 'pelea': return <FightScreen config={view.config} exitLabel="Salir a los capítulos" onExit={() => go({ at: 'capitulos', slot: view.slot, id: view.id })} onFinish={(result) => go(afterFight(view, result))} />;
     case 'derrota': {
-      const lower = LOWER[difficultyOf(view.slot)];
+      const lower = LOWER[view.difficulty];
       const { fight } = getChronicle(view.id).chapters[view.chapter]!;
       return <Retry fight={fight} relay={view.relay} losses={view.losses} onRetry={() => go(fightView(view, view.relay, 1, view.losses))} onLeave={() => go({ at: 'capitulos', slot: view.slot, id: view.id })} onEasier={lower ? () => { setDifficulty(view.slot, lower); go(fightView(view, view.relay, 1, view.losses)); } : null} />;
     }
     case 'hecho': {
       const { slot, id, chapter, stars } = view;
       const total = getChronicle(id).chapters.length;
-      const next: View = chapter + 1 >= total ? { at: 'final', slot, id, rank: rankOf(getSlot(slot), id) } : resume({ slot, id, chapter: chapter + 1 }, 'antes');
-      return <ChapterDone id={id} chapter={chapter} stars={stars} last={chapter + 1 >= total} onNext={() => go(next)} onLeave={() => go({ at: 'capitulos', slot, id })} />;
+      const last = chapter + 1 >= total;
+      // Al último capítulo se puede llegar repitiéndolo a media vuelta: el final espera a que se ganen los demás.
+      const early = last && progressOf(slots[slot], id).chapter < total;
+      const next: View = early ? continueStory(slot, id) : last ? { at: 'final', slot, id, rank: rankOf(getSlot(slot), id) } : resume({ slot, id, chapter: chapter + 1 }, 'antes');
+      return <ChapterDone id={id} chapter={chapter} stars={stars} next={early ? 'Seguir con tu vuelta' : last ? 'Ver el final' : 'Siguiente capítulo'} onNext={() => go(next)} onLeave={() => go({ at: 'capitulos', slot, id })} />;
     }
     case 'final': {
       const { slot, id, rank } = view;
@@ -134,8 +137,9 @@ function StoryView({ view, go, onExit }: { view: View; go: (next: View) => void;
       const finish = (): void => {
         // Volver a ver un final desde los capítulos no cierra la vuelta que está en curso.
         const again = progressOf(getSlot(slot), id).endings.includes(rank);
+        const due = isDue(getSlot(slot), id, rank);
         if (!isDone(progressOf(getSlot(slot), id))) recordChronicle();
-        if (!again || progressOf(getSlot(slot), id).chapter >= getChronicle(id).chapters.length) saveEnding(slot, id, rank);
+        if (!again || due) saveEnding(slot, id, rank);
         seeEnding(id, rank);
         go({ at: 'cierre', slot, id, rank });
       };
@@ -162,10 +166,11 @@ function afterFight(view: Extract<View, { at: 'pelea' }>, result: FightResult): 
   const { fight } = getChronicle(id).chapters[chapter]!;
   noteFight(view.config, result, result.winner === 0);
   recordFight({ won: result.winner === 0, clean: result.roundsLost === 0, fatality: result.fatality !== null, throws: result.throws, combo: result.combo });
-  if (result.winner !== 0) return { at: 'derrota', slot, id, chapter, relay, losses: losses + 1 };
+  if (result.winner !== 0) return { at: 'derrota', slot, id, chapter, relay, losses: losses + 1, difficulty: difficultyOf(slot) };
   if (relay + 1 < fight.rivals.length) return fightView({ slot, id, chapter }, relay + 1, relayLife(result.life), losses);
-  const stars = starsFor(fight, result);
-  saveFloor(slot, id, difficultyOf(slot));
+  const stars = starsFor(fight, result, losses);
+  // Repetir por gusto un capítulo que no toca no cambia a qué final va la vuelta.
+  if (progressOf(getSlot(slot), id).chapter === chapter) saveFloor(slot, id, difficultyOf(slot));
   saveStars(slot, id, chapter, stars);
   saveBeat(slot, id, chapter, 'despues');
   return { at: 'escena', part: 'despues', slot, id, chapter, stars };

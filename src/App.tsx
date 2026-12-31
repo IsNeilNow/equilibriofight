@@ -8,6 +8,7 @@ import { FightScreen } from './features/fight/FightScreen';
 import type { PartId } from './features/animation/piezas';
 import type { FightConfig, FightResult } from './features/fight/FightSession';
 import { paintsBySoftware, prepareGame } from './features/flow/arranque';
+import { PageRehearsal } from './features/flow/Ensayo';
 import { Intro } from './features/flow/Intro';
 import { CardWarning } from './features/flow/Tarjeta';
 import { FoundationScreen } from './features/fundacion/FoundationScreen';
@@ -17,6 +18,7 @@ import { TransitionOverlay, useTransition, type TransitionKind } from './feature
 import { VictoryScreen } from './features/flow/VictoryScreen';
 import { CharacterSelect, type Selection } from './features/menu/CharacterSelect';
 import { ControlsPanel } from './features/menu/ControlsPanel';
+import { CreditsScreen } from './features/menu/CreditsScreen';
 import { MainMenu, type MenuTarget } from './features/menu/MainMenu';
 import { StageSelect } from './features/menu/StageSelect';
 import { OptionsPanel } from './features/menu/OptionsPanel';
@@ -203,6 +205,7 @@ export function App() {
     <>
       {(boot === 'fuera' || boot === 'listo') && <Route state={state} go={go} origin={origin} setOrigin={setOrigin} />}
       {boot !== 'listo' && <LoadingScreen {...load} leaving={boot === 'fuera'}>{boot === 'aviso' && <CardWarning />}</LoadingScreen>}
+      {load.part > 0.45 && <PageRehearsal />}
       {overlay && <TransitionOverlay {...overlay} />}
       {boot === 'listo' && state.at !== 'combate' && !overlay && <NewFighter />}
       {boot === 'listo' && state.at !== 'combate' && <FeatNotice />}
@@ -252,19 +255,6 @@ function Route({ state, go, origin, setOrigin }: { state: GameState; go: (next: 
     case 'opciones': return <Screen title="Opciones" onBack={toMenu}><OptionsPanel /></Screen>;
     case 'fundacion': return <FoundationScreen onBack={toMenu} />;
     case 'galeria': return <TrophyRoom onBack={toMenu} />;
-    case 'creditos': return (
-      <Screen title="Créditos" onBack={toMenu}>
-        <div className="credits">
-          <p>Idea original, historia, diseño de personajes y dibujos: el autor de EquilibrioFight.</p>
-          <p>Animación, entintado, efectos, música y código: hechos para este proyecto con React, TypeScript y Three.js.</p>
-          <p>Inspirado en la Fundación Deportiva Equilibrio, de Colombia: el sistema VIPER, sus símbolos y su lema.</p>
-          <p>Juego en línea: PeerJS y Trystero, con sus librerías (MIT).</p>
-          <p>Voces: Supertonic 3, de Supertone (código MIT, modelo OpenRAIL-M). Instrumentos: MuseScore General y FluidR3 (MIT).</p>
-          <p>Gritos: grabaciones de personas de verdad. Tim Kahn y dersuperanton (CC BY 3.0); Cici Fyre, Brandon Song y los demás actores reunidos por AnyRPG, Warfork, pandaplague y UncleSigmund (CC0); NeoPhyTe (dominio público).</p>
-          <p>Animales grabados de verdad: InspectorJ, GoodListener, videog y -sihiL (CC BY 3.0); Ian Fairley (CC BY); Félix Blume, foxen10, schots, straget, dauser, Bidone, frasbr, ibm5155, JoelAudio, SmallQuadruped, J0ck0, ketamineface, killyourpepe, Jordan Irwin y MediaCollege (CC0); U.S. Fish &amp; Wildlife Service, Lisa Redfern e Info-farmer (dominio público). Todas se recortaron, se afinaron y se mezclaron para el juego; la lista con enlaces está en scripts/sonido/CREDITOS.md.</p>
-          <p>La letra de pincel es propia del juego. Textos en Barlow Condensed; el tailandés parte de Charm, el jawi de Rakkas y los carteles de Anton y Londrina Solid (SIL Open Font). Los trazos chinos y japoneses siguen los datos de Make Me a Hanzi (Arphic Public License).</p>
-        </div>
-      </Screen>
-    );
+    case 'creditos': return <CreditsScreen onBack={toMenu} />;
   }
 }

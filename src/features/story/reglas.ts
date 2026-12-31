@@ -50,8 +50,8 @@ export function storyConfig(fight: StoryFight, relay: number, difficulty: Diffic
 
 export const relayLife = (life: number): number => Math.min(1, life + RELAY_REST);
 
-/** Una estrella por ganar, otra sin perder rounds y la tercera por terminar con vida de sobra o con un especial definitivo. */
-export function starsFor(fight: StoryFight, result: FightResult): number {
+/** Una estrella por ganar, otra sin perder ni un combate (`losses` = veces que cayó y se levantó) y la tercera por terminar con vida de sobra o con un especial definitivo. */
+export function starsFor(fight: StoryFight, result: FightResult, losses = 0): number {
   const goal = fight.rules.includes('herido') || fight.rivals.length > 1 ? 0.3 : 0.5;
-  return 1 + (result.roundsLost === 0 ? 1 : 0) + (result.life >= goal || result.bySuper ? 1 : 0);
+  return 1 + (result.roundsLost === 0 && losses === 0 ? 1 : 0) + (result.life >= goal || result.bySuper ? 1 : 0);
 }
