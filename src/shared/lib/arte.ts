@@ -49,20 +49,22 @@ if (typeof window !== 'undefined') window.__arte = courier.receive;
 /** Trozos que se descodifican de una vez; múltiplo de cuatro letras. */
 const CHUNK = 6 * 1024 * 1024;
 /** De texto a bytes sin congelar la pantalla: con la función del navegador, o a trozos y fuera del hilo principal. */
-export async function unpack(data: string): Promise<Blob> {
-  const parts: BlobPart[] = [];
+export async function unpack(data: string): Promise<Uint8Array<ArrayBuffer>> {
+  const padding = data.endsWith('==') ? 2 : data.endsWith('=') ? 1 : 0;
+  const whole = new Uint8Array((data.length / 4) * 3 - padding);
+  let end = 0;
   for (let at = 0; at < data.length; at += CHUNK) {
     const piece = data.slice(at, at + CHUNK);
-    if (!HAS_FAST_DECODE) { parts.push(await (await fetch(`data:application/octet-stream;base64,${piece}`)).blob()); continue; }
-    const bytes = decode(piece);
-    parts.push(new Blob([bytes]));
+    const bytes = HAS_FAST_DECODE ? decode(piece) : new Uint8Array(await (await fetch(`data:application/octet-stream;base64,${piece}`)).arrayBuffer());
+    whole.set(bytes, end);
+    end += bytes.length;
     free(bytes);
     await new Promise((resolve) => { setTimeout(resolve, 0); });
   }
-  return new Blob(parts);
+  return whole;
 }
 
-type Book = { readonly whole: Blob; readonly index: Index };
+type Book = { readonly whole: Uint8Array<ArrayBuffer>; readonly index: Index };
 const books = new Map<string, Promise<Book>>();
 /** Los que vienen en camino: no se sueltan aunque haya muchos, para no traerlos dos veces. */
 const coming = new Set<string>();
@@ -74,7 +76,7 @@ function fetchBook(id: CharacterId, volume: Volume): Promise<Book> {
   const cached = books.get(name);
   if (cached) { books.delete(name); books.set(name, cached); return cached; }
   const book = (volume === 'tintes' ? dyeFolder() : artFolder(id))
-    .then(async (folder) => (BINARY ? download(`${folder}${name}.bin`) : unpack(await courier.fetch(name, `${folder}${name}.js`))))
+    .then(async (folder) => (BINARY ? new Uint8Array(await download(`${folder}${name}.bin`)) : unpack(await courier.fetch(name, `${folder}${name}.js`))))
     .then((whole) => ({ whole, index: indexOf(id, volume) }));
   coming.add(name);
   book.then(() => { coming.delete(name); }, () => { coming.delete(name); books.delete(name); window.dispatchEvent(new Event(MISSING_ART)); });
@@ -99,7 +101,7 @@ export class ArtBook {
     const volume: Volume = DYES.includes(kind) ? 'tintes' : BONES.includes(kind) ? 2 : (drawingGroups(this.id)[index] ?? 0);
     const { whole, index: places } = await this.volume(volume);
     const place = places.get(slot(kind, index));
-    return place && place[1] > place[0] ? whole.slice(place[0], place[1], 'image/webp') : new Blob();
+    return place && place[1] > place[0] ? new Blob([whole.subarray(place[0], place[1])], { type: 'image/webp' }) : new Blob();
   }
 }
 

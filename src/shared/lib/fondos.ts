@@ -68,7 +68,7 @@ export async function sheetImage(name: string): Promise<Blob> {
   if (!SINGLE) return (await fetch(backdropUrl(name))).blob();
   const data = (await pack(stageOf(name)))[name];
   if (!data) throw new Error(`Falta el escenario ${name}`);
-  return unpack(data);
+  return new Blob([await unpack(data)]);
 }
 /** Adelanta la descarga de un lugar. */
 export const fetchStage = (stage: string): void => { if (SINGLE) void pack(stage).catch(() => undefined); };

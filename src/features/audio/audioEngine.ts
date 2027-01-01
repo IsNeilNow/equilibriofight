@@ -3,6 +3,7 @@ import { isStrong } from '../combat/sentencia';
 import type { CinematicKind, GameEvent } from '../combat/state';
 import type { StageId } from '../rendering/stages';
 import { dropPack, soundPack, toBytes } from '../../shared/lib/sonidos';
+import { Recent } from '../../shared/lib/recientes';
 import { CombatAudio, SFX, type SfxId } from './combatAudio';
 import { onsetOf } from './onset';
 import { GUARD, SONGS, STAGE_SONG, type SongId } from './songs';
@@ -33,6 +34,9 @@ const FADE = 0.7;
 const MAX_VOICES = 26;
 /** Las cuatro de una pelea: la del lugar, la última ronda, el remate y la victoria. */
 const SONGS_KEPT = 4;
+/** Diálogos descodificados y paquetes de voces de la historia que se conservan. */
+const LINES_KEPT = 8;
+const TALES_KEPT = 3;
 /** Cuántas tomas distintas hay de cada cosa que gritan en la pelea. Las primeras cinco de ataque son palabras; las demás, puro esfuerzo. */
 const TAKES = { palabra: 5, esfuerzo: 4, dolor: 4, burla: 2, mirada: 2, agonia: 3 } as const;
 /** De cada diez golpes con voz, cuántos son esfuerzo sin palabras: nadie anuncia todo lo que tira. */
@@ -361,6 +365,9 @@ export class AudioEngine {
 
   /* ───────────── Voces grabadas ───────────── */
 
+  /** Cada diálogo se oye una vez: guardarlos todos descodificados llenaba la memoria a las dos o tres crónicas. */
+  private readonly heard = new Recent(LINES_KEPT, (id) => { this.buffers.delete(id); });
+  private readonly tales = new Recent(TALES_KEPT, dropPack);
   /** Prepara las voces de la pelea; se llama en cuanto hay audio. */
   private async clip(pack: string, key: string): Promise<AudioBuffer | null> {
     const id = `${pack}/${key}`;
@@ -370,6 +377,7 @@ export class AudioEngine {
     if (!context) return null;
     ready = soundPack(pack).then((sounds) => { const data = sounds?.[key]; return data ? context.decodeAudioData(toBytes(data)) : null; }).catch(() => null);
     this.buffers.set(id, ready);
+    if (pack.startsWith('v-') && pack !== 'v-pelea') this.heard.keep(id);
     return ready;
   }
   /** Una sola voz por canal: la nueva calla a la anterior. Devuelve cuántos segundos dura, o 0 si no hay grabación. */
@@ -423,7 +431,7 @@ export class AudioEngine {
     return Math.min(1, Math.sqrt(sum / this.samples.length) / 0.2);
   }
   hushLine(): void { this.turns.set('escena', (this.turns.get('escena') ?? 0) + 1); this.quiet('escena'); }
-  warmStory(chronicle: string): void { void soundPack(`v-${chronicle}`); }
+  warmStory(chronicle: string): void { this.tales.keep(`v-${chronicle}`); void soundPack(`v-${chronicle}`); }
 
   /* ───────────── Combate ───────────── */
 
