@@ -400,7 +400,9 @@ export class AudioEngine {
       if (!this.ear) { this.ear = context.createAnalyser(); this.ear.fftSize = 512; }
       source.connect(this.ear);
     }
-    source.start(context.currentTime + delay, onsetOf(buffer));
+    const onset = onsetOf(buffer);
+    source.start(context.currentTime + delay, onset);
+    if (channel === 'escena') this.lineEnds = context.currentTime + delay + (buffer.duration - onset) / rate;
     this.speaking.set(channel, { source, level });
     return buffer.duration / rate;
   }
@@ -410,6 +412,7 @@ export class AudioEngine {
     old.level.gain.setTargetAtTime(0, this.context.currentTime, 0.02);
     old.source.stop(this.context.currentTime + 0.12);
     this.speaking.delete(channel);
+    if (channel === 'escena') this.lineEnds = 0;
   }
   /** Habla el narrador (`announcer`): la música se agacha mientras dura. */
   makeRoom(seconds: number): void { if (this.context) this.dip(0.32, seconds); }
@@ -422,6 +425,9 @@ export class AudioEngine {
     if (seconds > 0) this.dip(LINE_DUCK, Math.max(0.2, seconds - 0.2));
     return seconds;
   }
+  private lineEnds = 0;
+  /** Segundos que le faltan al diálogo que suena; 0 si ya acabó o no hay. Va con el reloj del audio: si se detiene, espera. */
+  get lineLeft(): number { return this.context ? Math.max(0, this.lineEnds - this.context.currentTime) : 0; }
   /** Qué tan abierta va la boca ahora mismo, 0..1; null si no suena ninguna voz de la escena. */
   get mouth(): number | null {
     if (!this.ear || !this.speaking.has('escena')) return null;

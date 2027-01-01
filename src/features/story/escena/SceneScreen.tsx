@@ -9,12 +9,12 @@ import { Bust } from './Bust';
 import { Director } from './Director';
 import { ScenePlayer, voiceRate, type Line, type SceneView } from './ScenePlayer';
 import { LastPage, MomentPlate, WorldPlate } from './Hoja';
+import { LinePace, paceOf } from './ritmo';
 import { Vineta } from './Vineta';
 
 const LETTERS_PER_SECOND = 48;
 const BLIP_EVERY = 3;
-const AUTO_BASE_MS = 1300;
-const AUTO_LETTER_MS = 34;
+const TICK_MS = 50;
 /** Dos avances seguidos más rápido que esto son un botón atorado, no una decisión. */
 const MIN_GAP_MS = 110;
 const EMPTY: SceneView = { line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null, covered: true, flash: 0, log: [], done: false };
@@ -31,7 +31,7 @@ function useTyping(line: Line | null): { shown: number; complete: () => void } {
     const started = performance.now();
     let last = 0;
     // Con voz grabada el texto va a su paso; sin ella, suena un toque por letra.
-    const pace = line.seconds > 0 ? Math.max(LETTERS_PER_SECOND * 0.4, line.text.length / (line.seconds * 0.92)) : LETTERS_PER_SECOND;
+    const pace = line.seconds > 0 ? paceOf(line.text.length, line.seconds) : LETTERS_PER_SECOND;
     const timer = window.setInterval(() => {
       const count = Math.min(line.text.length, Math.floor(((performance.now() - started) / 1000) * pace));
       if (line.seconds === 0 && Math.floor(count / BLIP_EVERY) !== Math.floor(last / BLIP_EVERY) && line.speaker && /\p{L}/u.test(line.text[count - 1] ?? '')) audio.effect('mover', { gain: 0.32, rate: 0.6 + voiceRate(line.speaker) * 0.55 });
@@ -89,16 +89,29 @@ export function SceneScreen({ chronicle, steps, label, cinema = false, onDone, o
   const { shown, complete } = useTyping(line);
   const typed = line !== null && shown >= line.text.length;
 
+  const pace = useRef<LinePace | null>(null);
+  const [heard, setHeard] = useState(false);
+
   const press = (): void => {
     const now = performance.now();
     if (now - lastPress.current < MIN_GAP_MS) return;
     lastPress.current = now;
-    if (line && !typed) complete(); else player?.advance();
+    if (line && !typed) complete();
+    else if (!line || (pace.current?.ask(audio.lineLeft) ?? true)) player?.advance();
   };
   useEffect(() => {
-    if (!auto || panel || !line || !typed) return;
-    const timer = window.setTimeout(() => player?.advance(), line.seconds > 0 ? 950 : AUTO_BASE_MS + line.text.length * AUTO_LETTER_MS);
-    return () => window.clearTimeout(timer);
+    setHeard(false);
+    pace.current = line && new LinePace(line.text.length, line.seconds);
+  }, [line]);
+  useEffect(() => {
+    if (panel || !line) return;
+    const timer = window.setInterval(() => {
+      if (document.hidden || !pace.current) return;
+      const go = pace.current.tick(TICK_MS, audio.lineLeft, typed, auto);
+      setHeard(pace.current.over);
+      if (go) { window.clearInterval(timer); player?.advance(); }
+    }, TICK_MS);
+    return () => window.clearInterval(timer);
   }, [auto, panel, line, typed, player]);
   useEffect(() => {
     const onKey = (event: KeyboardEvent): void => {
@@ -130,7 +143,7 @@ export function SceneScreen({ chronicle, steps, label, cinema = false, onDone, o
           {line.name && <h2>{line.name}</h2>}
           {/* El texto completo ocupa su sitio desde el principio: las líneas no saltan al escribirse. */}
           <p aria-label={line.text}><span aria-hidden="true">{line.text.slice(0, shown)}</span><i aria-hidden="true">{line.text.slice(shown)}</i></p>
-          {typed && !auto && <b className="scene__more" aria-hidden="true" />}
+          {typed && heard && !auto && <b className="scene__more" aria-hidden="true" />}
         </section>
       )}
       <nav className="scene__tools" aria-label="Escena">
