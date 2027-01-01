@@ -27,9 +27,9 @@ const AMBIENCE: Readonly<Partial<Record<StageId, readonly (readonly [string, num
 };
 const CROWDED: ReadonlySet<StageId> = new Set<StageId>(['bangkok', 'gimnasio', 'palestra', 'roda', 'arena', 'tatami', 'pantano', 'calle', 'club']);
 /** Los diálogos están grabados más bajo que la música y que los gritos de la pelea: aquí se ponen por encima. */
-const LINE_GAIN = 2;
+const LINE_GAIN = 2.3;
 /** Cuánto queda de la música mientras alguien habla. */
-const LINE_DUCK = 0.35;
+const LINE_DUCK = 0.3;
 const FADE = 0.7;
 const MAX_VOICES = 26;
 /** Las cuatro de una pelea: la del lugar, la última ronda, el remate y la victoria. */
@@ -131,9 +131,9 @@ export class AudioEngine {
   setVolumes(volumes: Volumes): void {
     this.volumes = volumes;
     if (!this.context) return;
-    this.music.gain.value = volumes.music ** 1.4 * 0.95;
+    this.music.gain.value = volumes.music ** 1.4 * 0.75;
     this.effects.gain.value = volumes.effects ** 1.4 * 1.05;
-    this.voices.gain.value = volumes.voice ** 1.4 * 0.8;
+    this.voices.gain.value = volumes.voice ** 1.4 * 1.1;
   }
 
   private load(key: string): Promise<AudioBuffer | null> {
