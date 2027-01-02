@@ -5,6 +5,7 @@ import { getCharacter } from '../../characters';
 import { auraOf } from '../../characters/tintes';
 import type { CharacterId } from '../../characters/types';
 import type { Moment } from '../cronicas/tipos';
+import type { Parting } from './Pagina';
 import './hoja.css';
 
 /** Once manos, once tintas: cada quien escribe la suya. */
@@ -33,7 +34,7 @@ export function LastPage({ id, text }: { id: CharacterId | null; text: string })
 /** El mundo que amaneció: ocupa la pantalla entera, con su nombre y el de quien lo escribió. */
 export function WorldPlate({ id, title }: { id: CharacterId; title: string }) {
   return (
-    <figure className="mundo" style={{ '--aura': auraOf(id) } as React.CSSProperties}>
+    <figure className="mundo entera" style={{ '--aura': auraOf(id), '--lamina': `url("${worldUrl(id)}")` } as React.CSSProperties}>
       <img src={worldUrl(id)} alt="" />
       <figcaption>
         <span>El mundo de {getCharacter(id).name}</span>
@@ -50,7 +51,7 @@ const FALLS: Partial<Record<`${CharacterId}-${Moment}`, 'nieve' | 'lluvia' | 'br
 };
 
 /** El recuerdo que alguien carga, pintado a pantalla completa. La cámara se acerca al dolor y se aleja de él. */
-export function MomentPlate({ id, moment }: { id: CharacterId; moment: Moment }) {
+export function MomentPlate({ id, moment, parting }: { id: CharacterId; moment: Moment; parting?: Parting | undefined }) {
   const falls = FALLS[`${id}-${moment}`];
-  return <figure className="lamina" data-momento={moment} aria-hidden="true"><img src={plateUrl(id, moment)} alt="" />{falls && <><i data-cae={falls} /><i data-cae={falls} data-cerca /></>}</figure>;
+  return <figure className="lamina entera" data-momento={moment} data-sale={parting} style={{ '--lamina': `url("${plateUrl(id, moment)}")` } as React.CSSProperties} aria-hidden="true"><img src={plateUrl(id, moment)} alt="" />{falls && <><i data-cae={falls} /><i data-cae={falls} data-cerca /></>}</figure>;
 }

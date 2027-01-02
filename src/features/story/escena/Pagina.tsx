@@ -18,14 +18,17 @@ const boxOf = (points: string): { x: number; y: number; width: number; height: n
   return { x, y, width: Math.max(...xs) - x, height: Math.max(...ys) - y };
 };
 
+/** Cómo se va algo que llenaba la pantalla: `tapa` = lo nuevo entra encima; `funde` = se desvanece y deja ver lo de atrás. */
+export type Parting = 'tapa' | 'funde';
+
 export interface ComicPage { readonly id: number; readonly layout: LayoutId; readonly urls: readonly string[]; /** Cuántas viñetas ya se descubrieron. */ readonly shown: number }
 
 /** Una página de historieta: las viñetas se descubren una por una, mientras alguien cuenta. */
-export function Pagina({ page }: { readonly page: ComicPage }) {
+export function Pagina({ page, parting }: { readonly page: ComicPage; readonly parting?: Parting | undefined }) {
   const { id, layout, urls, shown } = page;
-  if (layout === 'g') return <figure className="pagina pagina--g" aria-hidden="true"><img src={urls[0]} alt="" /></figure>;
+  if (layout === 'g') return <figure className="pagina pagina--g entera" data-sale={parting} style={{ '--lamina': `url("${urls[0]}")` } as React.CSSProperties} aria-hidden="true"><img src={urls[0]} alt="" /></figure>;
   return (
-    <div className="pagina" aria-hidden="true">
+    <div className="pagina" data-sale={parting} aria-hidden="true">
       <svg viewBox="-14 -14 2488 1028" preserveAspectRatio="xMidYMid meet">
         <defs>{CUTS[layout].map((points, i) => <clipPath key={i} id={`corte-${id}-${i}`}><polygon points={points} /></clipPath>)}</defs>
         {/* El hueco de lo que falta por contar */}

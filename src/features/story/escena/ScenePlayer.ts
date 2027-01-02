@@ -71,6 +71,10 @@ const PAGE_OFF_MS = 320;
 const VOICE_WAIT_MS = 1600;
 /** Pasos que se preparan con el telón cerrado. */
 const SETUP: ReadonlySet<Step['do']> = new Set<Step['do']>(['musica', 'silencio', 'camara', 'aura']);
+/** Pasos que tapan el escenario entero: antes de uno de ellos no tiene caso levantar el telón. */
+const CURTAIN: ReadonlySet<Step['do']> = new Set<Step['do']>(['lugar', 'viaja', 'negro', 'pagina', 'lamina', 'mundo']);
+/** Pasos que no necesitan que el escenario se vea. */
+const unseen = (step: Step): boolean => SETUP.has(step.do) || step.do === 'quita' || step.do === 'sonido' || (step.do === 'actor' && !step.cast.walks);
 
 /** Recorre los pasos de una escena: manda al director, espera a quien lee y publica qué texto toca. */
 export class ScenePlayer {
@@ -81,7 +85,8 @@ export class ScenePlayer {
   private held = false;
   private wake: (() => void) | null = null;
   private lineId = 0;
-  private wasCovered = false;
+  /** El lugar está montado detrás del telón: se puede levantar en cuanto haga falta verlo. */
+  private mounted = false;
   private cast = new Map<string, Casting>();
 
   constructor(private readonly director: Director, private readonly steps: readonly Step[], private readonly onDone: () => void, private readonly chronicle: string | null = null, /** Las historias avanzan con clic: nada que se lea se va solo. */ private readonly byClick: () => boolean = () => false) {
@@ -142,17 +147,18 @@ export class ScenePlayer {
     const step = this.steps[i]!;
     const { director } = this;
     // Lo que pasa en el escenario se tiene que ver: la página se quita sola.
-    if (this.view.comic && showsOnStage(step)) { this.patch({ line: null, comic: null, covered: this.wasCovered }); await this.pause(PAGE_OFF_MS, false); if (this.stopped) return i + 1; }
+    if (this.view.comic && showsOnStage(step)) { this.patch({ line: null, comic: null, covered: !this.mounted }); await this.pause(PAGE_OFF_MS, false); if (this.stopped) return i + 1; }
+    // El telón se levanta hasta que hay algo que ver: entre una página y otra no se asoma el escenario.
+    else if (this.view.covered && this.mounted && !this.view.comic && !this.view.plate && !unseen(step) && !CURTAIN.has(step.do)) { await this.raise(); if (this.stopped) return i + 1; }
     switch (step.do) {
       case 'lugar': return this.openScene(i);
       case 'viaja': await this.travel(step); break;
       case 'dice': case 'narra': await this.say(step); break;
       case 'objeto': audio.effect('mapa', { gain: 0.6 }); this.patch({ line: null, prop: { id: step.prop, text: step.text } }); if (step.text) await this.look(Math.max(PROP_MS, 2400 + step.text.length * 62)); else await this.pause(1500); break;
-      case 'quita': this.patch({ prop: null, ...((this.view.plate || this.view.comic) && { plate: null, comic: null, covered: this.wasCovered }) }); break;
+      case 'quita': this.patch({ prop: null, ...((this.view.plate || this.view.comic) && { plate: null, comic: null, covered: !this.mounted || !this.stageNext(i + 1) }) }); break;
       case 'pagina': await this.openPage(step); break;
       case 'lamina':
         // El telón queda bajado detrás: al quitarla no se asoma la escena de antes.
-        if (!this.view.plate && !this.view.comic) this.wasCovered = this.view.covered;
         this.patch({ line: null, prop: null, comic: null, plate: { id: step.id, moment: step.moment }, covered: true });
         audio.effect('mapa', { gain: 0.5 });
         await this.pause(PLATE_MS);
@@ -174,6 +180,7 @@ export class ScenePlayer {
         this.patch({ sheet: null });
         break;
       case 'mundo':
+        this.mounted = false;
         // Detrás de la lámina se baja el telón: cuando se quite ya empezó otro lugar.
         this.patch({ covered: true, line: null, prop: null, title: null, sheet: null, comic: null, world: { id: step.id, title: step.text }, flash: this.view.flash + 1 });
         audio.effect('gong', { gain: 0.9 });
@@ -181,7 +188,7 @@ export class ScenePlayer {
         this.patch({ world: null });
         break;
       case 'titulo': this.patch({ line: null, prop: null, title: step.text }); await this.pause(TITLE_MS); this.patch({ title: null }); break;
-      case 'negro': this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(700); break;
+      case 'negro': this.mounted = false; this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(700); break;
       case 'espera': this.patch({ line: null }); await this.pause(step.seconds * 1000); break;
       case 'destello': this.patch({ flash: this.view.flash + 1 }); break;
       case 'tiembla': director.jolt(0.16); audio.blows.play('fall', { rate: 0.6 }); break;
@@ -209,6 +216,16 @@ export class ScenePlayer {
       case 'gag': await this.gag(step.gag); break;
     }
     return i + 1;
+  }
+
+  /** ¿Se llega a ver el escenario antes de que algo lo tape otra vez? */
+  private stageNext(from: number): boolean {
+    const next = this.steps.slice(from).find((step) => !unseen(step));
+    return next !== undefined && !CURTAIN.has(next.do);
+  }
+  private async raise(): Promise<void> {
+    this.patch({ covered: false });
+    await this.pause(COVER_MS + 150, false);
   }
 
   /** El silencio también es un chiste: cada gag trae su pausa. */
@@ -243,6 +260,7 @@ export class ScenePlayer {
     const { director } = this;
     if (!this.view.covered || this.view.plate || this.view.comic) { this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(COVER_MS, false); }
     if (this.stopped) return;
+    this.mounted = false;
     const ready = director.place(stage, mood, weather, [cast]);
     void audio.ambience(stage);
     this.cast = new Map([[cast.slot, cast]]);
@@ -251,6 +269,7 @@ export class ScenePlayer {
     await ready.catch(() => undefined);
     if (this.stopped) return;
     director.settle();
+    this.mounted = true;
     this.patch({ covered: false, line: null, prop: null });
     await this.pause(TRAVEL_MS);
   }
@@ -271,7 +290,6 @@ export class ScenePlayer {
     if (this.stopped || urls.some((url) => url === null)) return;
     await Promise.all(urls.map((url) => panelReady(url!)));
     if (this.stopped) return;
-    if (!this.view.plate && !this.view.comic) this.wasCovered = this.view.covered;
     this.told = 0;
     this.patch({ line: null, prop: null, title: null, plate: null, comic: { id: ++this.pages, layout, urls: urls as string[], shown: 1 }, covered: true });
     audio.effect('mapa', { gain: 0.5 });
@@ -292,6 +310,7 @@ export class ScenePlayer {
     if (place.do !== 'lugar') return i + 1;
     if (!this.view.covered || this.view.plate || this.view.comic) { this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(COVER_MS, false); }
     if (this.stopped) return i + 1;
+    this.mounted = false;
     const company: Casting[] = [];
     for (let j = i + 1; j < this.steps.length && this.steps[j]!.do !== 'lugar' && this.steps[j]!.do !== 'viaja'; j++) { const step = this.steps[j]!; if (step.do === 'actor') company.push(step.cast); }
     this.cast = new Map();
@@ -322,8 +341,9 @@ export class ScenePlayer {
     await ready.catch(() => undefined);
     if (this.stopped) return next;
     this.director.settle();
-    this.patch({ covered: false, line: null, prop: null });
-    await this.pause(COVER_MS + 150, false);
+    this.mounted = true;
+    // Si la escena empieza con una página, se pasa del negro a la viñeta sin enseñar antes a los personajes.
+    if (this.stageNext(next)) await this.raise();
     return next;
   }
 

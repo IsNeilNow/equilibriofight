@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
 import { propUrl } from '../../../shared/lib/assets';
 import { getSettings, updateSettings, useSettings, type Reading } from '../../../shared/lib/settings';
 import { SlantButton } from '../../../shared/ui/controls';
@@ -22,6 +22,22 @@ const MIN_GAP_MS = 110;
 const EMPTY: SceneView = { line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null, comic: null, waiting: false, covered: true, flash: 0, log: [], done: false };
 const noop = (): void => undefined;
 const nothing = (): (() => void) => noop;
+
+/** Lo que tarda en irse una página o una lámina: lo mismo que lo nuevo en entrar. */
+const PART_MS = 520;
+/** Lo que acaba de quitarse, mientras se va. */
+function useParting<T>(now: T | null, key: string | number | null): T | null {
+  const [old, setOld] = useState<T | null>(null);
+  const last = useRef(now);
+  // Antes de pintar: si no, habría un cuadro vacío entre una página y la siguiente.
+  useLayoutEffect(() => {
+    setOld(last.current);
+    const timer = window.setTimeout(() => setOld(null), PART_MS);
+    return () => window.clearTimeout(timer);
+  }, [key]);
+  useLayoutEffect(() => { last.current = now; });
+  return old;
+}
 
 /** Escribe la línea letra a letra, con la voz del animal. */
 function useTyping(line: Line | null): { shown: number; complete: () => void } {
@@ -98,7 +114,13 @@ export function SceneScreen({ chronicle, steps, label, onDone, onExit }: SceneSc
     return () => { created.dispose(); director.dispose(); };
   }, [steps, chronicle]);
   const view = useSyncExternalStore(player?.subscribe ?? nothing, player?.getView ?? (() => EMPTY));
-  const { line, prop } = view;
+  const { line, prop, comic, plate } = view;
+  const plateKey = plate && plate.id + plate.moment;
+  const pastComic = useParting(comic, comic?.id ?? null);
+  const pastPlate = useParting(plate, plateKey);
+  // En una sola lista: la página que se va sigue siendo el mismo elemento y no vuelve a empezar su movimiento.
+  const comics = [...(pastComic && pastComic.id !== comic?.id ? [pastComic] : []), ...(comic ? [comic] : [])];
+  const plates = [...(pastPlate && pastPlate.id + pastPlate.moment !== plateKey ? [pastPlate] : []), ...(plate ? [plate] : [])];
   const { shown, complete } = useTyping(line);
   const typed = line !== null && shown >= line.text.length;
 
@@ -146,8 +168,8 @@ export function SceneScreen({ chronicle, steps, label, onDone, onExit }: SceneSc
       {view.page && <Vineta panels={view.page.panels} text={view.page.text} />}
       {view.flash > 0 && <div className="scene__flash" key={view.flash} aria-hidden="true" />}
       <div className="scene__cover" data-on={view.covered} aria-hidden="true" />
-      {view.comic && <Pagina key={view.comic.id} page={view.comic} />}
-      {view.plate && <MomentPlate key={view.plate.id + view.plate.moment} {...view.plate} />}
+      {comics.map((page) => <Pagina key={page.id} page={page} parting={page === comic ? undefined : comic || plate ? 'tapa' : 'funde'} />)}
+      {plates.map((one) => <MomentPlate key={one.id + one.moment} {...one} parting={one === plate ? undefined : plate ? 'tapa' : 'funde'} />)}
       {prop && <figure className="scene__prop"><img src={propUrl(prop.id)} alt="" />{prop.text && <figcaption>{prop.text}</figcaption>}</figure>}
       {view.sheet && <LastPage key={view.sheet.text} id={view.sheet.id} text={view.sheet.text} />}
       {view.world && <WorldPlate key={view.world.id} id={view.world.id} title={view.world.title} />}

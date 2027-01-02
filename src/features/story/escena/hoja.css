@@ -14,7 +14,7 @@
 
 /* La lámina del mundo que amanece después */
 .mundo { position: absolute; inset: 0; z-index: 3; margin: 0; overflow: hidden; background: #0b0910; pointer-events: none; }
-.mundo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; animation: mundo-abre 7.4s cubic-bezier(.16, .6, .4, 1) both; }
+.mundo img { animation: mundo-abre 7.4s cubic-bezier(.16, .6, .4, 1) both; }
 .mundo::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 92% 62% at 0% 104%, rgba(11, 9, 16, .92), rgba(11, 9, 16, .62) 42%, transparent 78%); }
 .mundo figcaption { position: absolute; z-index: 1; left: 5vw; right: 5vw; bottom: 6.5vh; display: grid; gap: .1em; }
 .mundo figcaption span { font: 400 clamp(20px, 2.3vw, 38px)/1 var(--titulo); color: var(--aura); -webkit-text-stroke: 7px var(--tinta-c); paint-order: stroke fill; animation: aparece .4s .5s backwards; }
@@ -23,7 +23,7 @@
 
 /* El recuerdo de cada quien: la lámina se mueve despacio y algo cae por delante */
 .lamina { position: absolute; inset: 0; margin: 0; overflow: hidden; background: #0b0910; pointer-events: none; animation: aparece .5s; }
-.lamina img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform-origin: 48% 24%; will-change: transform; animation: lamina-entra 30s cubic-bezier(.2, .5, .5, 1) both; }
+.lamina img { transform-origin: 48% 24%; will-change: transform; animation: lamina-entra 30s cubic-bezier(.2, .5, .5, 1) both; }
 .lamina[data-momento='verdad'] img { animation-name: lamina-sale; }
 .lamina::after { content: ""; position: absolute; inset: 0; background: linear-gradient(#0b0910 0 5.5%, transparent 5.6%), linear-gradient(to top, rgba(11, 9, 16, .9), rgba(11, 9, 16, .42) 17%, transparent 32%); }
 .lamina i { position: absolute; inset: -420px -30%; will-change: transform; opacity: .75; animation: lamina-cae 5.4s linear infinite; }
@@ -33,7 +33,7 @@
 .lamina i[data-cae='petalos'] { animation-duration: 11s; background: radial-gradient(ellipse 9px 5px at 22% 34%, #ffd8e6 0 90%, transparent), radial-gradient(ellipse 6px 8px at 70% 72%, #ffc0d8 0 90%, transparent); background-size: 420px 420px; }
 .lamina i[data-cerca] { scale: 1.9; opacity: .5; animation-duration: 3.7s; filter: blur(.6px); } .lamina i[data-cae='lluvia'][data-cerca] { opacity: .2; animation-duration: .44s; } .lamina i:is([data-cae='brasas'], [data-cae='petalos'])[data-cerca] { animation-duration: 7s; }
 @keyframes lamina-cae { from { transform: translate(0, -420px); } to { transform: none; } }
-@keyframes lamina-entra { from { transform: scale(1.015); } to { transform: scale(1.15); } } @keyframes lamina-sale { from { transform: scale(1.15); } to { transform: scale(1.015); } }
+@keyframes lamina-entra { from { transform: none; } to { transform: scale(1.07); } } @keyframes lamina-sale { from { transform: scale(1.07); } to { transform: none; } }
 /* Quien narra deja ver la lámina */
-.lamina ~ .scene__box[data-narration='true'] { min-height: 0; bottom: 10px; padding-block: 12px 20px; } .lamina ~ .scene__box[data-narration='true']::before { background: linear-gradient(90deg, transparent, rgba(11, 9, 16, .56) 18% 82%, transparent); } .lamina ~ .scene__box[data-narration='true'] .scene__more { bottom: 2px; }
+.lamina:not([data-sale]) ~ .scene__box[data-narration='true'] { min-height: 0; bottom: 10px; padding-block: 12px 20px; } .lamina:not([data-sale]) ~ .scene__box[data-narration='true']::before { background: linear-gradient(90deg, transparent, rgba(11, 9, 16, .56) 18% 82%, transparent); } .lamina:not([data-sale]) ~ .scene__box[data-narration='true'] .scene__more { bottom: 2px; }
 @media (prefers-reduced-motion: reduce) { .hoja, .hoja *, .mundo, .mundo *, .lamina, .lamina * { animation: none !important; } }

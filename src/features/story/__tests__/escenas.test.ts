@@ -32,6 +32,29 @@ describe('reproductor de escenas', () => {
     }
   };
 
+  it.each(CHRONICLES)('en «%s» el personaje no se asoma antes de una página', async (id) => {
+    const hides = new Set<Step['do']>(['pagina', 'lamina', 'negro', 'mundo']);
+    const quiet = new Set<Step['do']>(['musica', 'silencio', 'camara', 'aura', 'sonido', 'quita']);
+    for (const steps of scenesOf(id)) for (let i = 0; i < steps.length; i++) {
+      if (steps[i]!.do !== 'lugar') continue;
+      const next = steps.findIndex((s, k) => k > i && !quiet.has(s.do) && !(s.do === 'actor' && !s.cast.walks));
+      if (next < 0 || !hides.has(steps[next]!.do)) continue;
+      let seen = false;
+      const player = new ScenePlayer(stubDirector(), steps.slice(i, next + 1), () => undefined);
+      player.subscribe(() => { seen ||= !player.getView().covered; });
+      void player.play();
+      // Justo antes del paso que tapa todo, el telón sigue abajo.
+      await vi.advanceTimersByTimeAsync(3000);
+      expect(seen).toBe(false);
+    }
+  });
+  it('el telón se levanta en cuanto alguien habla', async () => {
+    const player = new ScenePlayer(stubDirector(), [{ do: 'lugar', stage: 'barco', mood: 'dia', weather: null }, { do: 'pagina', layout: 'g', panels: ['no/existe'] }, { do: 'quita' }, { do: 'narra', text: 'Uno.' }, { do: 'espera', seconds: 9 }], () => undefined);
+    void player.play();
+    await vi.advanceTimersByTimeAsync(6000);
+    expect(player.getView()).toMatchObject({ covered: false, comic: null, line: { text: 'Uno.' } });
+  });
+
   it('saltar termina una sola vez', async () => {
     const done = vi.fn();
     const player = new ScenePlayer(stubDirector(), getChronicle('gato').chapters[0]!.before, done);

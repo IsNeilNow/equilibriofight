@@ -9,13 +9,20 @@
 .pagina__cuadro[data-lista='true'] image { animation: pagina-respira 16s cubic-bezier(.2, .5, .5, 1) both; }
 .pagina__hueco { fill: rgba(248, 236, 214, .035); stroke: rgba(248, 236, 214, .17); stroke-width: 7; stroke-linejoin: round; }
 .pagina__papel { fill: none; stroke: #f8ecd6; stroke-width: 17; stroke-linejoin: round; } .pagina__tinta { fill: none; stroke: #0d0a11; stroke-width: 6; stroke-linejoin: round; }
-.pagina--g { background: #0b0910; } .pagina--g img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform-origin: 50% 40%; animation: pagina-respira 20s cubic-bezier(.2, .5, .5, 1) both; }
+.pagina--g { background: #0b0910; } .pagina--g img { transform-origin: 50% 40%; animation: pagina-respira 20s cubic-bezier(.2, .5, .5, 1) both; }
 .pagina::after { content: ""; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(to top, rgba(11, 9, 16, .96), rgba(11, 9, 16, .62) 46%, transparent); }
+/* Lo que llenaba la pantalla se queda debajo de lo nuevo, o se desvanece; nunca se corta de golpe */
+[data-sale] { transition: opacity .42s ease-in; } [data-sale='funde'] { opacity: 0; }
+/* Un dibujo a pantalla completa se ve entero: si la ventana no es 16:9, lo que sobra lo llena el mismo dibujo desenfocado */
+.entera::before { content: ""; position: absolute; inset: -40px; background: var(--lamina) 50% 40% / cover; filter: blur(26px) brightness(.5); }
+.entera > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+@media (min-aspect-ratio: 184/100) { .entera > img { width: auto; aspect-ratio: 16 / 9; margin-inline: auto; mask-image: linear-gradient(90deg, transparent, #000 3.5% 96.5%, transparent); } }
+@media (max-aspect-ratio: 171/100) { .entera > img { height: auto; aspect-ratio: 16 / 9; top: 0; bottom: auto; margin-top: max(0px, (100vh - 56.25vw) * .3); mask-image: linear-gradient(transparent, #000 3.5% 96.5%, transparent); } }
 @keyframes pagina-cae { from { opacity: 0; transform: translateY(-26px) scale(1.07) rotate(-.7deg); } 30% { opacity: 1; } }
-@keyframes pagina-respira { from { transform: scale(1.085); } to { transform: scale(1.005); } }
-.pagina ~ .scene__box[data-narration='true'] { min-height: 0; bottom: 14px; padding-block: 14px 22px; } .pagina ~ .scene__box[data-narration='true']::before { background: none; }
+@keyframes pagina-respira { from { transform: scale(1.035); } to { transform: none; } }
+.pagina:not([data-sale]) ~ .scene__box[data-narration='true'] { min-height: 0; bottom: 14px; padding-block: 14px 22px; } .pagina:not([data-sale]) ~ .scene__box[data-narration='true']::before { background: none; }
 /* Con la página abierta el retrato se queda en su esquina y no tapa las viñetas */
-.pagina ~ .scene__box { min-height: 118px; bottom: 16px; } .pagina ~ .scene__box .bust { width: 214px; height: 228px; bottom: 6px; }
-.pagina ~ .scene__box[data-bust='true'][data-side='izq'] { padding-left: 246px; } .pagina ~ .scene__box[data-bust='true'][data-side='izq'] h2 { left: 232px; }
-.pagina ~ .scene__box[data-bust='true'][data-side='der'] { padding-right: 246px; } .pagina ~ .scene__box[data-bust='true'][data-side='der'] h2 { right: 232px; }
+.pagina:not([data-sale]) ~ .scene__box { min-height: 118px; bottom: 16px; } .pagina:not([data-sale]) ~ .scene__box .bust { width: 214px; height: 228px; bottom: 6px; }
+.pagina:not([data-sale]) ~ .scene__box[data-bust='true'][data-side='izq'] { padding-left: 246px; } .pagina:not([data-sale]) ~ .scene__box[data-bust='true'][data-side='izq'] h2 { left: 232px; }
+.pagina:not([data-sale]) ~ .scene__box[data-bust='true'][data-side='der'] { padding-right: 246px; } .pagina:not([data-sale]) ~ .scene__box[data-bust='true'][data-side='der'] h2 { right: 232px; }
 @media (prefers-reduced-motion: reduce) { .pagina, .pagina * { animation: none !important; transition: none !important; } }
