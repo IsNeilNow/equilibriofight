@@ -81,6 +81,16 @@ def lentes(c='#c8a040',r=.040,x=.046,y=.035,z=.135,vidrio=False):
 def cresta(c='#d8281c'):
   def f(h): e=h.e; g=e.grupo(); m=h.mat(c,brillo=.3); [e.elip(h(0,.135+.035*math.sin(i*.8+.4),.075-i*.042),V(.014,.045,.030)*h.s,h.R.T,m,g,k=.02) for i in range(5)]
   return f
+def lentes_gata(c='#c8a040',rx=.0405,ry=.0390,x=.0490,y=.0110):
+  """Redondos y a la medida de una cara de gato: cada aro rodea su ojo y se curva con la cara, como los de Lucy (figuras.lentes)."""
+  hondo=lambda x_:.1265-.46*max(0,x_-.050)-4.2*max(0,x_-.066)**1.6
+  def f(h):
+    e=h.e; m=h.mat(c,brillo=.9); g=e.grupo(); w=.0046*h.s
+    for s in(-1,1):
+      e.tubo([h((x+math.cos(t)*rx)*s,y+math.sin(t)*ry,hondo(x+math.cos(t)*rx)) for t in np.linspace(0,6.283,29)],[w]*2,m,g,k=.002)
+      e.tubo(curva([h((x+rx-.002)*s,y+.012,hondo(x+rx)),h(.106*s,y+.020,.056),h(.108*s,y+.024,.0)],8),[w,w*.9],m,g,k=.003)
+    e.tubo(curva([h(-x+rx,y+.008,.1275),h(0,y+.015,.133),h(x-rx,y+.008,.1275)],6),[w]*2,m,g,k=.002)
+  return f
 def moño_flor(c='#ff8ab0',cc='#ffe070',x=.10,y=.11,z=.05,r=.030):
   def f(h): e=h.e; g=e.grupo(); m=h.mat(c); C=h(x,y,z); [e.elip(C+h.R@V(.3*math.cos(a),math.sin(a),-math.cos(a)*.6)*r*1.1*h.s,V(r*.8,r*.8,r*.5)*h.s,h.R.T,m,g) for a in np.linspace(0,6.283,5,endpoint=False)]; e.elip(C+h.R@V(.5,0,.5)*r*.5*h.s,V(r*.6,r*.6,r*.6)*h.s,h.R.T,h.mat(cc),e.grupo())
   return f

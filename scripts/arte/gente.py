@@ -2,7 +2,8 @@
 # con qué nombre hablan en los guiones (para su retrato y su voz)
 HABLAN={'Maestra Soo':'soo','Don Hwan':'hwan','Doña Bori':'bori','Mestre Tainha':'tainha','El abad':'abad','El maestro Isao':'isao','Eva':'eva','Mali':'mali','Kla':'kla','Pulga':'pulga','Anunciador':'anunciador','La abuela':'abuela'}
 quien('pulga','perro','Pulga',pal=dict(pelo='#8a5a36',fuego='#e8c090',blanco='#d8d0c0'),torso='#e0b030',manga=('#e0b030',.42),pierna=('#4a6a9a',.75),pie='#a83a30',pon=[bufanda('#c8402c')],q=.56,m=.55,an=.80,hom=.25,ojos=1.32,quita=('diente',))
-quien('soo','gato','La maestra Soo',pal=dict(pelo='#8a8e9c',oreja='#c89aa0',iris='#8a6a3a'),torso='#efe9e0',manga=('#efe9e0',.92),pon=[chongo('#e4e6ee',palito='#8a3a2a'),lentes(),kimono('#efe9e0','#2a2834','#1c1a22'),falda('#46506e','#2a2f48',1.0)],m=1.1)
+quien('soo','gato','La maestra Soo',pal=dict(pelo='#8a8e9c',oreja='#c89aa0',iris='#8a6a3a'),torso='#efe9e0',manga=('#efe9e0',.92),pon=[chongo('#e4e6ee',palito='#8a3a2a'),lentes_gata(),kimono('#efe9e0','#2a2834','#1c1a22'),falda('#46506e','#2a2f48',1.0)],m=1.1)
+VER['soo']=1
 quien('abad','panda','El abad',pal=dict(negro='#6a6a74',blanco='#f2eee6'),torso='#c8782a',manga=('#c8782a',.95),pon=[barba('#f4f2ee',.24),cejas('#f4f2ee',l=.08,cae=-.06),baston(),falda('#c8782a','#8a3a20',1.05),rebozo('#8a2f24','#f0c060')],q=.80,m=1.35,an=1.2)
 quien('tainha','mono','Mestre Tainha',pal=dict(pelo='#9a9aa4',cara='#c8a084'),quita=('cresta',),torso='#f0e8d8',manga=('#f0e8d8',.45),pierna=('#e8e0cc',.95),pon=[sombrero_paja(),barba('#f0f0f4',.16,.05)],m=1.15,an=1.1)
 quien('anunciador','tigre','El anunciador',pal=dict(pelo='#d8a04a',blanco='#f4e6c4'),quita=('raya',),torso='#f0e8d8',manga=('#a81c3c',.95),pierna=('#1c1a26',1.),pon=[melena('#8a4a22'),saco('#a81c3c',solapa='#f0c040'),moño('#f0c040'),micro()],m=1.5,an=1.2)
