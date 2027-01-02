@@ -1,7 +1,8 @@
-/** Silencio que se deja después de cada diálogo antes de seguir solo. */
-export const REST_MS = 1100;
-const SILENT_BASE_MS = 1300;
-const SILENT_LETTER_MS = 34;
+/** El respiro que queda después de que la voz termina de hablar. */
+export const restMs = (letters: number): number => 950 + Math.min(160, letters) * 7;
+/** Lo que se deja leer una línea sin voz. */
+const SILENT_BASE_MS = 1900;
+const SILENT_LETTER_MS = 48;
 /** Un clic con la voz a punto de acabar espera a que acabe; otro más la corta. */
 export const TAIL_SECONDS = 1.5;
 /** Si el audio se atora, la escena no se queda esperándolo para siempre. */
@@ -27,7 +28,7 @@ export class LinePace {
     if (this.asked) return true;
     if (!typed) return false;
     this.quiet += ms;
-    return auto && this.quiet >= (this.voiced ? REST_MS : SILENT_BASE_MS + this.letters * SILENT_LETTER_MS);
+    return auto && this.quiet >= (this.voiced ? restMs(this.letters) : SILENT_BASE_MS + this.letters * SILENT_LETTER_MS);
   }
   /** Piden seguir. true = ya; false = en cuanto acabe la palabra. */
   ask(left: number): boolean {

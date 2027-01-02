@@ -3,17 +3,19 @@
 [musica recuerdo]
 [pon oso 0]
 [camara lejos]
-> Adán tuvo una casa chiquita, una esposa que se llama Eva y dos hijos que le llegaban a la rodilla. Nunca le faltó nada. Hasta el invierno en que faltó todo.
+[pagina ab oso/llegaban-rodilla oso/sin-harina]
+> Adán tuvo una casa chiquita, una esposa que se llama Eva y dos hijos que le llegaban a la rodilla. Nunca le faltó nada.
+> Hasta el invierno en que faltó todo.
 @Eva(pena): Ya no queda harina, viejo.
-[camara cara oso]
-oso(calma): Voy por más.
+oso(calma): Ahorita vuelvo. Usted deje el agua puesta.
 [lugar muelle noche nieve]
 [musica tension]
 [pon oso -0.9]
 [pon patron=mono 1 tono:-16 "El prestamista"]
 [camara dos]
+[pagina g oso/puerto-oferta]
 > Bajó al puerto y preguntó quién necesitaba a alguien fuerte. Levantó la mano el hombre equivocado.
-patron(picaro): No hay que pegarle a nadie, grandote. Nada más los abrazas. Hasta que paguen.
+patron(picaro): No hay que pegarle a nadie, grandote, faltaba más. Nada más los abrazas. Hasta que se acuerden de pagar.
 oso(duda): ¿Abrazar?
 patron: Fuerte.
 [camara cara oso]
@@ -26,9 +28,11 @@ patron: Fuerte.
 [lugar bangkok noche lluvia]
 [pon oso 0]
 [camara bajo oso]
-> En el puerto le decían El Abrazo. Dobló a panaderos, a pescadores, a hombres que le pedían por favor. El que no podía pagar, pagaba con lo que tuviera en la casa.
-[objeto silla "Tres cucharas. Un cinturón. Una silla."]
-> La silla era de don Elías, un viejo que ya no aguantaba mucho rato de pie. No dijo nada. Se quedó parado, viendo cómo se la llevaban.
+[pagina d oso/abrazo-cobra oso/hilera]
+> En el puerto le decían El Abrazo.
+> Dobló a panaderos, a pescadores, a hombres que le pedían por favor. El que no podía pagar, pagaba con lo que tuviera en la casa. Tres cucharas. Un cinturón.
+[pagina g oso/se-lleva-silla]
+> Una silla. Era de don Elías, un viejo que ya no aguantaba mucho rato de pie. No dijo nada. Se quedó parado, viendo cómo se la llevaban.
 [quita]
 [lugar palestra hielo nieve]
 [musica tristeza]
@@ -42,14 +46,17 @@ chico(duda): Papá. ¿De quién es?
 [silencio]
 > Había doblado a hombres de cien kilos. Esa pregunta lo dobló a él.
 oso(triste): ...Mía.
+[pagina g oso/de-quien-es]
 chico: ¿Y por qué tiene un nombre abajo?
 [negro]
 [lugar escalera noche nieve]
 [musica tristeza]
 [pon oso 0]
 [camara lejos]
-> Esperó a que se durmieran. Bajó al pueblo, tocó en la comisaría y pidió que lo encerraran. Le dieron ocho inviernos.
-@Eva(llora): ¿Cuándo vas a regresar?
+[pagina ba oso/comisaria oso/ocho-inviernos]
+> Esperó a que se durmieran. Bajó al pueblo, tocó en la comisaría con un dedo y pidió que lo encerraran.
+> Le dieron ocho inviernos. Los contó en la pared.
+@Eva(llora): Viejo. ¿Cuándo vas a regresar?
 [camara cara oso]
 oso(llora): Cuando pueda decirle a Bruna de quién es la silla.
 [negro]
@@ -57,11 +64,11 @@ oso(llora): Cuando pueda decirle a Bruna de quién es la silla.
 [musica recuerdo]
 [pon oso 0]
 [camara cerca oso]
-> Salió hace un año. Le devolvieron sus cosas en una bolsa. Las cuida muchísimo. Si alguien le pregunta, dice que son suyas.
-[objeto familia "Una foto de cuatro. Tiene las orillas gastadas de tanto sacarla."]
-oso(amor): Ya voy. Ya mero.
-[quita]
+[pagina g oso/bolsa-foto]
+> Salió hace un año. Le devolvieron sus cosas en una bolsa. Las cuida muchísimo. Si alguien le pregunta, dice que son suyas. La única que de verdad es suya es una foto de cuatro, gastada de tanto sacarla.
+oso(amor): Ya voy. Ya mero llego.
 [camara lejos]
+[pagina g oso/da-vueltas]
 > Desde entonces va de regreso a su casa. Nada más que da muchas vueltas.
 [titulo "Adán"]
 
@@ -70,8 +77,9 @@ oso(amor): Ya voy. Ya mero.
 [lugar palestra recuerdo nieve]
 [musica recuerdo]
 [pon chico=oso 0 chico "Adán, 12 inviernos"]
+[pagina ab oso/cruza-tronco oso/corona-dos]
 > En su pueblo no había escuela de lucha. Había un río helado y troncos que nadie más podía cargar.
-@La madre: ¿Adónde llevas eso?
+@La madre(duda): Mijo, ¿y adónde llevas eso?
 chico(calma): Al otro lado.
 @La madre: ¿Para qué?
 chico(alegre): Para traerlo de regreso.
@@ -83,33 +91,33 @@ chico(alegre): Para traerlo de regreso.
 [titulo "Muchos troncos después"]
 [pon oso -1]
 [entra mono 1.4]
-mono(alegre): ¡Grandote! ¿Qué traes en la bolsa?
+mono(alegre): ¡Opa, grandote! ¿Qué traes en la bolsa, irmão?
 oso(serio): Mis cosas.
 mono(picaro): ¿Me las enseñas?
-oso: No.
-[gag grillos]
-mono: Tranquilo. Lo mío es la fiesta, no las cucharas. ¿Oíste del torneo? El que gane escribe cómo amanece el mundo.
-[camara cara oso]
+oso: No, joven.
+mono: Calma, calma. Lo mío es la fiesta, no las cucharas. ¿Oíste del torneo? El que gane escribe cómo amanece el mundo.
+oso(duda): ¿Cómo amanece? ¿Y se podrá escribir algo que ya pasó?
+mono(duda): Cara... supongo. ¿Por qué? ¿Qué hiciste?
 [silencio]
-oso(duda): ¿Se puede escribir algo que ya pasó?
-[camara dos]
-mono(duda): Supongo. ¿Qué hiciste?
 oso(serio): Nada.
 mono(rie): Ay, grandote. Esa cara la conozco. La he visto en todos mis espejos. ¡Agárrame si puedes!
 --- mono palestra contrarreloj
 [lugar palestra atardecer polvo]
 [pon oso -0.6]
 [pon mono 0.5 herido]
-mono: Ya. Ya. Me agarraste. ¿Me sueltas?
-oso(amor): Estás tibio.
-mono(miedo): ¡Es que estoy vivo, bruto!
+[pagina g oso/agarra-mono]
+mono(harto): Ya. Ya. Tá bom. Me agarraste. ¿Me sueltas?
+oso(amor): Está tibiecito.
+mono(miedo): ¡Es que estoy vivo, cara!
 oso: Mi mamá decía que en invierno hay que juntar tibios.
+[quita]
 mono(duda): ¿Y a ti no te está esperando nadie?
 [camara cara oso]
 [silencio]
 oso(pena): Sí.
 mono: ¿Y qué haces aquí?
 oso: Vueltas.
+[pagina g oso/izquierda-derecha]
 > Al amanecer se colgó la bolsa al hombro y empezó a caminar. A su casa se llegaba por la izquierda. Agarró la derecha.
 
 === El que no quería ser cargado | Bangkok
@@ -118,17 +126,16 @@ oso: Vueltas.
 [musica bangkok]
 [pon cuervo 1.2]
 [entra oso -1.6]
-cuervo(harto): Este ring no aguanta tu peso.
-oso: Peleo parado al lado.
-[gag redoble]
-cuervo(serio): Yo te conozco. Tú cobrabas en el muelle. Le decían El Abrazo.
-[silencio]
-oso(pena): Sí.
-cuervo(enojo): Está en mi libreta. ¿Qué quieres?
-oso: Pregunté por el mar. Una señora dijo: «pregúntale al pájaro triste».
-[camara cara cuervo]
+cuervo: Ciento noventa kilos. Este ring no aguanta.
+oso: Peleo paradito al lado, mijo. No se apure.
+cuervo(serio): Te conozco. Muelle. Cobrabas. Te decían El Abrazo.
+oso(pena): Sí. Ese era yo.
+[pagina g oso/libreta-abrazo]
+cuervo(enojo): Página cuatro. Nos debes una olla. ¿Qué quieres?
+oso: Andaba preguntando por el mar. Y una señora me dijo: «pregúntele al pájaro triste».
+[quita]
 cuervo(enojo): No estoy triste.
-oso(duda): Hay otro pájaro triste, entonces. ¿Lo conoces?
+oso(duda): ¿No? Ah. Entonces hay otro pájaro triste. ¿Usted lo conoce?
 [gag grillos]
 [signo cuervo vena]
 [silencio]
@@ -140,15 +147,18 @@ oso: Cuando el hielo cruje es que quiere romperse. No le tengo miedo al hielo.
 [pon oso -0.8 herido]
 [pon cuervo 0.8 herido]
 cuervo: ¿Por qué no me soltaste cuando te di con el codo?
-oso: Porque estabas llorando.
+oso: Porque estaba usted llorando.
 cuervo(harto): Está lloviendo.
 oso: También.
 [musica recuerdo]
+[pagina g oso/orilla-ring]
 > Se quedaron sentados en la orilla del ring hasta que dejó de llover, o hasta que dejó de importar.
-cuervo: Al sur. El mar está al sur.
+cuervo: Al sur. El mar.
 oso: Ya sé. Lo olí desde ayer.
-cuervo(duda): ¿Entonces a qué viniste?
-oso(pena): A que me cobraras.
+cuervo(duda): ¿Y a qué viniste?
+oso(pena): A que me cobrara lo de la olla.
+[silencio]
+cuervo: ...Saldado.
 
 === Las reglas | Gimnasio de la azotea
 [motivo "Zac no deja entrar a nadie al gimnasio sin saber si es de los buenos. Adán no sabe qué contestarle." "Reconoció a El Abrazo. En la banqueta le tenían miedo a ese nombre."]
@@ -156,37 +166,35 @@ oso(pena): A que me cobraras.
 [musica gimnasio]
 [pon perro 1.1]
 [entra oso -1.5]
-perro(alegre): Órale, ¿tú eres armario o vienes por uno?
-oso: Oso. Adán.
-[signo perro puntos]
-perro(duda): Oye... ¿Adán, Adán? ¿El Abrazo? En mi banqueta nos dormían con ese cuento.
+perro(alegre): ¡Órale! ¿Y tú qué? ¿Eres ropero o vienes por uno?
+oso: Oso, joven. Adán, para servirle.
+perro(duda): A ver, a ver... ¿Adán, Adán? ¿El Abrazo? ¡No manches! En mi banqueta nos dormían con ese cuento.
+[pagina g oso/cuento-banqueta]
 oso(triste): Ya no cobro.
 perro(serio): ¿Seguro?
-oso: Me encerré yo solo.
-[silencio]
-perro: ...Órale. Eso no lo hace nadie. ¿Y a qué le haces ahora?
-oso: Griego y romano. De la cintura para arriba. Sin golpes. Sin patadas.
-perro: ¿¡Quién peleó así por gusto!?
-oso: Los griegos.
+oso: Me encerré yo solo. Ocho inviernos.
+perro(sorpresa): ...Órale. Eso sí no lo hace nadie.
+[quita]
+perro: ¿Y ahora a qué le haces?
+oso: A la greco-romana. De la cintura para arriba. Sin golpes. Sin patadas.
+perro(grita): ¿¡Y QUIÉN PELEA ASÍ POR GUSTO!?
+oso: Los griegos, joven.
 perro(duda): ¿Cuáles griegos? ¿Los del puesto de la esquina?
-oso(serio): No. Esos venden gyros.
-[gag redoble]
-perro: ¿Y dónde andan ahora?
-[camara cara oso]
-[espera 1]
-oso: Muertos.
+oso(serio): No. Esos venden tacos árabes.
+perro: ¿Y dónde andan los otros?
+oso: Ya se murieron.
 [gag grillos]
 [camara cara perro]
-perro(orgullo): ¿Ves? Hay que pegar.
+perro(orgullo): ¿Ves? ¡Por no pegar!
 --- perro gimnasio
 [lugar gimnasio noche chispas]
 [pon oso -0.7]
 [pon perro 0.8 herido]
-perro: Está bien. Está bien. Los griegos sabían cosas.
-oso: Tú también. Tu puño es un tronco chiquito.
-perro(sorpresa): ¿Eso es bueno?
-oso: Es lo mejor que le he dicho a alguien.
-[camara cara perro]
+perro: Bueno, ya. Ya. Los griegos sabían cosas.
+oso: Usted también. Su puño es un tronquito.
+perro(sorpresa): ¿Y eso es bueno?
+oso: Es lo más bonito que le he dicho a alguien.
+[pagina g oso/media-torta]
 perro(amor): ...Ten. Es mi segunda mejor torta.
 oso(duda): ¿Y la primera?
 perro(serio): Ya está adentro.
@@ -200,39 +208,41 @@ perro(serio): Ya está adentro.
 [pon eco=oso 2.4 sombra atras "?"]
 oso: Buenas noches.
 [espera 1]
-oso: Tienes frío. Te vi temblar. Ven.
+oso(pena): Está temblando. Véngase para acá, que hace frío.
 [va eco 0.4]
 [camara cerca oso]
+[pagina ab oso/abraza-sombra oso/como-termina]
 > Lo abrazó, como abrazaba a todos. Sus brazos se cerraron en nada.
 [tiembla]
 [destello]
-[sale eco]
 [musica acabalo]
 [camara cara oso]
-oso: ...¿Cómo termina?
+oso(miedo): ...¿Cómo acababa?
 > El suplé. El primero que aprendió. Lo buscó en las manos y ya no estaba.
+[quita]
+[sale eco]
 [entra tigre 1.3]
-tigre(serio): En pie, grandote. Aquí no se llora parado. Se oye lejos.
+tigre(serio): En pie. Aquí no se llora parado. Se oye lejos.
 oso(llora): Me quitó el final.
-tigre: Entonces lo hacemos hasta que el cuerpo se acuerde. Conmigo. Sin compasión.
-oso(duda): Te va a doler.
+tigre: Se repite hasta que el cuerpo se acuerde. Aquí hay un cuerpo. Úselo.
+oso(duda): Le va a doler, mijo.
 tigre(calma): Ya me ha dolido.
 --- tigre bosque luz:noche herido
 [lugar bosque amanecer]
 [musica bosque]
 [pon oso -0.7]
 [pon tigre 0.8 herido]
-oso(grita): ¡Y CAES CON EL HOMBRO!
+[pagina g oso/con-el-hombro]
+oso(grita): ¡Y SE CAE CON EL HOMBRO!
 tigre(harto): Confirmado. Con el hombro.
 [signo tigre alma]
-oso: Volvió.
-tigre: Nunca se fue. Lo que se llevó fue el dibujo. Tú tienes el tronco.
-[camara cara oso]
-oso: El que me abrazó... ¿era yo?
-tigre(serio): Era el que dejaste en el puerto. Los míos también se quedaron donde los dejé.
-[silencio]
+[quita]
+oso(alegre): Volvió. Ya volvió.
+tigre: Nunca se fue. Se llevó el dibujo. El tronco lo tiene usted.
+oso(pena): El que me abrazó... ¿era yo?
+tigre(serio): El que dejó en el puerto. Los de la guerra también se quedaron donde se los dejó.
 oso(triste): ¿Y sigue cobrando?
-tigre: Los nuestros no saben que ya se acabó la guerra. Hay que ir a decirles.
+tigre: Afirmativo. Nadie le avisó que ya se acabó. Hay que ir a decirle.
 
 === La montaña y la montaña | Patio del Tai Chi
 [motivo "Quiere aprender a abrazar sin apretar. No lo necesita para pelear: lo necesita para llegar a su casa." "Pam Pam también se pasó de fuerza una vez. No va a dejar que su primo cargue con eso sin saber soltarlo."]
@@ -241,32 +251,31 @@ tigre: Los nuestros no saben que ya se acabó la guerra. Hay que ir a decirles.
 [pon panda 1]
 [entra oso -1.4]
 oso(alegre): Primo.
-panda(alegre): ¡Primo! ¿Té?
-[objeto te "La taza se veía como un dedal en su garra."]
+panda(alegre): ¡Primo! ¡Qué gusto! ¿Le ofrezco un té?
+[pagina g oso/dedal]
 oso(triste): Es poquito.
 [sonido bone]
 oso(pena): ...Ya no hay taza.
 panda(harto): Era de la dinastía Ming.
-oso(alegre): ¿Y Ming no la quiere de regreso?
-[gag trombon]
-panda: Es a propósito. Obliga a volver.
+oso(duda): ¿Y el señor Ming no la quiere de regreso?
+[gag redoble]
+panda(calma): Son chiquitas a propósito, primo. Obligan a volver.
 [quita]
 oso(pena): Primo. Mis hijos ya han de estar grandes. ¿Cómo se abraza a alguien sin que le duela?
-[camara cara panda]
 panda: Mmm. Dejando de apretar.
-[camara cara oso]
-oso: No sé hacer eso.
-[camara dos]
-panda: Lo sé. Ven, empújame. Con todo. Y cuando sientas que ganas, suelta.
+oso: Eso no me sale.
+panda: Lo sé. Venga, empújeme usted. Con todo. Y cuando sienta que gana, suelte.
 --- panda templo resiste
 [lugar templo atardecer petalos]
 [pon oso -0.7]
 [pon panda 0.8]
 [camara dos]
-panda: ¿Cuándo soltaste?
+[pagina g oso/suelta-tecnica]
+panda: ¿Y cuándo soltó?
 oso: Cuando me cansé.
 panda(rie): Es la técnica más antigua del mundo.
-oso: Primo. ¿A ti también te dan miedo tus manos?
+[pagina g oso/miedo-manos]
+oso: Primo. ¿A usted también le dan miedo sus manos?
 [camara cara panda]
 panda(serio): Todas las mañanas. Por eso las ocupo en el té.
 
@@ -278,36 +287,37 @@ panda(serio): Todas las mañanas. Por eso las ocupo en el té.
 [pon caballo 2.2]
 [entra oso -1.6]
 ajolote(grita): ¡DAMAS Y CABALLEROS! ¡LLEGÓ EL REFUERZO DEL RING! ¡LITERALMENTE!
-oso(alegre): Hola.
-[gag grillos]
-[sonido ovacion]
+[pagina g oso/todos-contra]
+oso(alegre): Buenas noches. Qué bonito tienen aquí.
 caballo(harto): Que conste que solo estoy aquí por una apuesta que perdí.
 ajolote(picaro): Apostó que yo era pez.
 caballo(orgullo): O sea, sigue siendo debatible.
-ajolote(grita): ¡ANFIBIO!
-ajolote: La mejor lucha del año: ¡todos contra Adán!
-oso(duda): ¿Por qué todos?
-ajolote: ¡Porque de uno en uno no llenamos la arena, compadre!
-[camara cara oso]
+ajolote(grita): ¡ANFIBIO, MI REINA!
+[quita]
+ajolote: ¡La lucha del año, respetable! ¡Todos contra Adán!
+oso(duda): ¿Y por qué todos?
+ajolote(risa): ¡Porque de uno en uno no llenamos la arena, compadre!
 oso(duda): ¿La gente viene a verme caer?
-ajolote: La gente viene a ver si puedes. Es distinto. Es más bonito.
+ajolote(calma): La gente viene a ver si puede. Es distinto, mi rey. Es más bonito.
 --- ajolote+caballo arena
 [lugar arena noche chispas]
 [pon oso -0.6]
 [pon ajolote 0.7 herido]
 [pon caballo 1.9 herido]
 [sonido ovacion]
+[pagina g oso/dos-y-medio]
 > Al final dejó que La Muerte Rosa le contara dos. A la mitad del tres, estornudó.
 ajolote(grita): ¡DOS Y MEDIO! ¡DOS Y MEDIO, RESPETABLE!
-oso(alegre): ¿Lo hice bien?
-caballo(pena): Lo dejaste brillar. Yo no sé hacer eso.
-[camara cara oso]
-oso(pena): Señora máscara. ¿Me firma este papel? Es para mi hija.
+oso(alegre): ¿Lo hice bien? ¿Sí?
+caballo(pena): Lo dejaste brillar. O sea... yo no sé hacer eso.
+[quita]
+oso(pena): Señora máscara. ¿Me firma este papelito? Es para mi hija.
 ajolote(alegre): ¡Claro, compadre! ¿Cómo se llama?
 oso(amor): Bruna. Tenía seis.
 ajolote(duda): ¿Tenía?
 oso(triste): Ha de tener quince.
 [silencio]
+[pagina g oso/firma]
 > La Muerte Rosa firmó despacio. Abajo de la firma puso: «Tu papá se cayó bien bonito».
 
 === Brazos abiertos | El muelle
@@ -318,21 +328,24 @@ oso(triste): Ha de tener quince.
 [pon eco=oso 1.3 sombra "El que está solo"]
 eco: ¿Traes el dinero?
 oso(triste): No. Ya no se cobra.
-eco: Siempre se cobra. ¿Tú crees que te van a abrir la puerta? Te vas a parar ahí, con tu bolsa, y te van a preguntar de quién es la silla.
+[pagina g oso/que-te-abran]
+eco: Siempre se cobra. ¿Tú crees que te van a abrir? Te vas a parar ahí, con tu bolsa, y te van a preguntar de quién es la silla.
 [camara cara oso]
 [silencio]
 oso: Sí.
 oso(serio): Y les voy a decir.
 [camara dos]
 eco(miedo): No te conviene.
-oso(calma): Tú tampoco querías hacerlo. Yo me acuerdo. Tenías hambre.
+[quita]
+oso(calma): Usted tampoco quería hacerlo. Yo me acuerdo. Tenía hambre. Teníamos.
 [aura oso]
-oso(grita): ¡VEN ACÁ!
+oso(grita): ¡VÉNGASE PARA ACÁ!
 --- oso~ muelle luz:tinta gigante
 [lugar muelle amanecer]
 [musica recuerdo]
 [pon oso 0 herido]
 [camara cerca oso]
+[pagina g oso/sin-apretar]
 > Esta vez no apretó. Se quedó con los brazos abiertos hasta que la tinta dejó de temblar y se metió, despacito, debajo de sus pies.
 oso: Ya. Ya. Vámonos juntos.
 
@@ -355,34 +368,32 @@ oso(pena): Es para practicar.
 mono(duda): ¿Practicar qué?
 [signo oso gota]
 oso: La otra. La de mi casa. Esa no me sale.
-mono: ¿Qué dice?
+[pagina ab oso/querida-eva oso/otro-lapiz]
+mono: ¿Y qué dice, irmão?
 [musica tristeza]
 [camara cara oso]
 oso(triste): «Querida Eva». Y ya. Llevo nueve inviernos en «Querida Eva».
 [silencio]
 [camara dos]
 > Marc no se rio. Le consiguió otro lápiz. Fue lo más serio que hizo en todo el viaje.
-oso: Peleo para que haya un lugar tibio. Eso es todo. No es complicado.
+[quita]
+oso: Yo peleo para que haya un lugar tibio. Nada más. No tiene ciencia.
 [negro]
 [viaja oso pasillo]
 [lugar tatami noche]
 [musica tatami]
 [pon pulpo 1.4]
 [entra oso -1.4]
-pulpo(orgullo): Ocho brazos contra dos. ¿De verdad quieres un abrazo?
+pulpo(orgullo): Ocho brazos contra dos. ¿De verdad quiere un abrazo?
 oso: No cuento los brazos. Cuento las espaldas en el suelo.
-pulpo: La fuerza sin forma es solo ruido.
-oso(serio): Entonces escuche bien.
-[camara cara pulpo]
-pulpo: Espera. ¿Por qué viniste? Los demás quieren el Pergamino.
-[camara cara oso]
-oso: Me dijeron que lleva mil años cuidando sus cosas. Solo.
+pulpo: Trae usted los codos pegados al cuerpo. Como quien entra a una casa con cosas que se rompen. ¿Por qué vino? Los demás quieren el Pergamino.
+oso: Me dijeron que lleva mil años cuidando sus cosas. Solito.
 [silencio]
 [camara cara pulpo]
 pulpo: ...
-pulpo(grita): ¡No necesito tu lástima!
+pulpo(grita): ¡No necesito su lástima!
 [camara dos]
-oso: No es lástima. Es invierno.
+oso(calma): No es lástima, señor. Es invierno.
 --- pulpo tatami +1
 [lugar tatami amanecer]
 [pon oso -0.5 herido]
@@ -396,11 +407,13 @@ oso(amor): Abrace.
 [fondo flores pulpo]
 [signo pulpo puntos]
 [camara cara pulpo]
+[pagina g oso/ocho-abrazan]
 > Con ocho brazos, cuando se decide, se abraza muchísimo.
 [fondo nada]
-pulpo(pena): Suéltame tantito. Te toca escribir la última hoja. Lo que pongas, amanece cierto.
+pulpo(pena): Suélteme tantito. Le toca escribir la última hoja. Lo que ponga amanece cierto.
+[quita]
 oso: Escribo despacio.
-pulpo: Tengo mil años.
+pulpo: Tengo mil años. Tómese su tiempo.
 [escribe oso "Que nadie se vaya"]
 
 === FIN I | El invierno que no se acaba
@@ -411,6 +424,7 @@ pulpo: Tengo mil años.
 [pon chico=oso -1.4 chico tono:15 "Bruna"]
 [pon nilo=oso 1.5 chico tono:-15 "Nilo"]
 [camara lejos]
+[pagina g oso/todos-quietos]
 > Amaneció y estaban todos. Eva, Bruna, Nilo, el pan en la mesa. Nadie preguntó de quién era la silla. Nadie preguntaba nada.
 oso(amor): ¿Tienen hambre?
 chico(calma): No, papá.
@@ -427,6 +441,7 @@ nilo(calma): No, papá.
 oso(alegre): Derechita. A ver cuánto creciste.
 [silencio]
 [camara cara oso]
+[pagina g oso/misma-raya]
 > La rayita cayó encima de la de ayer. Que había caído encima de la de antier.
 oso(triste): ...Otra vez igual.
 chico(calma): ¿Está bien, papá?
@@ -446,6 +461,7 @@ oso(calma): Está bien.
 [pon ajolote 2.4]
 [pon chico=oso -2.3 chico tono:15 "Bruna"]
 [camara lejos]
+[pagina g oso/congelados]
 > Nevaba igual que el día anterior. Estaban todos bien juntitos, como a él le gustaba. Llevaban así cuatro meses. O cuarenta.
 chico(calma): Papá. ¿Cuándo voy a crecer?
 oso(alegre): Mañana. ¿Están tibios?
@@ -462,12 +478,14 @@ oso: Pero estás aquí.
 ajolote(triste): Sí. Nada más que ya no tengo nada que contarte. No me ha pasado nada.
 [silencio]
 [camara cara oso]
+[quita]
 > Había juntado a todos los que quería. Y se le estaban apagando en los brazos.
 oso(triste): Mi primo me enseñó una técnica. La más antigua del mundo.
 [camara bajo oso]
 oso(llora): Soltar.
 [tiembla]
 [sonido bone]
+[pagina g oso/abre-brazos]
 > Abrió los brazos. El río crujió primero. Luego crujió todo lo demás.
 [destello]
 [lugar palestra amanecer petalos]
@@ -481,6 +499,7 @@ oso(calma): Regresan. Siempre regresan.
 [lugar palestra amanecer nieve]
 [musica victoria]
 [pon oso -0.4]
+[pagina g oso/bufanda-perg]
 > Borró la hoja y volvió a la montaña con el Pergamino atado al cuello como bufanda. Hacía frío. Mandó una carta que decía «Querida Eva. Voy. Pongan agua».
 [entra chico=oso 1.4 chico tono:15 "Aprendiz"]
 [entra chica=panda 2.3 chico "Otra aprendiz"]
@@ -491,6 +510,7 @@ chica: ¿Y para qué?
 oso: Para aprender a soltarlo.
 [sonido fall]
 [tiembla]
+[pagina g oso/se-me-cayo]
 chico(miedo): ¡Se me cayó!
 oso(rie): Muy bien.
 [objeto corona "La corona de olivo cuelga en la puerta. Es para el que llegue último."]
@@ -503,6 +523,7 @@ oso(rie): Muy bien.
 [pon oso 0]
 [camara cerca oso]
 oso(duda): Uno. Dos. Tres troncos.
+[pagina g oso/hueco-nieve]
 > Habían subido cuatro. El cuarto dejó en la nieve un hueco con forma de espalda.
 [camara cara oso]
 oso(triste): Otra vez tuvo frío. Y no me despertó.
@@ -514,31 +535,33 @@ oso(triste): Otra vez tuvo frío. Y no me despertó.
 [pon oso -0.5 herido]
 [pon pulpo 0.6 herido]
 [camara dos]
-pulpo: El pincel, Adán. Puedes escribir que nunca pasó.
+pulpo: El pincel. Puede escribir que nunca pasó.
 [camara cara oso]
 [silencio]
 oso(triste): Si nunca pasó, don Elías no se acuerda.
 pulpo(calma): Así es. No le dolería.
 oso(serio): Pero seguiría sin silla.
 [silencio]
+[pagina g oso/nombre-dueno]
 > Le devolvió el pincel. Sacó la bolsa de sus cosas y, por primera vez, las contó en voz alta con el nombre de cada dueño.
 [negro]
 [lugar bangkok dia]
 [musica recuerdo]
 [pon oso 0]
 [camara cerca oso]
-[objeto silla "Tres cucharas: las hermanas Prado. Un cinturón: el panadero. Una silla: don Elías."]
-> Las hermanas Prado le aventaron las cucharas a la cabeza. El panadero lloró. Adán no se defendió de ninguno.
+[pagina g oso/avientan]
+> Las hermanas Prado le aventaron las cucharas a la cabeza. Las tres. El panadero lloró. Adán no se defendió de ninguno.
 [quita]
 [lugar palestra atardecer nieve]
 [musica tristeza]
 [pon oso 0]
 [camara cara oso]
+[pagina g oso/toca-dedo]
 > La última puerta fue la más difícil. Tocó con un dedo.
 @Don Elías(serio): Ah. El Abrazo.
 oso(pena): Vengo a traerle su silla.
 [silencio]
-@Don Elías: Llevo nueve años comiendo parado.
+@Don Elías(harto): Nueve años llevo comiendo parado.
 oso(llora): Ya sé.
 @Don Elías(duda): Está mejor que cuando era mía. ¿La barnizaste?
 oso(llora): Cada invierno.
@@ -547,6 +570,7 @@ oso(llora): Cada invierno.
 [camara cara oso]
 oso: Está bien.
 @Don Elías(calma): Pero cárgala adentro. Pesa.
+[pagina g oso/se-sienta-el]
 > La puso junto a la lumbre. El viejo se sentó. Hizo un ruidito que Adán no va a olvidar nunca.
 [negro]
 [lugar palestra amanecer nieve]
@@ -556,6 +580,7 @@ oso: Está bien.
 > Ya no traía bolsa. Le sobraban las manos. Y esta vez, en el camino, agarró la izquierda.
 [sonido puerta]
 [camara cara oso]
+[pagina g oso/frase]
 @Bruna(duda): ¿Quién es?
 [silencio]
 oso(llora): La silla era de don Elías. Se la quité yo. Ya se la devolví.
@@ -567,12 +592,14 @@ oso(llora): La silla era de don Elías. Se la quité yo. Ya se la devolví.
 nilo(sorpresa): ¿Papá? Yo te llegaba a la rodilla.
 [camara cara oso]
 oso(llora): Me lo perdí.
-@Eva(llora): Te perdiste nueve rayitas. Están en la puerta. Métete, que se sale lo tibio.
+[pagina g oso/nueve-rayitas]
+@Eva(llora): Te perdiste nueve rayitas, viejo. Están en la puerta. Métete, que se sale lo tibio.
 [negro]
 [lugar palestra atardecer petalos]
 [musica victoria]
 [pon oso 0]
 [camara cerca oso]
+[pagina g oso/cuatro-sillas]
 > Adentro había cuatro sillas. Una tenía polvo de nueve inviernos. Eva nunca dejó que nadie la usara.
 [objeto familia "Otra foto de cuatro. En esta casi no caben."]
 oso(amor): ¿De quién es esta?

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { getSettings, updateSettings } from '../../shared/lib/settings';
 import { audio } from '../audio/audioEngine';
 import { BOSS_ID } from '../characters';
 import type { Difficulty } from '../combat/ai';
@@ -9,7 +10,7 @@ import { chronicleName, endingOf, getChronicle, isCampaign, prologue, RANK_NAMES
 import type { ChronicleId, Rank } from './cronicas/tipos';
 import { getAlbum, mark, noteFight, seeEnding, seeOrigin } from '../logros/album';
 import { SceneScreen } from './escena/SceneScreen';
-import { Briefing, ChapterDone, ChapterList, ChronicleMap, EndingCard, Retry } from './pantallas';
+import { Briefing, ChapterDone, ChapterList, ChronicleMap, EndingCard, ReadingChoice, Retry } from './pantallas';
 import { SaveSlots } from './SaveSlots';
 import { addPlaytime, getSlot, isDone, isDue, isOpen, progressOf, rankOf, restart, saveBeat, saveEnding, saveFloor, saveStars, setDifficulty, useSlots, type Beat, type SlotIndex } from './partidas';
 import { isUnlocked, recordChronicle, recordFight } from '../progreso/desbloqueo';
@@ -18,6 +19,7 @@ import { relayLife, starsFor, storyConfig, storyDifficulty } from './reglas';
 interface Place { readonly slot: SlotIndex; readonly id: ChronicleId; readonly chapter: number }
 type View =
   | { readonly at: 'partidas' }
+  | { readonly at: 'lectura'; readonly then: View }
   | { readonly at: 'prologo'; readonly then: View }
   | { readonly at: 'mapa'; readonly slot: SlotIndex; readonly from: ChronicleId | null }
   | { readonly at: 'capitulos'; readonly slot: SlotIndex; readonly id: ChronicleId }
@@ -55,7 +57,9 @@ const continueStory = (slot: SlotIndex, id: ChronicleId): View => {
 };
 
 /** La primera vez que alguien entra a la historia ve de qué se trata. */
-const openStory = (then: View): View => (getAlbum().marks.includes('prologo') ? then : { at: 'prologo', then });
+const afterReading = (then: View): View => (getAlbum().marks.includes('prologo') ? then : { at: 'prologo', then });
+/** Antes que nada se pregunta cómo la quiere ver: sola o con clic. Solo una vez; después se cambia en cualquier escena o en Opciones. */
+const openStory = (then: View): View => (getSettings().reading === null ? { at: 'lectura', then } : afterReading(then));
 
 function transitionTo(next: View): TransitionKind {
   switch (next.at) {
@@ -102,7 +106,8 @@ function StoryView({ view, go, onExit }: { view: View; go: (next: View) => void;
   const slots = useSlots();
   switch (view.at) {
     case 'partidas': return <SaveSlots onBack={onExit} onOpen={(slot) => go(openStory({ at: 'mapa', slot, from: getSlot(slot)?.last ?? null }))} onContinue={(slot) => { const last = getSlot(slot)?.last; go(openStory(last ? continueStory(slot, last) : { at: 'mapa', slot, from: null })); }} />;
-    case 'prologo': { const leave = (): void => { mark('prologo'); go(view.then); }; return <SceneScreen cinema chronicle="prologo" steps={prologue().steps} label={`Prólogo: ${prologue().title}`} onDone={leave} onExit={leave} />; }
+    case 'lectura': return <ReadingChoice onPick={(reading) => { updateSettings({ reading }); go(afterReading(view.then)); }} onBack={() => go({ at: 'partidas' })} />;
+    case 'prologo': { const leave = (): void => { mark('prologo'); go(view.then); }; return <SceneScreen chronicle="prologo" steps={prologue().steps} label={`Prólogo: ${prologue().title}`} onDone={leave} onExit={leave} />; }
     case 'mapa': return <ChronicleMap save={slots[view.slot]} initial={view.from} onDifficulty={(d) => setDifficulty(view.slot, d)} onBack={() => go({ at: 'partidas' })} onPick={(id) => { if (isOpen(slots[view.slot], id) && (isCampaign(id) || isUnlocked(id))) go({ at: 'capitulos', slot: view.slot, id }); }} />;
     case 'capitulos': {
       const { slot, id } = view;
@@ -112,7 +117,7 @@ function StoryView({ view, go, onExit }: { view: View; go: (next: View) => void;
     case 'origen': {
       const { id, then } = view;
       const film = getChronicle(id).origin;
-      return film && <SceneScreen cinema chronicle={id} steps={film.steps} label={`Origen de ${chronicleName(id)}: ${film.title}`} onExit={() => go({ at: 'capitulos', slot: view.slot, id })} onDone={(skipped) => { if (!isCampaign(id)) seeOrigin(id); if (!skipped) mark('funcion'); go(then); }} />;
+      return film && <SceneScreen chronicle={id} steps={film.steps} label={`Origen de ${chronicleName(id)}: ${film.title}`} onExit={() => go({ at: 'capitulos', slot: view.slot, id })} onDone={(skipped) => { if (!isCampaign(id)) seeOrigin(id); if (!skipped) mark('funcion'); go(then); }} />;
     }
     case 'escena': return <StoryScene key={`${view.id}-${view.chapter}-${view.part}`} view={view} go={go} />;
     case 'aviso': return <Briefing key={`${view.id}-${view.chapter}`} id={view.id} chapter={getChronicle(view.id).chapters[view.chapter]!} onFight={() => go(fightView(view))} onBack={() => go({ at: 'capitulos', slot: view.slot, id: view.id })} />;
@@ -143,7 +148,7 @@ function StoryView({ view, go, onExit }: { view: View; go: (next: View) => void;
         seeEnding(id, rank);
         go({ at: 'cierre', slot, id, rank });
       };
-      return <SceneScreen cinema key={`${id}-${rank}`} chronicle={id} steps={ending.steps} label={`Final de ${chronicleName(id)}${isCampaign(id) ? '' : `, ${RANK_NAMES[rank]}`}: ${ending.title}`} onExit={() => go({ at: 'capitulos', slot, id })} onDone={finish} />;
+      return <SceneScreen key={`${id}-${rank}`} chronicle={id} steps={ending.steps} label={`Final de ${chronicleName(id)}${isCampaign(id) ? '' : `, ${RANK_NAMES[rank]}`}: ${ending.title}`} onExit={() => go({ at: 'capitulos', slot, id })} onDone={finish} />;
     }
     case 'cierre': return <EndingCard id={view.id} rank={view.rank} save={slots[view.slot]} onNext={() => go({ at: 'mapa', slot: view.slot, from: view.id })} />;
   }

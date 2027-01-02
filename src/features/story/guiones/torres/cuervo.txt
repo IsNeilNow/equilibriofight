@@ -3,7 +3,9 @@
 [musica bangkok]
 [pon cuervo 0]
 [camara cara cuervo]
+[pagina g torres/cuervo-5a]
 > Soñó que era de día y que todos le pagaban. El que lo empujó. El que se rio. El que nunca devolvió la olla.
+[quita]
 @Un deudor(pena): Aquí está. Con intereses.
 cuervo(serio): Bien. El que sigue.
 > Se acabó la fila. Se acabó la lista. Se quedó parado con las manos llenas y no supo en qué gastarlo.
@@ -25,7 +27,9 @@ gato: Entonces no era eso.
 [pon cuervo 0]
 [camara cerca cuervo]
 > Despertó con los puños cerrados. Los abrió. No traía nada.
+[pagina g torres/cuervo-5b]
 > En la puerta alguien había dejado la olla. Lavada. Sin nota.
+[quita]
 cuervo(sorpresa): ...Yo ya no me acordaba de esta.
 > Era mentira. Pero le gustó decirlo.
 === 9 | La mesa larga | tope:perro | ¿Quién se sienta en el lugar vacío?
@@ -33,7 +37,9 @@ cuervo(sorpresa): ...Yo ya no me acordaba de esta.
 [musica recuerdo]
 [pon cuervo 0]
 [camara lejos]
+[pagina g torres/cuervo-9a]
 > Soñó con una mesa de nueve pisos de largo. Había que caminarla por encima, con cuidado de no pisar los platos.
+[quita]
 @Un abuelo cuervo(serio): Espalda derecha. Aquí se sienta el que se lo gana.
 @Una tía cuervo(serio): Aquí no se llora.
 @Un abuelo cuervo: Aquí no se pide dos veces.
@@ -56,7 +62,9 @@ perro(rie): ¡Uy, haberlo dicho! ¡Yo creía que se ganaba comiendo!
 [musica bangkok]
 [pon cuervo 0]
 [camara cara cuervo]
+[pagina g torres/cuervo-9b]
 > Despertó con hambre. Puso la mesa: uno, dos, tres... Puso de más, como siempre.
+[quita]
 @Una niña de la calle(pena): ¿Ese está ocupado?
 [silencio]
 cuervo(serio): No. Te estaba esperando.
@@ -66,7 +74,9 @@ cuervo(serio): No. Te estaba esperando.
 [musica tension]
 [pon cuervo 0]
 [camara bajo cuervo]
+[pagina g torres/cuervo-11a]
 > Cada piso llevaba escrito el nombre de alguien que le había hecho algo. Era una torre altísima.
+[quita]
 cuervo(orgullo): La hice yo.
 @Voz de la torre: Se nota. Está muy bien construida. ¿Y dónde vives tú?
 [camara cara cuervo]
@@ -91,7 +101,9 @@ cuervo(calma): Descansa.
 [musica esperanza]
 [pon cuervo 0]
 [camara lejos]
+[pagina g torres/cuervo-11b]
 > La torre no se cayó. Le puso ventanas. Ahora ahí anidan cuervos de todo el barrio, que hacen un escándalo tremendo.
+[quita]
 [camara cara cuervo]
 > Despertó de buenas. Se asustó tantito.
 cuervo(duda): ¿Y esto qué es?

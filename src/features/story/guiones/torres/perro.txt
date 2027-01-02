@@ -3,7 +3,9 @@
 [musica gimnasio]
 [pon perro 0]
 [camara cara perro]
+[pagina g torres/perro-5a]
 > Zac se durmió con tres pesos en la bolsa y soñó con un casino de cinco pisos.
+[quita]
 @Un letrero(alegre): ¡Hoy se apuesta lo que más trabajo le costó!
 perro(duda): ¿Mis guantes? ¿Mi gimnasio?
 @Un letrero: No, joven. Eso se compra.
@@ -24,7 +26,9 @@ perro(rie): Me tardé como veinte años en juntarlo. ¡Va!
 [pon perro 0]
 [camara cerca perro]
 > Despertó. Los tres pesos seguían en la bolsa. Alguien le había puesto encima una cobija.
+[pagina g torres/perro-5b]
 perro(duda): ¿Quién fue?
+[quita]
 @Un chamaco(pena): Yo, profe. Tenía frío usted.
 [silencio]
 perro(amor): Híjole. Gané.
@@ -33,7 +37,9 @@ perro(amor): Híjole. Gané.
 [musica tristeza]
 [pon perro 0]
 [camara lejos]
+[pagina g torres/perro-9a]
 > En el sueño esperaba el camión en una banqueta. Llevaba ahí toda la noche con un lugar apartado a su lado, con la gorra encima.
+[quita]
 @Una señora(duda): ¿Está ocupado, joven?
 perro: Sí. Ahorita viene.
 @Una señora: Eso me dijo ayer. Y antier.
@@ -57,7 +63,9 @@ oso: Se lo cuido parado, entonces. Pero primero me tumbas.
 [musica esperanza]
 [pon perro 0]
 [camara lejos]
+[pagina g torres/perro-9b]
 > Cuando salió el sol quitó la gorra. No porque se hubiera rendido. Porque la señora venía cargando bolsas.
+[quita]
 perro(alegre): Siéntese, siéntese. Yo voy bien aquí.
 > Despertó parado. Había un lugar libre, y no le dolió verlo.
 === 11 | El ring sin cuerdas | tope:cuervo | ¿Quién te cuida a ti?
@@ -65,7 +73,9 @@ perro(alegre): Siéntese, siéntese. Yo voy bien aquí.
 [musica tension]
 [pon perro 0]
 [camara bajo perro]
+[pagina g torres/perro-11a]
 > Soñó con un ring del tamaño de una ciudad. No tenía cuerdas, ni campana, ni esquina.
+[quita]
 @Anunciador: En esta esquina... no hay nadie.
 perro(orgullo): Yo no necesito esquina. Yo soy la esquina de todos.
 [silencio]
@@ -90,7 +100,9 @@ perro(grita): ¡PUES QUE SE OIGA! ¡ME DUELE UN BUEN!
 [pon perro 0]
 [pon cuervo 1.4]
 [camara dos]
+[pagina g torres/perro-11b]
 > Despertó con un arroz enfrente y un pájaro muy serio sentado en la silla.
+[quita]
 cuervo(harto): Gritabas dormido. Que te dolía.
 perro(pena): ¿Y viniste desde Bangkok?
 cuervo: Pasaba.

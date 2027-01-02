@@ -3,7 +3,9 @@
 [musica arena]
 [pon ajolote 0]
 [camara lejos]
+[pagina g torres/ajolote-5a]
 > Soñó que su trajinera volaba y que en cada piso de nubes había una fiesta distinta. Y en todas, la necesitaban.
+[quita]
 @Una nube(alegre): ¡Cuéntanos otro!
 ajolote(alegre): ¡Va! ¿Qué le dijo un pez a otro pez?
 @Una nube: ¡Nada!
@@ -27,14 +29,18 @@ ajolote(duda): No sé. Nunca he preguntado.
 [pon ajolote 0]
 [camara cerca ajolote]
 > Despertó en domingo. Colgó un letrero en la taquilla: «Hoy no hay función. La estrella está viendo pasar el agua».
+[pagina g torres/ajolote-5b]
 > Llegaron igual. Se sentaron en la orilla, calladitos, a verla con ella.
+[quita]
 ajolote(amor): ...Mira nada más. Lleno total.
 === 9 | El mercado de las máscaras | tope:gato | ¿Cuál es la que no te puedes quitar?
 [lugar arena noche chispas]
 [musica muelle]
 [pon ajolote 0]
 [camara lejos]
+[pagina g torres/ajolote-9a]
 > Nueve pisos de puestos y en todos vendían máscaras. La de «Estoy bien, gracias». La de «No es nada». La de «Ahorita se me pasa».
+[quita]
 ajolote(alegre): ¡Ay, esta la tengo! ¡Y esta! ¡Y esta también!
 @La vendedora(calma): Son las que más se gastan. ¿Y la rosa, seño, a cómo la da?
 [camara cara ajolote]
@@ -61,13 +67,17 @@ ajolote(alegre): ¡Muy bien, grac...!
 [silencio]
 ajolote(pena): Cansada. Ando cansada, doña Lucha.
 @Doña Lucha(calma): Ay, mija. Siéntese. Yo le cuido las flores.
+[pagina g torres/ajolote-9b]
 > Se le hizo rarísimo. Se le hizo muy bonito. Se sentó.
+[quita]
 === 11 | La tercera caída | tope:oso | ¿Y si no te levantas?
 [lugar arena tinta]
 [musica tension]
 [pon ajolote 0]
 [camara bajo ajolote]
+[pagina g torres/ajolote-11a]
 > En esta torre cada piso era una lona, y en cada lona se caía. Y se levantaba. Y la siguiente era tantito más dura.
+[quita]
 @Público(grita): ¡LEVÁNTATE! ¡LEVÁNTATE!
 [camara cara ajolote]
 ajolote(alegre): ¡Ya voy! ¡Ya voy!
@@ -90,7 +100,9 @@ ajolote(amor): Hazte para allá. Tantito, nada más. Y luego nos paramos las dos
 [pon ajolote 0 herido]
 [cae ajolote]
 [camara suelo]
+[pagina g torres/ajolote-11b]
 > Se quedó acostada en la lona. Un minuto. Dos. El público, que es muy listo, se fue callando.
+[quita]
 > Nadie contó hasta tres.
 [silencio]
 [camara cara ajolote]

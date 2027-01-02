@@ -1,0 +1,21 @@
+/* Página de historieta: tinta, papel y una viñeta a la vez */
+.pagina { position: absolute; inset: 0; z-index: 0; margin: 0; overflow: hidden; pointer-events: none; animation: aparece .25s;
+  background: radial-gradient(circle, rgba(246, 234, 208, .05) 24%, transparent 27%) 0 0 / 13px 13px, radial-gradient(ellipse at 50% 36%, #2a2130, #0e0b13 76%); }
+.pagina svg { position: absolute; left: 1.2vw; right: 1.2vw; top: 1.6vh; width: 97.6vw; height: min(75vh, 41vw); overflow: visible; }
+.pagina__cuadro { opacity: 0; transform-box: fill-box; transform-origin: 50% 60%; transition: filter .5s; }
+.pagina__cuadro[data-lista='true'] { opacity: 1; animation: pagina-cae .34s cubic-bezier(.2, 1.15, .35, 1); filter: brightness(.66) saturate(.8); }
+.pagina__cuadro[data-ahora='true'] { filter: none; }
+.pagina__cuadro image { transform-box: fill-box; transform-origin: 50% 42%; }
+.pagina__cuadro[data-lista='true'] image { animation: pagina-respira 16s cubic-bezier(.2, .5, .5, 1) both; }
+.pagina__hueco { fill: rgba(248, 236, 214, .035); stroke: rgba(248, 236, 214, .17); stroke-width: 7; stroke-linejoin: round; }
+.pagina__papel { fill: none; stroke: #f8ecd6; stroke-width: 17; stroke-linejoin: round; } .pagina__tinta { fill: none; stroke: #0d0a11; stroke-width: 6; stroke-linejoin: round; }
+.pagina--g { background: #0b0910; } .pagina--g img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; transform-origin: 50% 40%; animation: pagina-respira 20s cubic-bezier(.2, .5, .5, 1) both; }
+.pagina::after { content: ""; position: absolute; inset: auto 0 0; height: 30%; background: linear-gradient(to top, rgba(11, 9, 16, .96), rgba(11, 9, 16, .62) 46%, transparent); }
+@keyframes pagina-cae { from { opacity: 0; transform: translateY(-26px) scale(1.07) rotate(-.7deg); } 30% { opacity: 1; } }
+@keyframes pagina-respira { from { transform: scale(1.085); } to { transform: scale(1.005); } }
+.pagina ~ .scene__box[data-narration='true'] { min-height: 0; bottom: 14px; padding-block: 14px 22px; } .pagina ~ .scene__box[data-narration='true']::before { background: none; }
+/* Con la página abierta el retrato se queda en su esquina y no tapa las viñetas */
+.pagina ~ .scene__box { min-height: 118px; bottom: 16px; } .pagina ~ .scene__box .bust { width: 214px; height: 228px; bottom: 6px; }
+.pagina ~ .scene__box[data-bust='true'][data-side='izq'] { padding-left: 246px; } .pagina ~ .scene__box[data-bust='true'][data-side='izq'] h2 { left: 232px; }
+.pagina ~ .scene__box[data-bust='true'][data-side='der'] { padding-right: 246px; } .pagina ~ .scene__box[data-bust='true'][data-side='der'] h2 { right: 232px; }
+@media (prefers-reduced-motion: reduce) { .pagina, .pagina * { animation: none !important; transition: none !important; } }

@@ -7,7 +7,7 @@ Juego de pelea 2D hecho con React, TypeScript estricto y three.js (solo como com
 - **Sin instalar nada:** el juego viene en tres archivos, `EquilibrioFight-1.zip`, `EquilibrioFight-2.zip` y `EquilibrioFight-3.zip`. Descomprime los tres en el mismo lugar (si pregunta, combina las carpetas) y abre `JUGAR.html` con doble clic (Chrome, Edge o Firefox). No lo saques de su carpeta: los dibujos, la música y las voces están al lado, en `public/`.
 - **Con toda la tarjeta gráfica:** abre `JUGAR en Windows.bat`, `JUGAR en Mac.command` o `JUGAR en Linux.sh`, que están junto a `JUGAR.html`. Buscan Chrome, Edge o Brave y le piden que use la tarjeta de alto rendimiento; no instalan nada ni cambian la configuración. Ese navegador guarda su propio avance: si ya tenías partidas, llévalas con Opciones → *Guardar copia de todo*.
 - Al abrir hay una pantalla de carga: deja listos los pinceles, los sombreados, las voces y todas las técnicas antes de la portada, para que nada se detenga después (`src/features/flow/arranque.ts`). Si el navegador está pintando con el procesador, ahí mismo lo dice y explica cómo encender la tarjeta.
-- La parte 2 lleva los dibujos de Marc, Ryder, La Muerte Rosa, Neil y Maestro Andre y los otros colores de todos; la 3, las voces de la historia, las torres, el Infierno y los encuentros. Si cada .zip quedó en su propia carpeta, una junto a la otra, el juego también la encuentra; si falta, lo dice al abrir.
+- La parte 2 lleva los dibujos de Marc, Ryder, La Muerte Rosa, Neil y Maestro Andre y los otros colores de todos; la 3, las viñetas y las voces de la historia, las torres, el Infierno y los encuentros. Si cada .zip quedó en su propia carpeta, una junto a la otra, el juego también la encuentra; si falta, lo dice al abrir.
 - **Desde el código** (Node 22.12 o superior, de [nodejs.org](https://nodejs.org)):
 
 ```bash
@@ -22,7 +22,7 @@ Las imágenes sueltas (menús, escenarios, retratos) viajan una sola vez, juntas
 
 ## Publicar en la web
 
-Cada vez que se sube un cambio a la rama `main`, GitHub compila el juego y lo publica en GitHub Pages (`.github/workflows/pages.yml`). La versión web lleva los dibujos, las caras y los sonidos en binario (`scripts/web.ts`): pesa unos 840 MB y GitHub admite 1 GB, así que conviene vigilar el tamaño al agregar personajes.
+Cada vez que se sube un cambio a la rama `main`, GitHub compila el juego y lo publica en GitHub Pages (`.github/workflows/pages.yml`). La versión web lleva los dibujos, las caras y los sonidos en binario (`scripts/web.ts`): pesa unos 980 MB y GitHub admite 1 GB, así que conviene vigilar el tamaño al agregar personajes.
 
 ## Peleadores y candados
 
@@ -100,9 +100,11 @@ Dos iguales nunca salen del mismo color: el que ya lleva uno queda apagado para 
 
 Trece crónicas con voces: una por luchador (un origen, 8 capítulos y tres finales), **Los que rompen, los que guardan** (9 capítulos con todos; se abre al terminar dos) y **La Marea Negra** (8 capítulos; se abre al terminar la anterior).
 
-- La primera vez se abre con el **prólogo** (qué es el Pergamino, qué se gana y quiénes vienen). Prólogo, orígenes y finales corren solos, como una película: con `Auto` se detienen y con `Saltar` se omiten. Todos se vuelven a ver en la Sala de logros.
+- La primera vez se abre con el **prólogo** (qué es el Pergamino, qué se gana y quiénes vienen). Con `Saltar` se omite lo que sea. Todos se vuelven a ver en la Sala de logros.
+- Se cuenta **como historieta**: más de setecientas viñetas repartidas en páginas de uno a cuatro cuadros, que se van descubriendo con cada cosa que se dice, mezcladas con las escenas animadas. Los personajes que no pelean (maestras, hermanos, vecinos, público) tienen su propio dibujo y su retrato al hablar.
+- **Automático o con clic:** se pregunta antes de empezar la historia y se cambia cuando sea, en la barra de la escena o en Opciones. En automático nunca se pasa de línea hasta que la voz termina; con clic, espera a que tú avances.
 - Cada capítulo es escena, motivo, pelea y escena: antes de pelear, el narrador dice por qué pelea cada uno. Todo se puede omitir.
-- Solo se juegan las crónicas de quienes ya abriste. Las dos campañas piden, además, que estén abiertos todos los que pelean en ellas. En las escenas: Enter, clic o A/✕ avanza; `Auto` las pasa solas; `Historial` enseña lo que ya se dijo; Esc pausa.
+- Solo se juegan las crónicas de quienes ya abriste. Las dos campañas piden, además, que estén abiertos todos los que pelean en ellas. En las escenas: Enter, clic o A/✕ avanza; `Historial` enseña lo que ya se dijo; Esc pausa.
 - Se guarda solo en cada paso, en tres partidas. La memoria es del navegador y de la carpeta donde está el juego: si vas a mover el juego o cambiar de navegador, usa **Guardar copia** y después **Abrir una copia**.
 - Tres estrellas por capítulo: ganar, no perder combates y terminar con vida o con un superespecial.
 - Si pierdes, vuelves con más vida, y puedes bajar la dificultad ahí mismo.
@@ -157,6 +159,8 @@ gato(harto): Ajá.                 grita, rie, calma, serio, alegre, enojo, tris
 [gag disco]                       chistes con su sonido y su pausa: disco grillos redoble trombon fanfarria
 [zukon perro]                     se cae de espaldas y se levanta; [zukon todos]
 @Voz: Fuera de cuadro.            > Narración.
+[pagina ab gato/rincon gato/libro]  página de historieta: un cuadro (g), dos (d ab ba), tres (t i e) o cuatro (c). Cada cosa que se dice
+                                  descubre el cuadro que sigue; se quita con [quita]. Mientras está abierta puede hablar cualquiera
 [vineta perro:mirada cuervo:grito perro:grito "¡Texto!"]   página de manga en tinta: tres cuadros con mirada, grito o dolor
 [objeto carta "Texto"] [quita]    también: [cae x] [levanta x] [hace x hk] [va x 1] [sale x] [aura x] [tiembla] [destello] [titulo "..."]
 --- perro bangkok herido luz:noche   la pelea. Reglas: herido contrarreloj resiste unico furia gigante viento, +1; `mono+oso` relevos; `gato~` su sombra
@@ -324,6 +328,7 @@ Todo lo de los peleadores está en `scripts/arte/luchadores/`:
 - `fisica.py`: cintos, faldones, colas, pelo, listones y cadenas se simulan a 240 pasos por segundo dentro de cada animación: pesan, frenan con el aire y chocan con piernas y cadera. `pliegues.py` traza las arrugas de cada prenda.
 - `pelaje.py` y `pelo.cpp`: el pelo de cada animal, uno por uno (largo, peinado y mechones según la especie; plumas en el cuervo). Los que no tienen pelo —rana, pulpo y ajolote— no lo llevan. `detalles.py`: cicatrices y bigotes.
 - `gestos.py`, `habla.py`: las caras y los gestos de la historia. `bustos.py`: retratos que hablan, primeros planos y siluetas de la portada.
+- `scripts/arte/vinetas.py`: las viñetas. Cada crónica tiene su guion gráfico en `historieta/<crónica>.py`; `python3 scripts/arte/vinetas.py gato` dibuja las que falten y `… hoja gato` hace una hoja para revisarlas. `secundarios.py` y `gente.py`: los personajes que no pelean; `cosas.py`: la utilería.
 - `tinta.py` y `esc3.cpp`: convierten la escultura en dibujo 2D con contorno y sombras. `volumen.py`: hacia dónde mira cada punto y cuánto lo tapa el propio cuerpo.
 
 ```bash

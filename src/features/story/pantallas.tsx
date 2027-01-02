@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { backdropLayers, plateUrl, poseUrl, worldUrl } from '../../shared/lib/assets';
+import type { Reading } from '../../shared/lib/settings';
 import { Choices, Screen, SlantButton } from '../../shared/ui/controls';
 import { Icon } from '../../shared/ui/Icon';
 import { SelectIcon } from '../../shared/ui/Portrait';
@@ -165,6 +166,20 @@ export function ChapterList({ id, progress, difficulty, onBack, onContinue, onCh
   );
 }
 
+/* ───────────── Cómo se ven las historias ───────────── */
+
+export function ReadingChoice({ onPick, onBack }: { onPick: (reading: Reading) => void; onBack: () => void }) {
+  return (
+    <Screen title="¿Cómo quieres ver las historias?" onBack={onBack}>
+      <div className="lectura">
+        <button type="button" autoFocus onClick={() => onPick('auto')}><b>Automático</b><span>Corren solas, como una película. Cada quien termina de hablar antes de que siga el otro.</span></button>
+        <button type="button" onClick={() => onPick('clic')}><b>Con clic</b><span>Tú llevas el paso: nada avanza hasta que haces clic o aprietas Espacio.</span></button>
+      </div>
+      <p className="lectura__nota">Lo puedes cambiar cuando quieras, arriba a la derecha en cualquier escena o en Opciones.</p>
+    </Screen>
+  );
+}
+
 /* ───────────── Antes y después de pelear ───────────── */
 
 /** Lo que está en juego: por qué pelea uno, por qué no se quita el otro y, si las hay, las condiciones. */
@@ -174,7 +189,7 @@ export function Briefing({ id, chapter, onFight, onBack }: { id: ChronicleId; ch
   const rival = fight.rivals[0]!;
   useEffect(() => {
     let alive = true;
-    const timer = window.setTimeout(() => { void audio.line(id, voiceKey('narra', motive.hero)).then((seconds) => { window.setTimeout(() => { if (alive) void audio.line(id, voiceKey('narra', motive.rival)); }, seconds * 1000 + 260); }); }, 420);
+    const timer = window.setTimeout(() => { void audio.line(id, voiceKey('narra', motive.hero)).then((seconds) => { window.setTimeout(() => { if (alive) void audio.line(id, voiceKey('narra', motive.rival)); }, seconds * 1000 + 620); }); }, 420);
     return () => { alive = false; window.clearTimeout(timer); audio.hushLine(); };
   }, [id, motive]);
   return (

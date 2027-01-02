@@ -39,7 +39,8 @@ const TIPS = [
 /** Lo que tarda en leerse una frase cuando no hay voz. */
 const readingMs = (text: string): number => 1100 + text.length * 42;
 const BEFORE_TALK_MS = 900;
-const BETWEEN_MS = 240;
+/** El respiro entre una frase y otra: nadie le pisa la última palabra al otro. */
+const BETWEEN_MS = 620;
 
 /** Va diciendo el intercambio, frase por frase. Devuelve la que suena y si ya acabaron. */
 function useBanter(talk: Exchange, live: boolean): { readonly now: number; readonly over: boolean } {
@@ -55,7 +56,7 @@ function useBanter(talk: Exchange, live: boolean): { readonly now: number; reado
       const quip = talk[i];
       if (!quip) { setOver(true); return; }
       setNow(i);
-      void Promise.race([audio.line('dichos', quip.key), new Promise<number>((resolve) => { window.setTimeout(() => resolve(0), 700); })]).then((seconds) => {
+      void Promise.race([audio.line('dichos', quip.key), new Promise<number>((resolve) => { window.setTimeout(() => resolve(0), 1600); })]).then((seconds) => {
         if (alive) timer = window.setTimeout(() => say(i + 1), (seconds > 0 ? seconds * 1000 : readingMs(quip.text)) + BETWEEN_MS);
       });
     };

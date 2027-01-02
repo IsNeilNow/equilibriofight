@@ -32,7 +32,7 @@
 .bust { position: absolute; bottom: 10px; width: 270px; height: 286px; margin: 0; animation: busto .2s ease-out; }
 .bust__frame { position: absolute; inset: 0; overflow: hidden; clip-path: polygon(4% 8%, 96% 0, 100% 92%, 52% 100%, 0 95%); background: radial-gradient(circle, rgba(11, 9, 16, .3) 26%, transparent 30%) 0 0 / 11px 11px, linear-gradient(160deg, color-mix(in srgb, var(--voz) 85%, #fff), color-mix(in srgb, var(--voz) 55%, #17131f)); }
 .bust__art { position: absolute; inset: 0; transform-origin: 50% 100%; animation: gesto .2s cubic-bezier(.3, 1.7, .5, 1), respira 1.9s ease-in-out .2s infinite alternate; } @keyframes gesto { from { scale: 1.09 .93; } } @keyframes respira { to { transform: translateY(2px) scale(1.008, .988); } }
-.bust__art img { position: absolute; left: 50%; bottom: 0; width: 106%; height: auto; aspect-ratio: 1; max-width: none; translate: -50% 0; } .bust__frame > img { position: absolute; max-width: none; height: auto; }
+.bust__art img { position: absolute; left: 50%; bottom: 0; width: 106%; height: auto; aspect-ratio: 1; max-width: none; translate: -50% 0; } .bust__art--gente img { width: 104%; aspect-ratio: 440 / 470; } .bust__frame > img { position: absolute; max-width: none; height: auto; }
 .bust[data-side='izq'] { left: 14px; } .bust[data-side='der'] { right: 14px; } .bust[data-side='der'] .bust__frame { transform: scaleX(-1); }
 /* Cada emoción tiñe su viñeta. */
 .bust[data-cara='grito'] .bust__frame, .bust[data-cara='enojo'] .bust__frame { background: repeating-conic-gradient(from 0deg at 50% 44%, #ffb52e 0 7deg, #e8322a 7deg 15deg); }
@@ -139,7 +139,7 @@
 .done__mundo { margin: 0; width: min(100%, 460px, 58vh); } .done__mundo :is(img, span) { display: block; background-size: cover; background-position: center; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border: 6px solid var(--tinta-c); box-shadow: 0 0 0 3px var(--crema), 8px 10px 0 3px rgba(0, 0, 0, .55); rotate: -1.2deg; } .done__mundo figcaption { margin-top: 14px; font: 400 21px/1.15 var(--titulo); color: var(--crema); }
 
 /* Lo que está en juego antes de cada pelea */
-.motivo { position: relative; height: 100%; padding: 22px clamp(18px, 4vw, 64px) 26px; background-size: cover; background-position: center; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto minmax(0, 1fr) auto; gap: 10px clamp(18px, 3vw, 48px); overflow: clip; }
+.motivo { position: relative; height: 100%; padding: 22px clamp(18px, 4vw, 64px) 26px; background-size: cover; background-position: center; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: auto minmax(0, 1fr) auto; gap: 10px clamp(18px, 3vw, 48px); overflow: hidden; }
 .motivo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, color-mix(in srgb, var(--a) 34%, rgba(13, 10, 18, .82)) 0 49.4%, var(--tinta-c) 49.5% 50.5%, color-mix(in srgb, var(--b) 34%, rgba(13, 10, 18, .82)) 50.6%); }
 .motivo > * { position: relative; } .motivo > .back { grid-column: 1 / -1; justify-self: start; }
 .motivo__lado { margin: 0; min-height: 0; display: grid; grid-template-rows: minmax(0, 1fr) auto; animation: motivo-izq .5s cubic-bezier(.2, .8, .3, 1) both; } .motivo__lado--der { animation-name: motivo-der; animation-delay: .12s; }
@@ -157,3 +157,14 @@
 @media (prefers-reduced-motion: reduce) { .motivo__lado { animation: none; } }
 
 .done--final section { gap: clamp(8px, 1.8vh, 16px); } .done--final h1 { font-size: clamp(32px, min(4.6vw, 7.4vh), 72px); } .done--final section > p { font-size: clamp(19px, 3vh, 25px); }
+
+/* Cómo avanza la historia: sola o con clic */
+.scene__modo { display: inline-flex; } .scene__modo button { border-radius: 0; } .scene__modo button:first-child { border-radius: 9px 0 0 5px / 5px 0 0 9px; border-right-width: 0; } .scene__modo button:last-child { border-radius: 0 10px 4px 0 / 0 4px 9px 0; }
+.scene__hint { position: absolute; z-index: 1; left: 24px; top: calc(5.5% + 14px); margin: 0; padding: 5px 14px; font: 500 17px/1.3 var(--texto); color: var(--crema); background: rgba(18, 15, 25, .7); border-radius: 8px 4px 9px 5px; pointer-events: none; animation: aparece .6s 1.6s backwards; } .scene__hint kbd { font-size: 14px; }
+.lectura { flex: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 34px; align-items: center; max-width: 1180px; width: 100%; margin: 0 auto; }
+.lectura button { position: relative; display: grid; gap: 14px; align-content: center; justify-items: start; min-height: 290px; padding: 34px 44px; text-align: left; color: var(--crema); background: none; border: 0; cursor: pointer; isolation: isolate; transition: translate .15s, filter .15s; }
+.lectura button::before { content: ''; position: absolute; inset: 0; z-index: -1; border: 20px solid transparent; border-image: var(--ui-panel) 56 fill / 20px stretch; }
+.lectura button:is(:hover, :focus-visible) { translate: 0 -6px; filter: brightness(1.28); outline: 0; }
+.lectura b { font: 400 clamp(38px, 4.4vw, 68px)/1 var(--titulo); color: var(--oro); } .lectura span { font: 500 clamp(19px, 1.7vw, 26px)/1.35 var(--texto); text-wrap: pretty; }
+.lectura__nota { margin: 0 0 3vh; text-align: center; color: var(--tenue); font-size: 20px; }
+@media (max-width: 800px) { .lectura { grid-template-columns: 1fr; } .lectura button { min-height: 0; } }

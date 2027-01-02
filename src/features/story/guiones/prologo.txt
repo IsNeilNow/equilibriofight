@@ -2,27 +2,34 @@
 [lugar abismo recuerdo burbujas]
 [musica recuerdo]
 [camara lejos]
+[pagina g prologo/isla-amanece]
 > Antes de que hubiera un torneo, hubo una isla. Cuarenta maestros, cuarenta maneras de ponerse de pie, y un solo alumno que preguntaba demasiado.
+[pagina ab prologo/una-noche prologo/llega-tarde]
+> Una noche, el mar se la tragó completa.
+> El alumno llegó tarde, con un sombrero en la mano.
 [lamina pulpo origen]
-> Una noche, el mar se la tragó completa. El alumno llegó tarde, con un sombrero en la mano.
+> Le decían Andre.
 [negro]
 [lugar tatami noche]
 [musica tatami]
 [pon pulpo 0]
 [camara lejos]
-> Juró que nunca más se perdería nada. Caminó mil años, buscó a los que sabían pelear y escribió todo lo que sabían. A lo que escribió le dicen el Pergamino del Origen. A él, Maestro Andre.
-[objeto pergamino "Mil doscientas técnicas. Ninguna perdida."]
+[pagina g prologo/mil-anos]
+> Juró que nunca más se perdería nada. Y se echó a andar. Mil años.
+[pagina g prologo/todo-escrito]
+> Buscó a los que sabían pelear y escribió todo lo que sabían. A lo que escribió le dicen el Pergamino del Origen. A él, Maestro Andre.
 > Nadie le avisó lo que le pasa a algo cuando lo guardas con demasiada fuerza.
 [quita]
 [silencio]
-[objeto tinta "Debajo del Pergamino."]
+[pagina d prologo/se-pudre prologo/hoja-sola]
 > Deja de respirar. Se pudre. Y un día, le da hambre.
-[quita]
 > Ya nada más quedaba una hoja en blanco. La última. Lo que se escriba en ella, amanece cierto.
 [negro]
 > Piensa qué escribirías tú.
 [musica tension]
-[objeto carta "Torneo del Equilibrio. Se admite a cualquiera que llegue."]
+[pagina g prologo/carta-llega]
+> «Torneo del Equilibrio. Se admite a cualquiera que llegue.»
+[pagina g prologo/van-once]
 > Llegaron de todas partes. Dijeron que venían por la gloria. Casi todos mintieron.
 [lamina gato origen]
 > Vino una a la que siempre le dijeron que se iba a romper.
@@ -50,8 +57,8 @@
 [pon pulpo 1.4]
 [pon gato -1.4]
 [camara lejos]
+[pagina g prologo/once-pie]
 > Pegar lo aprende cualquiera. Lo difícil es saber qué vas a hacer cuando ganes.
-[objeto hoja "La última hoja. En blanco."]
 > Esta es la historia de once que se cayeron. Y de lo que hizo cada uno para volver a ponerse de pie.
 [quita]
 [titulo "Equilibrio Fight"]

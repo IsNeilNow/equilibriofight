@@ -4,7 +4,9 @@
 [musica tatami]
 [pon pulpo 0]
 [camara cerca pulpo]
+[pagina g marea/once-rios]
 > Once veces alguien escribió un mundo y lo dejó ir. Pero un mundo no se borra: se escurre. Las once veces la tinta se fue hacia el mar. El mar la recibió, y no dijo nada.
+[quita]
 [tiembla]
 pulpo: ...Eso no fue la marea.
 [camara lejos]
@@ -13,35 +15,42 @@ pulpo: ...Eso no fue la marea.
 [entra oso 1.3]
 [entra tigre 2.3]
 [entra rana 3.3]
-panda: Lo sentimos hasta la montaña.
-tigre(serio): Todas las lámparas de la costa se apagaron al mismo tiempo. Eso no es viento. Es un avance.
-rana: A mí me tocaron la puerta. No había nadie. Había agua.
-oso(triste): A mí me falta un tronco.
+panda: Disculpe la hora. Lo sentimos hasta la montaña.
+[pagina ab marea/lamparas-costa marea/puerta-agua]
+tigre(serio): Se apagaron todas las lámparas de la costa. Al mismo tiempo. No es viento. Es un avance.
+rana: A mí me tocaron la puerta. Nadie. Agua.
+[quita]
+oso(triste): A mí me falta un tronco. Mi tronco.
 [gag trombon]
 gato: Son nuestras sombras.
 [camara cara pulpo]
 pulpo: No se deshicieron. Cada quien venció a la suya y siguió con su vida. Ellas también. Se encontraron allá abajo.
 oso: ¿Están juntas?
+[pagina g marea/viven-alla]
 pulpo: Sí. Y encontraron los once mundos que ustedes borraron. Están viviendo ahí.
 oso(alegre): Entonces ya no tienen frío.
 [gag grillos]
 [silencio]
 pulpo: No. Ahora tienen hambre.
+[quita]
 [camara dos]
 [musica acabalo]
 [pon eco=perro 3.4 sombra "Sombra"]
 [camara cara eco]
-tigre(serio): Se acabó la junta. Ya empezaron a llegar. Todos atrás de mí.
+[pagina g marea/atras-mi]
+tigre(serio): Se acabó la junta. Ya llegaron. Todos atrás de mí.
 --- tigre: perro~+cuervo~ tatami luz:tinta
 [lugar tatami noche lluvia]
 [pon tigre 0 herido]
 [pon gato -1.2]
 [pon pulpo 1.3]
-tigre(serio): Eran dos. Afuera hay más. Conté hasta doscientos y dejé de contar.
+[pagina g marea/doscientas]
+tigre(serio): Eran dos. Afuera hay más. Conté doscientos. Dejé de contar.
 gato: ¿Dónde están los demás?
 pulpo: Vienen. Todos. Esta vez no les escondí ninguna nota.
 gato: ¿Y para qué?
 [camara cara pulpo]
+[pagina g marea/por-favor]
 pulpo(pena): No sé qué se pone en una invitación cuando uno necesita ayuda. Puse «por favor».
 
 === El muelle no se cae | El muelle
@@ -52,13 +61,15 @@ pulpo(pena): No sé qué se pone en una invitación cuando uno necesita ayuda. P
 [pon cuervo -1.7]
 [pon ajolote 0.7]
 [pon mono 1.8]
+[pagina ab marea/ultimo-barco marea/suben-postes]
 > Los que llegaron tarde encontraron el muelle lleno de gente que huía y de algo que subía por los postes.
-mono: ¡Hay niños en el último barco!
-ajolote: ¿Cuánto necesitan?
-cuervo: Una hora.
+mono: ¡Irmão, hay niños en el último barco!
+[quita]
+ajolote: ¿Cuánto necesitan, mi rey?
+cuervo: Una hora. Exacta.
 perro(orgullo): Les damos dos.
 [camara cara perro]
-perro: Yo me quedo en la entrada. Es mi especialidad. Las puertas.
+perro: Yo me quedo en la entrada. Es mi especialidad, ¿no? Las puertas.
 [camara cara cuervo]
 cuervo: Zac.
 perro: ¿Qué?
@@ -69,6 +80,7 @@ perro(rie): ¡Todo mundo con mi izquierda!
 [lugar muelle noche lluvia]
 [pon perro 0 herido]
 [camara cerca perro]
+[pagina g marea/guantes-rotos]
 > La última sombra cayó al agua. Él seguía parado en medio del muelle, con los guantes rotos.
 @Una niña en el barco: ¡Señor! ¿Usted no sube?
 perro: Ahorita. Estoy cuidando la puerta.
@@ -79,6 +91,7 @@ perro: ¿Todos?
 oso(orgullo): Todos.
 [cae perro]
 [sonido fall]
+[pagina g marea/lo-alcanza]
 > Adán lo alcanzó antes de que tocara el suelo. Esta vez no se quejó del abrazo.
 
 === El bosque sin caminos | El bosque
@@ -87,16 +100,19 @@ oso(orgullo): Todos.
 [musica bosque]
 [pon caballo -0.5]
 [pon mono 0.8]
-caballo(serio): La tinta sube desde el fondo por este bosque. Las raíces beben de ahí. Hay que cortarla en el claro, y lo vamos a hacer como yo diga.
+[pagina g marea/raices-beben]
+caballo(serio): La tinta sube desde el fondo por este bosque. Las raíces beben de ahí. O sea, hay que cortarla en el claro. Y lo vamos a hacer como yo diga.
 mono: ¿Y dónde está el claro?
-caballo: Se mueve.
+caballo: ...Se mueve.
+[quita]
 [silencio]
-mono(duda): Oye, flaca. ¿Tienes miedo?
+mono(duda): Menina. ¿Tienes miedo?
 [signo caballo vena]
 [camara cara caballo]
 caballo(miedo): Sí.
-mono(alegre): Ah, qué bueno. Pensé que era yo solo.
+mono(alegre): Ah, tá bom. Pensé que era yo solo.
 [camara dos]
+[pagina g marea/tu-ritmo]
 caballo(pena): Entonces... pon tú el ritmo. Yo pongo las piernas.
 mono: ¿Pum, pum, pausa?
 caballo: Pum.
@@ -104,7 +120,8 @@ caballo: Pum.
 [lugar bosque amanecer]
 [pon caballo -0.4 herido]
 [pon mono 0.8 herido]
-mono(grita): ¡SE ESTÁ SECANDO! ¡FLACA, SE ESTÁ SECANDO!
+[pagina g marea/se-seca]
+mono(grita): ¡SE ESTÁ SECANDO! ¡MENINA, SE ESTÁ SECANDO!
 caballo: ¿Aplaudiste?
 mono: A destiempo.
 [camara cara caballo]
@@ -117,12 +134,15 @@ caballo: Lo oí. Por eso no me perdí.
 [pon rana -0.6]
 [pon oso 1.2]
 [camara lejos]
+[pagina g marea/techo-escuela]
 > En Kawazu el agua volvió a subir. Esta vez traía caras.
 @Ume: ¡Hermano! ¡Nos subimos todos al techo de la escuela!
 @Mali: ¡Yo traje el arroz!
 [camara cara rana]
-rana(duda): ¿Cuántos caben en un círculo de sumo, Adán?
+[quita]
+rana(duda): Adán. ¿Cuántos caben en un círculo?
 oso: Dos.
+[pagina g marea/circulo-pueblo]
 rana: ¿Y si lo dibujamos alrededor del pueblo?
 [signo oso duda]
 [camara cara oso]
@@ -138,6 +158,7 @@ rana(grita): ¡PUES DE AQUÍ NADIE NOS SACA!
 [musica alianza]
 [pon rana -0.5 herido]
 [pon oso 1 herido]
+[pagina d marea/un-dedito marea/cena-perdio]
 rana(duda): ¿Me moví?
 oso: No.
 rana: ¿Nada?
@@ -154,14 +175,16 @@ rana(rie): Está bien. Ya no me importa.
 [pon cuervo -0.8]
 [pon gato -2]
 [pon eco=cuervo 1.6 sombra "La sombra más vieja"]
+[pagina g marea/campamento-viejo]
 > La más vieja de todas no quiso ir al mar. Se quedó en el campamento. Era su casa también.
+[quita]
 gato: Es tuya. Puedo quedarme atrás.
 cuervo: No. Quédate cerca. Hoy no quiero ganar solo.
 [camara cara eco]
 eco: ¿Todavía tienes hambre?
 [camara cara cuervo]
 [silencio]
-cuervo: Siempre. Es normal. Tengo once años y tengo hambre. No es un crimen.
+cuervo: Siempre. Es normal. Once años, diez de la noche, hambre. No es un crimen. Anótalo.
 [camara dos]
 eco: ...
 > Era la primera vez que alguien se lo decía a la sombra. No supo qué hacer con eso. Así que atacó.
@@ -172,9 +195,9 @@ eco: ...
 [pon gato -1.7]
 [pon chico=cuervo 0.8 chico sombra "La sombra"]
 cuervo: Siéntate.
-[objeto cinta "Le puso su propia cinta."]
-cuervo: Hay arroz.
-[quita]
+[pagina d marea/da-cinta marea/hay-arroz]
+> Le puso su propia cinta.
+cuervo: Hay arroz. Este no se debe.
 [camara cara gato]
 > Lucy miró hacia otro lado para no ver. Con un ojo nublado, le costó la mitad.
 
@@ -184,6 +207,7 @@ cuervo: Hay arroz.
 [musica muelle]
 [pon ajolote -0.6]
 [pon panda -1.8]
+[pagina g marea/aguanta-aire]
 ajolote(harto): Don Pam Pam, usted no respira debajo del agua.
 [gag disco]
 panda(miedo): Estoy aguantando.
@@ -191,9 +215,10 @@ ajolote: ¿Cuánto aguanta?
 panda(orgullo): Treinta años, normalmente.
 [gag redoble]
 [camara cara ajolote]
-ajolote: Aquí hay que abrir una compuerta, ¿no? Del otro lado está el canal de mi casa.
+[quita]
+ajolote: Aquí hay que abrir una compuerta, ¿no, compadre? Del otro lado está el canal de mi casa.
 [camara cara panda]
-panda: Si la abres, la corriente te va a jalar los brazos.
+panda: Con todo respeto, si la abre, la corriente le va a jalar los brazos.
 [silencio]
 ajolote(picaro): Uy, ¿nada más?
 [camara dos]
@@ -205,14 +230,16 @@ ajolote(grita): ¡RESPETABLE PÚBLICO SUBMARINO! ¡LA ESTELAR DE LA NOCHE!
 [pon panda -1.3]
 [destello]
 [tiembla]
-panda: ¡Lo lograste! ¡Está corriendo! ¡El agua está...!
+[pagina g marea/abre-canal]
+panda: ¡Lo logró! ¡Está corriendo! ¡El agua está...!
 [camara cara ajolote]
+[pagina g marea/canal-despierta]
 ajolote: Don Pam Pam. No me vaya a asustar a los niños. Creo que esta vez fueron los dos.
 [silencio]
 [camara cara panda]
 panda: Ya saldrán.
 ajolote: ¿Y si no?
-panda: Entonces te cargamos.
+panda: Entonces la cargamos. Con permiso.
 ajolote(rie): ...Ya me lo habían dicho. Pero qué bonito es oírlo dos veces.
 
 === Lo que nadie escribió | El fondo del fondo
@@ -225,7 +252,10 @@ ajolote(rie): ...Ya me lo habían dicho. Pero qué bonito es oírlo dos veces.
 [camara cara eco]
 eco: Somos todo lo que dejaron atrás. Lo que les dio vergüenza. Lo que les dolió. Lo que callaron.
 eco: Somos el dojo donde nadie se cae. Somos la cena que no se acaba. Ustedes nos soñaron y luego abrieron los ojos.
-eco: Pero hubo quien no los abrió. Aquí abajo hay un perro con corona, sentado en una banqueta. Hay una gata que levanta el pie y no se acuerda para qué. Se quedaron en su deseo. Y siguen aquí.
+[pagina ab marea/perro-corona marea/gata-pie]
+eco: Pero hubo quien no los abrió. Aquí abajo hay un perro con corona, sentado en una banqueta.
+eco: Hay una gata que levanta el pie y no se acuerda para qué. Se quedaron en su deseo. Y siguen aquí.
+[pagina g marea/marea-once]
 eco: Ustedes tienen finales felices. Nosotros somos el precio.
 [camara cara pulpo]
 pulpo: Tienen razón.
@@ -236,10 +266,12 @@ pulpo: Tienen razón. Yo empecé. Y ellos hicieron lo que pudieron con lo que le
 eco: ¿Vienen a pedirnos perdón?
 gato: Venimos por ustedes.
 [camara cara gato]
+[pagina g marea/cuatrocientas-vuelven]
 gato: Me caí cuatrocientas trece veces. Tú guardas todas. Me hacen falta.
 [silencio]
 eco: ¿Para qué?
 gato: Para enseñarle a alguien que sí se puede.
+[quita]
 [aura gato]
 [camara dos]
 > La Marea levantó los once rostros al mismo tiempo. Nadie le había pedido nunca nada. Tembló. Y cuando algo tan grande tiembla, el mundo entero se tiene que agarrar.
@@ -252,6 +284,7 @@ gato: Todavía no.
 pulpo: Falta el corazón. Falta lo primero que guardé.
 gato: ¿Sabe a qué distancia está?
 [camara cara pulpo]
+[pagina g marea/un-paso]
 pulpo: Mil años.
 gato: Un paso.
 [silencio]
@@ -264,6 +297,7 @@ gato: Sirvo dos tazas.
 [musica abismo]
 [pon pulpo -1.1]
 [pon eco=pulpo 1.5 sombra grande "El niño de la isla"]
+[pagina g marea/nino-espera]
 > En el centro no había un monstruo. Había un niño con ocho brazos, sentado, mirando hacia donde estuvo una isla.
 eco: No los alcancé.
 [camara cara pulpo]
@@ -275,8 +309,10 @@ eco: ¿Entonces no fue mi culpa?
 [camara cara eco]
 > Mil años de pergaminos, y nadie le había contestado esa pregunta.
 [camara cara pulpo]
+[pagina g marea/no-fue-culpa]
 pulpo: No fue tu culpa.
 [camara dos]
+[quita]
 eco(grita): ¡NO TE CREO!
 [aura pulpo]
 pulpo: Ya lo sé. Ven. Pégame hasta que me creas.
@@ -289,6 +325,7 @@ pulpo: Ya lo sé. Ven. Pégame hasta que me creas.
 chico: ¿Y ahora qué hago?
 pulpo: No sé. ¿Qué te gustaba antes?
 [camara cara chico]
+[pagina g marea/rueda-arena]
 chico: ...Caerme en la arena. Rodando.
 [camara cara pulpo]
 pulpo(rie): Conozco una escuela.
@@ -308,6 +345,7 @@ pulpo: Mil años creí que el poder era tener lo que otros no tienen.
 gato: Aquí es cuidar a los que todavía no lo tienen.
 [camara dos]
 pulpo: ...Présteme la escoba.
+[pagina g marea/ocho-escobas]
 gato(duda): ¿Una?
 pulpo(orgullo): Ocho.
 [gag redoble]
@@ -321,7 +359,9 @@ pulpo(orgullo): Ocho.
 [entra cuervo -2.5]
 [entra oso 1.8]
 [entra mono 2.8]
+[pagina g marea/sombras-largas]
 > Amaneció. En el muelle, once sombras largas, cada una pegada a los pies de alguien.
+[quita]
 perro: ¿Ya acabó?
 cuervo(harto): Ya.
 perro(duda): ¿Quién ganó?
@@ -351,7 +391,8 @@ panda(calma): Siempre hay que poner una de más.
 [camara cara ajolote]
 ajolote(orgullo): Tómenle foto, que todavía no me salen los brazos y así no pago la cuenta.
 [gag redoble]
-[objeto foto "La única foto donde salen los once. Adán está moviéndose."]
+[pagina g marea/foto-once]
+> Es la única foto donde salen los once. Adán está moviéndose.
 [quita]
 [objeto hoja "Quedaba la última hoja."]
 [quita]
@@ -360,6 +401,7 @@ pulpo: ¿Quién la escribe?
 > Los once dieron un paso para atrás. Ya sabían lo que pesaba.
 panda(calma): Yo solo, no. Ya vimos cómo sale.
 ajolote(picaro): Pues entre todos, don Pam Pam. Como las buenas funciones.
+[pagina g marea/una-linea]
 > La escribieron entre los once. Tardaron toda la tarde. Quedó una sola línea, chueca, con once letras distintas y dos faltas de ortografía.
 [camara cara pulpo]
 pulpo(amor): Aún no es el final del camino. Mucho menos del proceso.
@@ -368,6 +410,7 @@ pulpo(amor): Aún no es el final del camino. Mucho menos del proceso.
 [camara lejos]
 > Al otro día el mundo amaneció igual. Un poquito más chueco. Era de todos.
 > Nadie guardó sus técnicas. Las enseñaron, las olvidaron, las inventaron otra vez. A veces mal. Casi siempre mejor.
+[pagina g marea/se-cae-alguien]
 > El equilibrio no es quedarse quieto. Es caerse para el lado correcto, y que haya alguien.
 [titulo "EquilibrioFight"]
 [titulo "Gracias por jugar"]

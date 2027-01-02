@@ -3,7 +3,9 @@
 [musica tatami]
 [pon pulpo 0]
 [camara lejos]
+[pagina g torres/pulpo-5a]
 > Soñó con una sala de espera de cinco pisos. Un cangrejo repartía fichas.
+[quita]
 @El cangrejo(harto): Ficha uno. ¿Motivo de la consulta?
 pulpo(serio): Yo no soy paciente. Yo soy el que atiende.
 @El cangrejo: Ajá. ¿Y desde cuándo piensa eso?
@@ -16,7 +18,7 @@ pulpo(sorpresa): ...Interesante.
 [pon oso 1.2]
 [camara dos]
 oso(alegre): Hola. Soy su doctor.
-pulpo(duda): ¿Tú? ¿Y cuál es tu método?
+pulpo(duda): ¿Usted? ¿Y cuál es su método?
 [camara cara oso]
 oso(amor): Me quedo.
 [silencio]
@@ -27,14 +29,18 @@ pulpo(miedo): Eso no está en los libros.
 [musica recuerdo]
 [pon pulpo 0]
 [camara cerca pulpo]
+[pagina g torres/pulpo-5b]
 > La consulta duró toda la noche. El oso no dijo nada. Roncó dos veces.
+[quita]
 > Al despertar escribió: «Paciente mejoró notablemente. Causa: desconocida. Recomendación: repetir».
 === 9 | La pregunta que faltaba | tope:caballo | ¿Qué no te atreves a preguntar?
 [lugar abismo dia burbujas]
 [musica recuerdo]
 [pon pulpo 0]
 [camara cara pulpo]
+[pagina g torres/pulpo-9a]
 > En cada piso había una puerta, y en cada puerta una pregunta. Él se las sabía todas.
+[quita]
 pulpo(orgullo): «¿Por qué se ríe la gente?» Para no llorar. «¿Por qué llora?» Para poder reírse. Siguiente.
 > Subió ocho pisos sin detenerse. La novena puerta estaba en blanco.
 pulpo(duda): Aquí falta la pregunta.
@@ -45,7 +51,7 @@ pulpo(duda): Aquí falta la pregunta.
 [pon caballo 1.2]
 [camara dos]
 caballo(harto): Maestro, lleva una hora parado viéndome. ¿Qué quiere?
-pulpo(pena): ¿Te caigo bien?
+pulpo(pena): ¿Le caigo bien?
 [gag grillos]
 [camara cara caballo]
 caballo(sorpresa): ¿ESO era?
@@ -58,13 +64,17 @@ pulpo(pena): Llevaba mil años con la duda.
 > Despertó de muy buen humor. Se lo preguntó al cangrejo.
 @El cangrejo(harto): La verdad, a ratos.
 [camara cara pulpo]
+[pagina g torres/pulpo-9b]
 pulpo(alegre): Excelente. Es muchísimo más de lo que calculé.
+[quita]
 === 11 | La isla que sí llegó | tope:panda | ¿Qué harías si hubieras llegado a tiempo?
 [lugar tatami recuerdo burbujas]
 [musica tension]
 [pon pulpo 0]
 [camara lejos]
+[pagina g torres/pulpo-11a]
 > En este sueño llegó temprano. La isla estaba ahí. Los cuarenta maestros estaban cenando.
+[quita]
 @Un maestro de la isla(alegre): ¡Andre! ¡Qué viejo estás! ¡Siéntate!
 [camara cara pulpo]
 pulpo(miedo): Hay que irnos. Viene una ola.
@@ -88,7 +98,9 @@ pulpo(amor): Ven acá. Esta vez vamos a cenar con ellos.
 [musica recuerdo]
 [pon pulpo 0]
 [camara cerca pulpo]
+[pagina g torres/pulpo-11b]
 > Se sentó. Le sirvieron sopa. Estaba un poco salada. Le habían guardado su lugar.
+[quita]
 > No se acuerda de la ola. Se acuerda de la sopa.
 [silencio]
 [camara cara pulpo]

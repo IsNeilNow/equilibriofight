@@ -3,7 +3,9 @@
 [musica pantano]
 [pon rana 0]
 [camara cara rana]
+[pagina g torres/rana-5a]
 > Soñó con una torre de cinco pisos hecha de comida. Los escalones eran de tamal.
+[quita]
 rana(amor): Con permiso.
 [gag grillos]
 > Se comió el primer piso. Se comió el segundo. En el tercero, oyó un ruidito.
@@ -25,7 +27,9 @@ rana(pena): Estoy calculando para cuántos alcanza.
 [musica esperanza]
 [pon rana 0]
 [camara lejos]
+[pagina g torres/rana-5b]
 > Repartió lo que quedaba. Alcanzó para todos y sobró un tamal. Se lo dieron a él.
+[quita]
 > Despertó con hambre, como siempre. Pero ese día puso cuarenta y cuatro ollas en vez de cuarenta y tres.
 rana(serio): La última es para el que llegue tarde.
 === 9 | Los nueve buscapleitos | tope:perro | ¿Por qué siempre te toca a ti?
@@ -33,7 +37,9 @@ rana(serio): La última es para el que llegue tarde.
 [musica gimnasio]
 [pon rana 0]
 [camara lejos]
+[pagina g torres/rana-9a]
 > En esta torre, en cada piso, alguien le decía algo. «Jitomate». «Gordo». «A ver, muévete».
+[quita]
 rana(calma): Buenas tardes.
 > No contestó ninguna. En el cuarto piso ya le dolía la mandíbula de no contestar.
 @Uno de lentes(risa): ¿Qué, no oyes, panzón?
@@ -59,7 +65,9 @@ rana(sorpresa): ...¿Todos querían eso?
 > Al día siguiente un grandulón le bloqueó el camino. Tenía cara de pleito y los zapatos rotos.
 rana(calma): ¿Ya comiste?
 @El grandulón(sorpresa): ...No.
+[pagina g torres/rana-9b]
 rana: Ven. Y me cuentas a quién le estás ganando.
+[quita]
 === 11 | El día que no salió el sol | tope:pulpo | ¿Quién alumbra al que alumbra?
 [lugar pantano niebla ninguno]
 [musica tension]
@@ -72,7 +80,9 @@ rana: Ven. Y me cuentas a quién le estás ganando.
 [camara cara rana]
 rana(duda): Otra vez.
 [hace rana shiko]
+[pagina g torres/rana-11a]
 > Nada. Abajo, el pueblo prendió velas y se puso a esperar. Nadie se quejó. Eso era lo peor.
+[quita]
 rana(serio): Yo voy por él. No se muevan.
 --- cima
 [lugar abismo tinta]
@@ -92,7 +102,9 @@ rana: Muchísimo. ¿Nos sentamos?
 [pon rana 0]
 [camara lejos]
 > Regresó sin el sol, arrastrando los pies, a pedir disculpas.
+[pagina g torres/rana-11b]
 > Desde la orilla vio una luz. Eran las velas. Todo el pueblo las había juntado en el círculo. Parecía de día.
+[quita]
 @Ume(alegre): ¡Hermano! ¡Hoy salimos nosotros! ¡Tú duérmete!
 [camara cara rana]
 [silencio]

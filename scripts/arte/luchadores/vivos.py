@@ -248,11 +248,11 @@ def _perro(mo):
   P=mo.P; esq0=M.esqueleto; mi0=M.miembros
   def esq_(P_,**k): f=mo.armazon(46,-20,.88,.355,.07,16,-4,0,0,False); return f
   def mi_(e,f,mat,mano=None,matmano=None,pie='bota',matpie=None,sin=(),**k):
-    f.m=1.60; e.mlp=1.45; e.gm=[0,0]; W=f.W
+    f.m=C['perro']['m']; e.mlp=f.m*1.45/1.6; e.gm=[0,0]; W=f.W
     for nn,A,l,h,fr in(('gaf',f.Af,-1,'guante',P['ff']),('gan',f.An,1,'guante',P['fn'])):
       d=u(A[3]-A[2]); up=W@fr; up=up if np.linalg.norm(np.cross(u(up),d))>.25 else (W@V(0,0,1) if abs(d[1])>.7 else V(0,1,0)); brazo(e,*A,f.m,mat,(e.manos or ('guante',)*2)[0 if l==1 else 1],l,4,None,matmano=matmano if (e.manos or ('guante',)*2)[0]=='guante' else 'negro',frente=up); setattr(f,nn,e.gb); setattr(f,nn+'m',e.gmano)
     e.gm=[f.ganm,f.gafm]
-    for nn,L,up in(('glf',f.Lf,f.uf),('gln',f.Ln,f.un)): e.pieup=up; pierna(e,*L,1.45,mat,pie=pie,matpie=matpie); setattr(f,nn,e.gp)
+    for nn,L,up in(('glf',f.Lf,f.uf),('gln',f.Ln,f.un)): e.pieup=up; pierna(e,*L,e.mlp,mat,pie=pie,matpie=matpie); setattr(f,nn,e.gp)
     e.pieup=None; f.gcuerpo=e.g; e.juntas=[(f.An[0],.135*f.m**.5,(f.gt,f.gan)),(f.Af[0],.135*f.m**.5,(f.gt,f.gaf)),(f.Ln[0],.19,(f.gt,f.gln)),(f.Lf[0],.19,(f.gt,f.glf))]
   M.esqueleto=esq_; M.miembros=mi_
   try: e,f=M.perro(P)

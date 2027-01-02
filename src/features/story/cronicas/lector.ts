@@ -5,7 +5,7 @@ import { MOODS, type Mood } from '../../rendering/mood';
 import { STAGES, type StageId, type Weather } from '../../rendering/stages';
 import { SIGNS, TONES } from '../emociones';
 import { FEELINGS } from '../escena/Fondo';
-import { GAGS, PLANOS, MOMENTS, PROPS, RULES, TOWER_SIZES, type Casting, type Chapter, type Chronicle, type ChronicleId, type Film, type Motive, type Moment, type PropId, type RuleId, type Shot, type Step, type StoryFight, type TowerSize, type TowerTale } from './tipos';
+import { GAGS, LAYOUTS, PLANOS, MOMENTS, PROPS, RULES, TOWER_SIZES, type Casting, type Chapter, type Chronicle, type ChronicleId, type Film, type LayoutId, type Motive, type Moment, type PropId, type RuleId, type Shot, type Step, type StoryFight, type TowerSize, type TowerTale } from './tipos';
 
 const WEATHERS: readonly Weather[] = ['lluvia', 'petalos', 'chispas', 'polvo', 'nieve', 'brasas', 'burbujas', 'ninguno'];
 const SHOTS: readonly Shot[] = ['bajo', 'cerca', 'cara', 'dos', 'plano', 'lejos', 'suelo'];
@@ -24,6 +24,8 @@ class Reader {
   private cast = new Map<string, Casting>();
   /** En un viaje solo se ve a quien viaja: para que alguien entre o se mueva hay que situar otro lugar. */
   private onRoad = false;
+  /** Hay una página de historieta abierta. */
+  private paged = false;
 
   constructor(private readonly id: ChronicleId, private readonly text: string) {}
 
@@ -133,6 +135,9 @@ class Reader {
     const speech = /^(@)?([^:(]+?)(?:\((\w+)\))?:\s*(.+)$/.exec(line);
     if (!speech) this.fail(`no entiendo la línea «${line}»`);
     const [, off, who = '', tone = 'normal', text = ''] = speech;
+    // Con la página abierta puede hablar cualquiera de los once, aunque no esté parado en el escenario.
+    const drawn = !off && this.paged && !this.cast.has(who) ? ROSTER.find((c) => c.id === who) : undefined;
+    if (drawn) return { do: 'dice', slot: drawn.id, name: drawn.name, tone: this.pick(tone, TONES, 'tono'), text };
     const slot = off ? null : this.present(who);
     return { do: 'dice', slot, name: slot === null ? who : this.cast.get(slot)!.name, tone: this.pick(tone, TONES, 'tono'), text };
   }
@@ -142,6 +147,7 @@ class Reader {
     const [name = '', ...args] = body.replace(/"[^"]*"/, '').trim().split(/\s+/);
     const [a, b] = args;
     if (this.onRoad && ['pon', 'entra', 'corre', 'sale', 'va', 'salta', 'cae', 'levanta', 'ataca', 'hace'].includes(name)) this.fail(`después de un viaje falta «[lugar …]» antes de «${name}»`);
+    if (['lugar', 'quita', 'negro', 'viaja', 'lamina', 'mundo'].includes(name)) this.paged = false;
     switch (name) {
       case 'lugar': return this.place(args);
       case 'musica': return { do: 'musica', song: this.pick(a, Object.keys(SONGS) as SongId[], 'canción') };
@@ -186,6 +192,15 @@ class Reader {
       case 'mundo': return { do: 'mundo', id: this.character(a), text: quote ?? this.fail('al mundo le falta nombre') };
       // [lamina gato origen]
       case 'lamina': return { do: 'lamina', id: this.character(a), moment: this.pick<Moment>(b, MOMENTS, 'momento') };
+      // [pagina d gato/rincon gato/leyendo]
+      case 'pagina': {
+        const layout = this.pick(a, Object.keys(LAYOUTS) as LayoutId[], 'acomodo de página');
+        const panels = args.slice(1);
+        if (panels.length !== LAYOUTS[layout].length) this.fail(`la página «${layout}» lleva ${LAYOUTS[layout].length} viñetas`);
+        for (const panel of panels) if (!/^[a-z]+\/[a-z0-9-]+$/.test(panel)) this.fail(`viñeta mal escrita: «${panel}»`);
+        this.paged = true;
+        return { do: 'pagina', layout, panels };
+      }
       default: return this.fail(`orden desconocida: «${name}»`);
     }
   }

@@ -3,7 +3,9 @@
 [musica roda]
 [pon mono 0]
 [camara lejos]
+[pagina g torres/mono-5a]
 > La mejor fiesta de su vida. Cinco pisos, tres orquestas, hielo de colores.
+[quita]
 mono(risa): ¡Ya no me voy nunca!
 [silencio]
 > Y entonces, poquito a poco, se empezaron a ir. Uno tenía trabajo. Otra tenía un bebé. El de la tuba tenía sueño.
@@ -17,7 +19,7 @@ mono(duda): ¿Oigan? ¿Y quién recoge?
 [camara dos]
 pulpo(calma): Con ocho escobas se acaba rápido.
 mono(sorpresa): Mestre, ¿usted limpia después de las fiestas?
-pulpo: Es cuando la gente dice la verdad. ¿A ti quién te espera en tu casa?
+pulpo: Es cuando la gente dice la verdad. ¿A usted quién lo espera en su casa?
 [silencio]
 mono(harto): ...Mejor peleamos.
 --- final
@@ -26,14 +28,18 @@ mono(harto): ...Mejor peleamos.
 [pon mono 0]
 [camara cerca mono]
 > Despertó en la playa, con un zapato que no era suyo y el mar haciendo su ruido de siempre.
+[pagina g torres/mono-5b]
 > Se quedó sentado. Recogió un vaso. Luego otro. Luego todos.
+[quita]
 mono(picaro): Si alguien pregunta, fue otro.
 === 9 | El hombre de los nueve relojes | tope:cuervo | ¿Qué haces con el tiempo que robas?
 [lugar calle noche]
 [musica muelle]
 [pon mono 0]
 [camara cara mono]
+[pagina g torres/mono-9a]
 > Soñó que cada reloj robado traía adentro las horas de su dueño.
+[quita]
 [objeto reloj "Las tres de la tarde de una señora que esperaba a su hijo."]
 mono(sorpresa): ¿Y esto?
 @Un reloj: Se le paró desde que me perdió. No sabe qué hora es. Sigue esperando.
@@ -55,7 +61,9 @@ mono(triste): Ese no es robado. Ese era de mi abuelo. Nunca le di cuerda.
 [musica esperanza]
 [pon mono 0]
 [camara lejos]
+[pagina g torres/mono-9b]
 > Al otro día, en una ciudad grande, ocho personas encontraron su reloj en el buzón. Con la hora bien puesta. Uno traía además un coco.
+[quita]
 [camara cara mono]
 > El noveno se lo amarró él. Le dio cuerda.
 mono(rie): Mira nomás. Ya es tarde.
@@ -68,7 +76,9 @@ mono(calma): Buenos días, viejo.
 [camara bajo mono]
 > Once pisos de escenario. En cada uno había un poquito menos de público.
 mono(alegre): ¡Buenas noches! ¿Cómo están los del fondo?
+[pagina g torres/mono-11a]
 > En el noveno piso ya no había fondo. En el décimo había una sola silla.
+[quita]
 [camara cara mono]
 mono(duda): Se fueron los de la luz, ¿verdad?
 [silencio]
@@ -90,7 +100,9 @@ mono(rie): No, no. Quédate a ver. Me va a salir horrible.
 [pon mono 0]
 [camara lejos]
 > Le salió horrible. Bailó para una silla vacía hasta que se le acabaron los pies.
+[pagina g torres/mono-11b]
 > Cuando despertó, tenía ampollas. No recordaba habérselas hecho en ninguna fiesta.
+[quita]
 [camara cara mono]
 mono(sorpresa): Oye. Me duelen de haber trabajado.
 [sonido desbloquea]

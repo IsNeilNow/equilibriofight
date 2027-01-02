@@ -13,6 +13,8 @@ export type Blood = 'nada' | 'poca' | 'normal' | 'mucha';
 export type Intensity = 'suave' | 'normal' | 'brutal';
 /** `auto` mide la computadora y elige; las demás las fija quien juega. */
 export type Quality = 'auto' | Tier;
+/** Cómo avanzan las historias: solas, cuando acaba cada voz, o cuando quien juega hace clic. */
+export type Reading = 'auto' | 'clic';
 
 export interface Settings {
   readonly difficulty: Difficulty;
@@ -39,6 +41,8 @@ export interface Settings {
   /** Escenas del definitivo y del superespecial oculto. */
   readonly cinematics: boolean;
   readonly intensity: Intensity;
+  /** null = todavía no lo elige: el modo historia se lo pregunta la primera vez. */
+  readonly reading: Reading | null;
   /** Cómo te ven los demás al jugar en línea. */
   readonly player: string;
 }
@@ -46,7 +50,7 @@ export interface Settings {
 const KEY = 'equilibriofight';
 const DEFAULTS: Settings = {
   difficulty: 'normal', roundSeconds: 99, music: 0.5, effects: 0.8, voice: 0.8, quality: 'auto', version: 2, bindings: DEFAULT_BINDINGS, endings: [], secrets: [], device: 'teclado1', colors: {}, dismember: true,
-  blood: 'normal', bodyDamage: true, fatalities: true, cinematics: true, intensity: 'normal', player: '',
+  blood: 'normal', bodyDamage: true, fatalities: true, cinematics: true, intensity: 'normal', reading: null, player: '',
 };
 
 const complete = (value: unknown): Settings => {

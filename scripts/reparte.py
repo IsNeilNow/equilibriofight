@@ -2,8 +2,8 @@
 
     npm run build:single && cp dist-single/index.html JUGAR.html && python3 scripts/reparte.py [carpeta de salida]
 
-La parte 1 es el juego; la 2, los dibujos de los cinco que se desbloquean y los otros colores de todos; la 3, las voces de la historia, las
-torres, el Infierno y los encuentros. Las marcas parte-2.js y parte-3.js dicen de qué entrega son. La lista sale de src/shared/lib/partes.ts,
+La parte 1 es el juego; la 2, los dibujos de los cinco que se desbloquean y los otros colores de todos; la 3, las viñetas y las voces de la
+historia, las torres, el Infierno y los encuentros. Las marcas parte-2.js y parte-3.js dicen de qué entrega son. La lista sale de src/shared/lib/partes.ts,
 la misma que lee el juego.
 """
 import json, os, re, sys, zipfile, zlib
@@ -20,6 +20,7 @@ segunda = re.findall(r"'(\w+)'", lista)
 de_segunda = {f'public/arte/{a}.js' for n in segunda for a in (f'{n}-1', f'{n}-2', f'{n}-3', f'caras-{n}')} | {'public/arte/parte-2.js'}
 de_segunda |= {f'public/arte/{f}' for f in os.listdir(f'{RAIZ}/public/arte') if f.endswith('-tintes.js')}
 de_tercera = {f'public/sonido/{f}' for f in os.listdir(f'{RAIZ}/public/sonido') if f.startswith('v-') and f != 'v-pelea.js'} | {'public/arte/parte-3.js'}
+de_tercera |= {f'public/arte/vinetas/{f}' for f in os.listdir(f'{RAIZ}/public/arte/vinetas')}
 for n in (2, 3):
     marca = f'{RAIZ}/public/arte/parte-{n}.js'
     open(marca + '.tmp', 'w').write(f"window.__parte{n}='{version}';\n")

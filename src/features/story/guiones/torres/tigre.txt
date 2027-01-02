@@ -3,7 +3,9 @@
 [musica arrozal]
 [pon tigre 0]
 [camara cerca tigre]
+[pagina g torres/tigre-5a]
 > Se durmió sentado, como siempre. En el sueño también estaba de guardia.
+[quita]
 @Radio(calma): Harimau Uno, puede retirarse. Ya lo relevaron.
 tigre(serio): ¿Quién?
 @Radio: No dice.
@@ -16,9 +18,9 @@ tigre: Entonces no me muevo.
 [pon perro 1.2]
 [camara dos]
 perro(orgullo): ¡Presente, mi sargento! ¡Me toca de tres a seis!
-tigre(serio): Estás bostezando.
+tigre(serio): Se está bostezando.
 perro(pena): Poquito.
-tigre: ¿Sabes qué se hace si oyes algo?
+tigre: Si se oye algo, ¿qué se hace?
 perro(grita): ¡LADRAR!
 [silencio]
 [camara cara tigre]
@@ -28,7 +30,9 @@ tigre(sorpresa): ...Correcto.
 [musica esperanza]
 [pon tigre 0]
 [camara cara tigre]
+[pagina g torres/tigre-5b]
 > Despertó con el sol en la cara. Se había resbalado de la silla. Estaba acostado.
+[quita]
 > Revisó el perímetro. No había pasado nada. Había dormido seis horas y no había pasado nada.
 tigre(duda): Hay que repetir la prueba.
 === 9 | La calle de los tigres | tope:panda | ¿De qué lado de la calle caminas?
@@ -36,7 +40,9 @@ tigre(duda): Hay que repetir la prueba.
 [musica tension]
 [pon tigre 0]
 [camara lejos]
+[pagina g torres/tigre-9a]
 > En esta ciudad todos eran tigres. El panadero. La maestra. El señor de los globos. Y no había banqueta de enfrente.
+[quita]
 @El panadero tigre(alegre): ¡Buenos días, paisano!
 [signo tigre alerta]
 [camara cara tigre]
@@ -48,9 +54,9 @@ tigre(miedo): ...De ninguna.
 [pon tigre -1.2]
 [pon panda 1.2]
 [camara dos]
-panda(calma): ¿Qué te hicieron, muchacho?
+panda(calma): Con permiso. ¿Qué le hicieron, joven?
 tigre(serio): Nada. Dieron los buenos días.
-panda: ¿Y eso te asustó?
+panda: ¿Y eso lo asustó?
 [silencio]
 [camara cara tigre]
 tigre(triste): Se ríen igual que ellos, maestro.
@@ -59,7 +65,9 @@ tigre(triste): Se ríen igual que ellos, maestro.
 [musica recuerdo]
 [pon tigre 0]
 [camara lejos]
+[pagina g torres/tigre-9b]
 > Al otro día bajó al mercado. Venía un tigre en sentido contrario. Joven. Cargando sandías.
+[quita]
 > Ryder se fue acercando a la orilla. Puso un pie en la calle. Se detuvo.
 @El de las sandías(alegre): Buenos días.
 [silencio]
@@ -71,7 +79,9 @@ tigre(calma): ...Buenos días.
 [musica tension]
 [pon tigre 0]
 [camara lejos]
+[pagina g torres/tigre-11a]
 > Esta torre era un monte. En cada piso, un papel clavado en un árbol. Todos decían lo mismo: «La guerra terminó».
+[quita]
 tigre(serio): Propaganda enemiga.
 > En el sexto piso el papel ya estaba amarillo. En el noveno, tenía fecha. Era de hacía doce años.
 [camara cara tigre]
@@ -95,7 +105,9 @@ tigre(serio): Yo también. Llevamos doce años haciendo guardia para no tener qu
 [musica esperanza]
 [pon tigre 0]
 [camara lejos]
+[pagina g torres/tigre-11b]
 > Al amanecer se quitó la correa de la radio. La colgó en una rama. Le dejó pila, por si alguien más no se había enterado.
+[quita]
 [camara cara tigre]
 tigre(serio): Compañía. Rompan filas.
 [silencio]

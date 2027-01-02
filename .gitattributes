@@ -10,4 +10,5 @@ public/arte/*.js -text -diff
 *.command text eol=lf
 public/sonido/*.js -text -diff
 public/arte/fondos/*.js -text -diff
+public/arte/vinetas/*.js -text -diff
 JUGAR.html -text -diff

@@ -3,6 +3,7 @@
 [lugar pasillo noche lluvia]
 [musica tension]
 [viaja gato pasillo]
+[pagina ab alianza/once-mundos alianza/once-puertas]
 > Once veces alguien ganó el torneo y escribió un mundo. Once veces lo borró. Y el mundo, que ya no sabía cómo amanecer, volvió a empezar aquí.
 > Once cartas. Once puertas. Todas daban al mismo pasillo.
 [lugar tatami noche lluvia]
@@ -13,30 +14,34 @@
 [pon panda 1.7]
 [pon rana 2.7]
 [camara lejos]
-pulpo: Esta noche el Pergamino está completo. Quien escriba la última hoja, rehace el mundo. Antes de que alguien la toque, quiero oírlo de su boca. ¿Por qué pelean?
+[pagina g alianza/consejo-ronda]
+pulpo: Esta noche el Pergamino está completo. Quien escriba la última hoja, rehace el mundo.
+pulpo: Aprietan los puños los once. Ninguno se ha sentado. Antes de que alguien la toque, quiero oírlo de su boca. ¿Por qué pelean?
 [camara cara gato]
+[pagina g alianza/olvido-nombre]
 gato(serio): Mi maestra inventó una patada. La escribió ahí. Al día siguiente la había olvidado. Ayer olvidó mi nombre.
+[quita]
 [camara cara cuervo]
-cuervo(serio): Cinco nombres. Ya los dije en voz alta. Ahora quiero que me contesten.
+cuervo(serio): Cinco nombres. Ya los dije en voz alta. Ahora me deben la respuesta.
 [camara cara panda]
-panda: Yo escribí la mitad de esa cosa. Vengo a borrarla.
+panda: Con permiso. Yo escribí la mitad de esa cosa. Vengo a borrarla.
 [camara cara rana]
-rana: Mi pueblo está debajo del agua y la llave está ahí adentro.
+rana: Mi pueblo, bajo el agua. La llave, ahí adentro. Ya.
 [lugar tatami noche lluvia]
 [pon perro -2.4]
 [pon oso -1]
 [pon ajolote 0.7]
 [pon mono 2.2]
 [camara cara perro]
-perro(pena): Yo tengo veinte chamacos y un recibo de renta. No me vean así. También es un motivo.
+perro(pena): Yo, este... tengo veinte chamacos y un recibo de la renta. ¡No me vean así! También es un motivo, ¿no?
 [camara cara ajolote]
-ajolote: Un canal muerto. Y una deuda con el agua.
+ajolote: Un canal muerto, mi rey. Y una deuda con el agua.
 [camara cara oso]
-oso(pena): Yo... quiero regresar a mi casa. Y no me sale.
+oso(pena): Yo... quiero regresar a mi casa. A mi casa, mijo. Y no me sale.
 [camara cara mono]
-mono(alegre): Yo vine porque hay música.
+mono(alegre): Calma, cara. Yo vine porque hay música.
 [camara dos]
-> Nadie la oía.
+> Nadie más la oía.
 [gag grillos]
 [lugar tatami noche lluvia]
 [musica traicion]
@@ -44,7 +49,7 @@ mono(alegre): Yo vine porque hay música.
 [pon caballo -0.8]
 [pon gato 0.8]
 [pon cuervo 2]
-caballo(orgullo): O sea, es facilísimo. Lo rompemos y cada quien recupera lo suyo. Yo organizo.
+caballo(orgullo): O sea, es facilísimo. Lo rompemos y cada quien recupera lo suyo. Yo organizo. Fórmense.
 cuervo: Si lo rompes, los nombres se rompen con él.
 gato: Los nombres no están ahí. Están en ti.
 [camara cara cuervo]
@@ -61,6 +66,7 @@ cuervo(grita): ¡No voy a dejar que lo quemes!
 [pon pulpo 2.4 atras]
 gato: No quería pelear contigo.
 cuervo: Yo sí. Así no tengo que contestarte.
+[pagina g alianza/dos-bandos]
 pulpo: Basta. Tienen hasta que baje la marea. Júntense con quien piense igual. Y cuídense del que no piensa nada.
 [titulo "Los que rompen. Los que guardan."]
 
@@ -72,18 +78,18 @@ pulpo: Basta. Tienen hasta que baje la marea. Júntense con quien piense igual. 
 [pon oso -1]
 [pon tigre 0.6]
 > Lucy, Tatti, Neil y Pam Pam querían romperlo. Kure, Zac, Ryder y La Muerte Rosa querían usarlo una sola vez. Adán no contestó.
-tigre(serio): Adán. Necesito saber con quién cuento. ¿De qué lado estás?
+tigre(serio): Adán. Se necesita saber con quién se cuenta. ¿Qué lado?
 oso(amor): Del de ellos.
-[objeto familia "Una foto de cuatro. Las orillas ya están gastadas."]
-[camara cara tigre]
-tigre: ¿Hace cuánto no los ves?
-oso(pena): Nueve inviernos.
+[pagina g alianza/foto-gastada]
+tigre: ¿Hace cuánto que no los ve?
+oso(pena): Nueve inviernos. Nueve, mijo.
 [quita]
-tigre(calma): Mi abuela dejó una lámpara prendida doce años. Los tuyos también. Te lo firmo.
+tigre(calma): Mi abuela dejó una lámpara prendida doce años. Los suyos también. Se lo firmo.
 [entra ajolote 2]
 [camara dos]
-ajolote(alegre): ¡Mi sargento! ¿Tú sabes quién me escribe? Llevo ciento doce cartas. Todas con olor a pino.
-[objeto carta "«Hoy usted ganó. Mi hija hubiera aplaudido fuerte. Rompí la silla. Perdón.» Sin firma."]
+[pagina g alianza/ciento-doce]
+ajolote(alegre): ¡Mi sargento! ¿Usted sabe quién me escribe? Llevo ciento doce cartas. Todas con olor a pino.
+ajolote(amor): «Hoy usted ganó. Mi hija hubiera aplaudido fuerte. Rompí la silla. Perdón.» Sin firma, compadre.
 tigre(serio): Esa información es clasificada.
 [camara cara oso]
 > Adán miró el mar con muchísima atención.
@@ -93,14 +99,14 @@ tigre(serio): Esa información es clasificada.
 ajolote(amor): Nadie me había escrito sin pedirme que me quitara la máscara. Las guardo todas. Si encuentro al que las manda, le firmo una silla.
 [sale ajolote]
 [camara dos]
-tigre: Dile.
+tigre: Dígale.
 oso(miedo): No. Si hablo de una, se me salen las otras.
-tigre(duda): ¿Cuáles otras?
+tigre(duda): ¿Qué otras?
 oso(triste): Las que no he mandado.
 [entra perro 2]
 [camara dos]
 [musica gimnasio]
-perro: Bueno, ya estuvo. O se suben al bando o se bajan del barco, grandote.
+perro: Bueno, ya estuvo, ¿no? O se suben al bando o se bajan del barco, grandote.
 oso(orgullo): No escojo bandos. Escojo gente.
 perro: ¡Pues escoge más rápido!
 [ataca perro oso hp]
@@ -112,20 +118,22 @@ oso(risa): Eso me dio cosquillas.
 [musica muelle]
 [pon oso -0.8]
 [pon perro 0.9 herido]
-perro(duda): Oye. Hueles a pino.
+[pagina d alianza/huele-pino alianza/practica]
+perro(duda): Oye... ¿por qué hueles a pino?
 [gag disco]
 oso: ...
-perro(rie): ¡No me digas! ¡Ciento doce!
+perro(rie): ¡NO. No me digas! ¡Ciento doce!
 oso(miedo): Baja la voz.
 perro(duda): ¿Y por qué a ella?
 [camara cara oso]
-oso(pena): Practico. Bruna tiene su cartel arriba de la cama. Con la señora máscara no me da miedo escribir.
+oso(pena): Practico. Bruna tiene su cartel arriba de la cama. Con la señora máscara no me da miedo escribir. Miedo no me da.
 [camara cara perro]
 perro(pena): ¿Y a Bruna, cuántas le has mandado?
 [silencio]
-oso(triste): Ninguna.
+oso(triste): Ninguna, mijo.
+[quita]
 [camara dos]
-perro(serio): Tranquilo, grandote. Las puertas y los secretos son mi especialidad.
+perro(serio): Tranquilo, grandote. Las puertas y los secretos son mi especialidad. Te apuesto un taco.
 [silencio]
 > Zac cumplió esa promesa. Fue la otra la que rompió.
 
@@ -135,11 +143,13 @@ perro(serio): Tranquilo, grandote. Las puertas y los secretos son mi especialida
 [musica tension]
 [pon perro 0]
 [camara cara perro]
-@Hombre sin ojos: Siete academias te cerraron la puerta. Aquí hay siete llaves. Todas tuyas.
-perro: ¿Y qué quiere a cambio?
-@Hombre sin ojos: Una cosita. ¿Dónde duerme el Pergamino?
-[silencio]
-@Hombre sin ojos: Tus alumnos desalojan mañana, Zac. ¿Dónde van a entrenar? ¿En la lluvia? ¿Como tú?
+[pagina g alianza/siete-llaves]
+@Hombre sin ojos: Siete academias le cerraron la puerta. Aquí hay siete llaves. Todas suyas.
+[pagina ab alianza/boveda-abierta alianza/chamacos-lluvia]
+perro: ¿Y qué quiere a cambio, jefe? Porque gratis, ni los buenos días.
+@Hombre sin ojos: Sus alumnos desalojan mañana, Zac. ¿Dónde van a entrenar? ¿En la lluvia? ¿Como usted?
+@Hombre sin ojos: Nada más dígame dónde duerme el Pergamino.
+[quita]
 [camara lejos]
 > Se quedó parado un rato largo. Llovía igual que aquella vez.
 perro(triste): ...Tercer pasillo. Detrás de los faroles.
@@ -148,7 +158,7 @@ perro(triste): ...Tercer pasillo. Detrás de los faroles.
 [musica traicion]
 [pon perro 1]
 [corre caballo -1]
-caballo(enojo): Dime que no fuiste tú. Es una orden.
+caballo(enojo): Dime que no fuiste tú. O sea, dímelo ya. Es una orden.
 perro: ¿Yo qué?
 caballo: La bóveda está abierta. Solo cinco sabíamos el camino. Cuatro estaban conmigo.
 [camara cara perro]
@@ -157,7 +167,7 @@ caballo(grita): ¡Mi hermana estuvo dormida un año en esa tinta! ¡UN AÑO!
 perro: ¡Y mis chamacos iban a dormir en la calle!
 [camara dos]
 caballo: Me lo hubieras dicho.
-perro: ¿Para qué? Nadie abre, flaca. Nunca abre nadie.
+perro: ¿Pues para qué? Nadie abre, flaca. Nunca abre nadie.
 [ataca caballo perro hk]
 [camara cara caballo]
 caballo: ¡YO HABRÍA ABIERTO!
@@ -167,13 +177,16 @@ caballo: ¡YO HABRÍA ABIERTO!
 [pon caballo -0.8]
 [pon perro 0.9 herido]
 [cae perro]
-perro: Ya. No me levantes. Aquí estoy bien.
+perro: Ya. No me levantes. Aquí estoy bien, neta.
 [camara cara perro]
+[pagina g alianza/puertas-vacias]
 perro(triste): Abrí las siete puertas, ¿sabes? Hace rato. Están vacías. No hay nadie adentro de ninguna.
+[quita]
 [camara cara caballo]
 > Tatti pudo irse. Era la más rápida de todos.
 [levanta perro]
-caballo(serio): Levántate. Vamos a arreglarlo. Y no te estoy preguntando.
+[pagina g alianza/levantate]
+caballo(serio): Levántate. Vamos a arreglarlo. Y obvio no te estoy preguntando.
 perro: ¿Por qué?
 caballo(pena): Porque yo una vez mentí en público y no me quedé a decirlo. Tú sí te quedaste.
 
@@ -184,39 +197,43 @@ caballo(pena): Porque yo una vez mentí en público y no me quedé a decirlo. T�
 [pon panda -1]
 [pon mono 1.1]
 [camara dos]
-panda(picaro): Marc, muchacho. ¿Quieres té?
+panda(picaro): Joven Marc. ¿Gusta un té?
 mono(alegre): ¡Claro que sí, abuelo!
-[objeto te "La taza se quedó llena."]
-panda: Llevas tres días sin tomártelo.
-[quita]
+[pagina g alianza/sin-soplar]
+> La taza se quedó llena.
+panda: Disculpe la observación. Lleva tres días sin tomárselo.
 mono: Es que está caliente.
-panda: Tú soplas. Haces ruido con todo. Desde el barco aplaudes a tiempo.
+panda: Usted sopla. Hace ruido con todo. Desde el barco, aplaude a tiempo.
 [silencio]
 [camara cara mono]
 mono: ¿Y eso qué tiene?
 [camara cara panda]
-panda(serio): Que Marc no ha aplaudido a tiempo en su vida.
+[quita]
+panda(serio): Que el joven Marc no ha aplaudido a tiempo en su vida.
 [tiembla]
 [musica traicion]
 [camara bajo mono]
 [aura mono]
-mono: Qué lástima, abuelo. Me caía bien.
+mono(calma): Qué lástima. Me caía bien el viejo.
 [camara lejos]
+[pagina g alianza/faroles-mueren]
 > El farol más cercano se apagó. Luego el siguiente. Luego todos.
-panda(grita): ¿DÓNDE ESTÁ EL MUCHACHO?
+panda(grita): ¡CON PERMISO! ¿DÓNDE ESTÁ EL MUCHACHO?
 mono(rie): Durmiendo. Tiene un ritmo precioso. Lo oigo desde aquí: pum, pum... pausa.
 --- panda: mono~ pasillo luz:tinta furia
 [lugar pasillo tinta]
 [musica tension]
 [pon panda 0 herido]
+[pagina g alianza/roba-pergamino]
 > La sombra se fue entre las tablas, con el Pergamino bajo el brazo.
+[quita]
 [entra gato -1.6]
 [entra tigre 1.6]
 gato: ¿Qué pasó?
-panda: Hay que contar otra vez a los amigos.
+panda: Disculpen. Hay que contar otra vez a los amigos.
 tigre: ¿Desde cuándo no era él?
 [camara cara gato]
-gato: En Bahía le dije que su sombra caminaba un paso atrás.
+gato: En Bahía le dije que su sombra caminaba un paso atrás. Lo leí y pasé la página.
 gato(triste): Lo vi. Y me fui.
 
 === Lo que ofrece la tinta | La bóveda
@@ -229,6 +246,7 @@ gato(triste): Lo vi. Y me fui.
 [camara lejos]
 > Mil años de técnicas, enrolladas hasta el techo. En el centro, una sola hoja en blanco.
 [pon eco=mono 1.4 sombra "La sombra de Marc"]
+[pagina d alianza/oferta-tinta alianza/voz-mali]
 eco: Escribe un nombre y te devuelvo otro. Es justo. Ya sabes cómo funciona.
 cuervo: ¿Cualquiera?
 eco: Mali. Diecinueve años tendría. ¿Quieres oír su voz?
@@ -237,6 +255,7 @@ eco: Mali. Diecinueve años tendría. ¿Quieres oír su voz?
 [camara cara cuervo]
 cuervo(triste): ...
 eco: Solo falta con qué pagarla.
+[quita]
 [entra gato -2.6]
 [camara dos]
 eco: Mira. Qué puntual.
@@ -258,11 +277,13 @@ cuervo(grita): ¡Quítate, Lucy!
 > Tenía el pincel en la mano y el nombre de Lucy en la punta. Se le cayeron los lentes. Los recogió él.
 cuervo: ...
 [levanta gato]
+[pagina g alianza/recoge-lentes]
 cuervo: Toma. Se te cayeron.
 [camara cara gato]
 gato: ¿No vas a escribir?
 cuervo: Sí.
-[objeto pergamino "Escribió: «Kure. Perdió la cena. Lavó los platos»."]
+[pagina g alianza/su-propio-nombre]
+> Escribió: «Kure. Perdió la cena. Lavó los platos».
 > Era su propio nombre. La tinta no supo cómo cobrarse eso.
 [quita]
 [tiembla]
@@ -270,12 +291,12 @@ cuervo: Sí.
 [entra rana 2]
 [camara dos]
 [musica tension]
-rana(pena): Perdón. Perdón que interrumpa. ¿Dijeron Mali?
+rana(pena): Perdón. Interrumpo. ¿Dijeron Mali?
 cuervo(sorpresa): ¿Qué?
-rana: Hace diez años el río nos trajo una niña. Con una cinta roja. No se acordaba de nada, solo de que tenía que lavar los platos.
-[silencio]
-[camara cara cuervo]
-rana: Es la mejor amiga de mi hermana. Ya tiene diecinueve. Come muchísimo.
+[pagina g alianza/rio-trajo]
+rana: Hace diez años el río nos trajo una niña. Cinta roja. No se acordaba de nada. Solo de que le tocaba lavar los platos.
+rana: Es la mejor amiga de mi hermana. Diecinueve años. Come muchísimo.
+[quita]
 [musica esperanza]
 > Kure se sentó en el suelo. No se cayó. Se sentó.
 [titulo "Eran cinco cintas. Una estaba viva."]
@@ -288,15 +309,17 @@ rana: Es la mejor amiga de mi hermana. Ya tiene diecinueve. Come muchísimo.
 [pon oso 1.4]
 [pon ajolote 0]
 [camara lejos]
+[pagina g alianza/puerta-se-dobla]
 > La sombra rompió el sello por dentro. La compuerta empezó a doblarse como una hoja.
-rana: ¡No la abran! ¡Todavía hay gente río abajo!
+rana(grita): ¡NO ABRAN! ¡Hay gente río abajo!
 oso: ¿Cuánto?
 rana: ¡Una hora!
 [camara bajo oso]
 oso(serio): Bueno.
 > Puso la espalda. Neil puso las manos. Por un momento, la puerta tuvo más miedo que ellos.
+[quita]
 [camara cara ajolote]
-ajolote: Falta el pasador. Está del otro lado, debajo del agua. Yo voy.
+ajolote: Falta el pasador. Está del otro lado, debajo del agua. Ahí voy yo, mi rey.
 oso: No.
 ajolote: ¿Cómo que no?
 [camara cara oso]
@@ -304,21 +327,22 @@ ajolote: ¿Cómo que no?
 oso(triste): Si no regresas, ¿a quién le escribo?
 [silencio]
 [camara cara ajolote]
+[pagina g alianza/pino]
 ajolote(sorpresa): ...¿Pino?
 oso(pena): Sí.
 ajolote: ¿Ciento doce?
 oso: Ciento trece. Traigo una en la bolsa. Se mojó.
-[objeto carta "«Querida Bruna.» Y ya no decía nada más."]
-[camara cara ajolote]
-[silencio]
+[pagina g alianza/querida-bruna]
+> «Querida Bruna.» Y ya no decía nada más.
 ajolote(llora): Esta no es para mí, compadre.
 oso(llora): No.
 [quita]
 [camara dos]
 [gag disco]
-rana(grita): ¡QUÉ BONITO! ¡PESA MUCHO!
+rana(grita): ¡QUÉ BONITO! ¡PESA!
 [signo rana alma]
-ajolote(grita): ¡Aguántame la puerta, grandote! ¡Que esa carta la entregas tú, en la mano, y yo voy a ver que lo hagas!
+[pagina g alianza/bucea-pasador]
+ajolote(grita): ¡Aguántame la puerta, compadre! ¡Esa carta la entrega usted, en la mano, y la Muerte Rosa va a estar en primera fila!
 [salta ajolote 4.5]
 --- ajolote: oso~+rana~ compuerta luz:tinta
 [lugar compuerta amanecer lluvia]
@@ -326,7 +350,7 @@ ajolote(grita): ¡Aguántame la puerta, grandote! ¡Que esa carta la entregas t�
 [pon rana -1.6 herido]
 [pon oso 1.2 herido]
 [camara cara rana]
-rana: Ya cerró. Ya cerró. Suéltala, Adán.
+rana: Ya cerró. Ya. Suéltala, Adán.
 oso: No.
 rana: Ya puso el pasador.
 oso: Todavía no sale.
@@ -334,13 +358,14 @@ oso: Todavía no sale.
 [camara lejos]
 [entra ajolote 0]
 [camara dos]
-ajolote: Perdí un brazo. No pongas esa cara. Es el que siempre pierdo.
+ajolote: Perdí un brazo. No ponga esa cara. Es el que siempre pierdo.
 [camara cara oso]
+[pagina g alianza/mide-abrazo]
 > Adán la abrazó. Por primera vez midió cuánto apretaba.
 oso(miedo): ¿Te dolió?
 ajolote(sorpresa): Nadita.
 [silencio]
-ajolote(amor): ¿Ya ves, compadre? Ya sabes. Ya vete a tu casa.
+ajolote(amor): ¿Ya ve, compadre? Ya sabe. Ya váyase a su casa.
 
 === El plan del viejo | El fondo
 [motivo "Su amigo quiere encerrarse solo en el fondo del mar para siempre. Otra vez sin avisar." "Maestro Andre cree que cargar solo con la culpa es lo mismo que repararla."]
@@ -350,24 +375,26 @@ ajolote(amor): ¿Ya ves, compadre? Ya sabes. Ya vete a tu casa.
 [entra panda -1.2]
 panda: Lo sabía desde el principio.
 pulpo: ¿Qué cosa?
-panda: Que uno de nosotros no era uno de nosotros. Por eso nos juntó a todos. Quería que la sombra robara el Pergamino.
+panda: Que uno de nosotros no era de los nuestros. Por eso nos juntó a todos. Usted quería que la sombra robara el Pergamino.
 [camara cara pulpo]
 [silencio]
 pulpo: Las sombras van detrás del Pergamino. El Pergamino viene conmigo. Yo me siento en el fondo, cierro la puerta por dentro, y se acabó.
 [camara cara panda]
 [musica traicion]
 panda: ¿Y a nosotros cuándo pensaba avisarnos?
+[pagina g alianza/nota-viejo]
 pulpo(pena): Dejé una nota.
 [gag grillos]
-panda(grita): ¡TREINTA AÑOS LE ESCRIBÍ Y USTED ME DEJA UNA NOTA!
+panda(grita): ¡DISCULPE! ¡TREINTA AÑOS LE ESCRIBÍ Y USTED ME DEJA UNA NOTA!
+[quita]
 [tiembla]
 [camara dos]
-pulpo: Es lo único que sé hacer bien, amigo. Guardar cosas. Déjame guardar esta.
+pulpo: Es lo único que sé hacer bien, amigo. Guardar cosas. Déjeme guardar esta.
 panda: No.
 pulpo: Es mi culpa.
 panda: La mitad.
 [ataca pulpo panda hp bloquea]
-pulpo(triste): Quítate, por favor.
+pulpo(triste): Quítese, por favor.
 [camara bajo panda]
 panda(picaro): Oblígueme.
 --- panda: pulpo abismo resiste
@@ -375,10 +402,11 @@ panda(picaro): Oblígueme.
 [musica tristeza]
 [pon panda -0.8 herido]
 [pon pulpo 0.8 herido]
-pulpo(harto): Estás más gordo. Antes te movía.
+pulpo(harto): Está usted más pesado. Antes lo movía.
 [signo panda vena]
 panda: Es que ahora me estoy agarrando de alguien.
 [camara cara pulpo]
+[pagina g alianza/ocho-brazos-uno]
 > Un brazo. Luego otro. Pam Pam había tenido mucho cuidado de tomarle los ocho.
 pulpo: ¿Qué hacemos?
 panda: Lo que nunca hicimos. Pedir ayuda.
@@ -387,6 +415,7 @@ panda: Lo que nunca hicimos. Pedir ayuda.
 [motivo "Nueve días le robaron. Y lo que más le ardió: que su sombra se los pasó trabajando." "La sombra hizo de Marc mejor que Marc. Quiere quedarse con el puesto."]
 [lugar barco tinta]
 [musica bosque]
+[pagina g alianza/burbuja-negra]
 > Adentro de una burbuja negra, Marc llevaba nueve días soñando con el mismo tambor.
 [pon mono -0.6 herido]
 [cae mono]
@@ -398,7 +427,9 @@ mono: El segundo miente.
 [musica roda]
 [destello]
 [camara bajo mono]
+[pagina g alianza/tercero-mio]
 mono(grita): ¡EL TERCERO ES MÍO!
+[quita]
 [pon eco=mono 1.4 sombra "La sombra de Marc"]
 [camara dos]
 eco: Yo lo hice mejor que tú. Nadie notó la diferencia.
@@ -406,7 +437,7 @@ mono: El abuelo Pam Pam la notó.
 eco: Tardó nueve días.
 [camara cara mono]
 mono: ...Sí. Eso me dolió.
-mono(rie): ¡Pero qué chistoso! ¡Te tuviste que tomar en serio NUEVE DÍAS!
+mono(rie): ¡Cara, qué chistoso! ¡Te tuviste que tomar en serio NUEVE DÍAS! ¡Yo no aguanto ni uno!
 [ataca mono eco sp3 cae]
 [salta mono 0.6]
 --- mono: mono~ barco contrarreloj
@@ -424,10 +455,11 @@ mono(alegre): ¿Traen comida?
 perro(harto): Es él.
 [camara dos]
 gato: Te vi la sombra en Bahía y no dije nada. Perdóname.
-mono: Ojo rayado, yo la traía pegada y tampoco la vi.
+mono: Tranquila, menina. Yo la traía pegada y tampoco la vi.
 [camara cara panda]
-panda(duda): ¿Té?
+panda(duda): ¿Gusta té?
 [hace mono taunt]
+[pagina g alianza/sopla-vela]
 > Sopló tan fuerte que apagó la vela. Los cuatro respiraron.
 
 === Una sola alianza | La casa de la marea
@@ -439,21 +471,24 @@ panda(duda): ¿Té?
 [pon caballo 1.4]
 [pon perro 2.6]
 [camara lejos]
+[pagina g alianza/una-gotera]
 > Pasaron la noche en el club. Dos bandos, dos esquinas, un solo techo con goteras.
-caballo(harto): Los de aquel lado querían usarlo. Los de este, romperlo. Y yo mandando a todos, como si supiera.
+caballo(harto): Los de aquel lado querían usarlo. Los de este, romperlo. Y yo mandando a todos, como si supiera. Ay, no. Qué oso.
 cuervo: Y ninguno de los dos lados cuidó la puerta.
 [camara cara gato]
+[pagina g alianza/empuja-circulo]
 > En la pared, el círculo de las astas. Lucy lo empujó con un dedo.
 gato: Quieto, tiene un lado blanco y un lado negro. Yo podría pelear toda la vida por el mío.
 [camara dos]
 perro: ¿Y girando?
+[quita]
 gato: Gris. No gana ninguno. Pero ya no se le ve la orilla por donde partirlo.
 [camara cara cuervo]
 cuervo: ...No me gusta el gris.
 gato: A nadie. Por eso cuesta.
 [camara dos]
 [musica alianza]
-caballo(serio): Entonces mañana. Los dos lados. La misma puerta. ¿Está bien? ...Lo estoy preguntando.
+caballo(serio): Entonces mañana. Los dos lados. La misma puerta. ¿Está bien? ...O sea, lo estoy preguntando.
 [titulo "Los que rompen y los que guardan"]
 [lugar tatami tinta lluvia]
 [musica tension]
@@ -463,15 +498,19 @@ caballo(serio): Entonces mañana. Los dos lados. La misma puerta. ¿Está bien? 
 [pon caballo -2.4]
 [pon rana 2.4]
 [camara lejos]
+[pagina g alianza/se-escribe-solo]
 > Al volver, el tatami estaba mojado. En el centro flotaba el Pergamino, abierto, escribiéndose solo.
+[quita]
 perro: Yo lo perdí. Yo voy primero.
 caballo: Vas a mi lado.
 cuervo: Y yo atrás. Alguien tiene que ver la espalda.
-rana(orgullo): Yo soy la espalda.
+rana(orgullo): La espalda soy yo.
+[pagina g alianza/cuatro-frente]
 [camara cara gato]
 gato: Ayer éramos dos bandos.
 [camara dos]
 cuervo: Ayer creía que solo se podía recuperar algo quitándoselo a otro.
+[quita]
 [tiembla]
 [musica ultima]
 [pon eco=pulpo 4 sombra grande "Lo que el Pergamino guardó"]
@@ -486,13 +525,14 @@ gato: Ya te vi.
 [pon gato 0 herido]
 [pon cuervo -1.2 herido]
 [pon perro 1.2 herido]
-[objeto hoja "El Pergamino se quedó sin letras."]
+> El Pergamino se había quedado sin letras.
 perro(sorpresa): ¿Ya? ¿Ganamos?
 cuervo: Está en blanco.
 gato: Entonces la tinta se fue a otra parte.
 [quita]
 [silencio]
 [camara cara gato]
+[pagina g alianza/once-caras]
 > Muy lejos, debajo del agua, algo con once caras abrió veintidós ojos.
 
 === FIN | La marea sube
@@ -501,12 +541,13 @@ gato: Entonces la tinta se fue a otra parte.
 [pon cuervo -0.8]
 [pon rana 1.6]
 [camara lejos]
-rana: Llega en el bote de las siete. Ume le explicó todo. O casi todo.
+rana: Llega en el bote de las siete. Ume ya le explicó. Casi todo.
 [camara cara cuervo]
 cuervo(miedo): ¿Y si no se acuerda de mí?
 rana: Te presentas.
 [musica esperanza]
 [camara lejos]
+[pagina d alianza/bote-siete alianza/cinco-presente]
 @Mali: ¿Tú eres el que lava?
 [silencio]
 [camara cara cuervo]

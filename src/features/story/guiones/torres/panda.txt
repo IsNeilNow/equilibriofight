@@ -3,7 +3,9 @@
 [musica templo]
 [pon panda 0]
 [camara cerca panda]
+[pagina g torres/panda-5a]
 > Soñó con una tetera que decía la hora.
+[quita]
 @La tetera(serio): Faltan cinco minutos.
 panda(duda): ¿Para qué?
 @La tetera: No me acuerdo. Pero faltan cinco minutos.
@@ -27,7 +29,9 @@ panda(calma): Entonces llegué. Toca.
 [pon panda 0]
 [camara lejos]
 > Despertó. La tetera era una tetera. El té estaba helado.
+[pagina g torres/panda-5b]
 > Se lo tomó de todos modos. Luego bajó al pueblo a visitar a una señora a la que le debía una respuesta desde hacía once años.
+[quita]
 @La señora(sorpresa): ¡Pam Pam! ¿Y ese milagro?
 panda(pena): Vengo a decirle que sí. Que sí me gustó el pastel.
 === 9 | Los nueve escalones de la paciencia | tope:rana | ¿Dónde se acaba tu paciencia?
@@ -35,7 +39,9 @@ panda(pena): Vengo a decirle que sí. Que sí me gustó el pastel.
 [musica templo]
 [pon panda 0]
 [camara lejos]
+[pagina g torres/panda-9a]
 > En cada escalón de esta torre había alguien haciendo algo mal. Uno pateaba una puerta. Otro se burlaba de un viejo.
+[quita]
 panda(calma): Buenas tardes.
 > En el tercer escalón, uno le quitaba el pan a un niño.
 [camara cara panda]
@@ -59,13 +65,17 @@ panda(picaro): Vengo desde muy lejos, joven. ¿Probamos quién llega primero a l
 [camara cerca panda]
 > Despertó con la palma abierta y el corazón rápido.
 > La paciencia, escribió, no es esperar a que se arregle. Es no tardarse, pero sin correr.
+[pagina g torres/panda-9b]
 > Leyó lo que escribió. Le pareció un poco presumido. Le agregó abajo: «y llevar pan».
+[quita]
 === 11 | La montaña que se movió | tope:oso | ¿Qué harías si nadie te detuviera?
 [lugar templo noche]
 [musica tension]
 [pon panda 0]
 [camara bajo panda]
+[pagina g torres/panda-11a]
 > En esta torre no había enemigos. Todos se quitaban de su camino. Todos le tenían miedo.
+[quita]
 panda(pena): Con permiso. Perdón. No les voy a hacer nada.
 [silencio]
 > Nadie le contestó. Se había pasado la vida cuidándose las manos. Aquí eran todo lo que veían de él.
@@ -91,4 +101,6 @@ panda(serio): Porque no sabías parar. Yo sí. Ven. Vamos a ser uno.
 [camara cara panda]
 panda(sorpresa): Miren nada más.
 [sonido desbloquea]
+[pagina g torres/panda-11b]
 > Las volvió a abrir. Pero esta vez no fue por miedo.
+[quita]

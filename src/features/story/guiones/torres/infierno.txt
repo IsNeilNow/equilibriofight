@@ -9,12 +9,16 @@
 [tiembla]
 [sonido puerta]
 [camara cerca HEROE]
+[pagina g torres/infierno-puerta]
 > Debajo del último final hay una puerta. No la hizo Maestro Andre. No está escrita en ninguna parte. La abrieron ellos, desde adentro.
+[quita]
 @Nadie: Pásale. Aquí nadie se cae.
 @Nadie: Aquí la cena no se acaba.
 @Nadie: Aquí todos te miran.
 [camara lejos]
+[pagina g torres/infierno-once]
 > Son once. Son los que pidieron un mundo y se quedaron a vivir en él. Llevan ahí abajo tanto tiempo que ya no se acuerdan de qué los lastimaba. Nada más se acuerdan de no soltar.
+[quita]
 [titulo "Una sola vida. Once círculos. Nadie guarda la partida."]
 [camara cara HEROE]
 [silencio]
@@ -26,7 +30,9 @@
 [pon HEROE -1.3]
 [pon eco=HEROE 1.4 sombra "Quien se quedó"]
 [camara dos]
+[pagina g torres/infierno-cuarto]
 > El último círculo no tiene fuego. Tiene un cuarto muy cómodo, con la luz prendida.
+[quita]
 [camara cara eco]
 @Quien se quedó: Te estaba esperando. Te guardé un lugar. Aquí ya no duele.
 [silencio]
@@ -41,7 +47,9 @@
 [musica recuerdo]
 [pon HEROE 0 herido]
 [camara lejos]
+[pagina g torres/infierno-suben]
 > Subiste con once a la espalda. Venían despacio, tapándose los ojos. Hacía muchísimo que no veían una mañana.
+[quita]
 [camara cerca HEROE]
 > Alguno preguntó si allá arriba todavía dolía.
 [silencio]
@@ -57,5 +65,6 @@
 [musica esperanza]
 [pon HEROE 0]
 [camara lejos]
+[pagina g torres/infierno-vuelta]
 > En la pared del club hay un círculo, mitad blanco, mitad negro. Alguien pasó y le dio una vuelta.
 [titulo "Equilibrio"]

@@ -23,7 +23,7 @@ export function TrophyRoom({ onBack }: { onBack: () => void }) {
   const album = useAlbum();
   const [tab, setTab] = useState<Tab>('finales');
   const [showing, setShowing] = useState<Showing | null>(null);
-  if (showing) return <SceneScreen cinema key={showing.label} chronicle={showing.pack} steps={showing.film.steps} label={showing.label} onDone={() => setShowing(null)} onExit={() => setShowing(null)} />;
+  if (showing) return <SceneScreen key={showing.label} chronicle={showing.pack} steps={showing.film.steps} label={showing.label} onDone={() => setShowing(null)} onExit={() => setShowing(null)} />;
   const feats = Object.keys(album.feats).length;
   const tabs: readonly { readonly id: Tab; readonly label: string; readonly count: string }[] = [
     { id: 'finales', label: 'Finales', count: `${seenEndings(album)}/${ALL_ENDINGS}` }, { id: 'origenes', label: 'Orígenes', count: `${album.origins.length}/${ROSTER.length}` },

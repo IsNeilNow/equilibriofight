@@ -1,7 +1,7 @@
 import { useRef, useState, type ChangeEvent } from 'react';
 import { currentTier, forgive, type Tier } from '../../shared/lib/equipo';
 import { canSave, exportAll, importAll } from '../../shared/lib/guardado';
-import { updateSettings, useSettings, type Blood, type Intensity, type Quality } from '../../shared/lib/settings';
+import { updateSettings, useSettings, type Blood, type Intensity, type Quality, type Reading } from '../../shared/lib/settings';
 import { Choices, Slider } from '../../shared/ui/controls';
 import { announcer } from '../audio/announcer';
 import { audio, type Volumes } from '../audio/audioEngine';
@@ -28,6 +28,7 @@ const INTENSITY_OPTIONS: readonly { value: Intensity; label: string }[] = [{ val
 const TOGGLES = [
   { key: 'dismember', label: 'Desmembramientos' }, { key: 'bodyDamage', label: 'Daño visible en el cuerpo' }, { key: 'fatalities', label: 'Sentencias (el remate final)' }, { key: 'cinematics', label: 'Escenas de los definitivos' },
 ] as const;
+const READING_OPTIONS: readonly { value: Reading; label: string }[] = [{ value: 'auto', label: 'Automático' }, { value: 'clic', label: 'Con clic' }];
 const YES_NO = [{ value: 'si', label: 'Sí' }, { value: 'no', label: 'No' }] as const;
 
 /** Todo lo guardado (partidas, peleadores abiertos y ajustes) en un solo archivo. */
@@ -76,6 +77,7 @@ export function OptionsPanel() {
       <section>
         <Choices label="Dificultad de la CPU" options={DIFFICULTY_OPTIONS} value={settings.difficulty} onChange={(difficulty) => updateSettings({ difficulty })} />
         <Choices label="Tiempo por combate" options={TIME_OPTIONS} value={settings.roundSeconds} onChange={(roundSeconds) => updateSettings({ roundSeconds })} />
+        <Choices label="Las historias avanzan" options={READING_OPTIONS} value={settings.reading ?? 'auto'} onChange={(reading) => updateSettings({ reading })} />
         <Choices label="Calidad gráfica" options={QUALITY_OPTIONS} value={settings.quality} onChange={(quality) => { forgive(); updateSettings({ quality }); }} />
         <p>{QUALITY_TEXT[settings.quality]}{settings.quality === 'auto' && ` Ahora usa: ${TIER_NAMES[currentTier()]}.`}</p>
         <CardLine />

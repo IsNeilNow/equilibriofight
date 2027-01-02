@@ -3,7 +3,9 @@
 [musica palestra]
 [pon caballo 0]
 [camara bajo caballo]
+[pagina g torres/caballo-5a]
 > Soñó con el vestido más caro del mundo. Tenía cinco pisos de cola y opiniones.
+[quita]
 @El vestido(serio): Mentón arriba. Más. Sonríe. No tanto.
 caballo(orgullo): Por fin alguien que entiende.
 @El vestido: No te sientes. No comas. No corras.
@@ -27,13 +29,17 @@ caballo(harto): ...Ayúdame con el cierre. ¡Y luego peleamos!
 [camara cerca caballo]
 > Despertó, abrió su clóset y vio todo lo que tenía. Escogió la chamarra vieja, la que tiene un hoyo en la manga.
 caballo(orgullo): Se llama «vintage».
+[pagina g torres/caballo-5b]
 > Salió a correr. Se le hizo otro hoyo. Volvió encantada.
+[quita]
 === 9 | Naran al micrófono | tope:pulpo | ¿Puedes aplaudir sin que te vean?
 [lugar palestra noche polvo]
 [musica recuerdo]
 [pon caballo 0]
 [camara lejos]
+[pagina g torres/caballo-9a]
 > En este sueño, la gala era de Naran. Tatti tenía boleto en la última fila, detrás de una columna.
+[quita]
 caballo(harto): Perdón, ¿saben quién soy?
 @Un acomodador(calma): No, señorita. Fila nueve.
 [gag disco]
@@ -44,9 +50,9 @@ caballo(harto): Perdón, ¿saben quién soy?
 [pon caballo -1.2]
 [pon pulpo 1.2]
 [camara dos]
-pulpo(duda): Interesante. Estás llorando y no revisaste si te están viendo.
+pulpo(duda): Interesante. Está usted llorando y no revisó si la están viendo.
 caballo(llora): Es que lo hizo perfecto.
-pulpo: ¿Te gustaría estar allá arriba?
+pulpo: ¿Le gustaría estar allá arriba?
 [silencio]
 [camara cara caballo]
 caballo(sorpresa): ...No. Qué horror. No.
@@ -58,7 +64,9 @@ caballo(sorpresa): ...No. Qué horror. No.
 [camara dos]
 hermana(duda): Estabas aplaudiendo dormida.
 caballo(orgullo): Obvio que no.
+[pagina g torres/caballo-9b]
 hermana(rie): A destiempo.
+[quita]
 [silencio]
 caballo(amor): ...Es más difícil de lo que parece, ¿okey?
 === 11 | El palacio de los espejos | tope:gato | ¿Qué ves cuando no te miras?
@@ -66,7 +74,9 @@ caballo(amor): ...Es más difícil de lo que parece, ¿okey?
 [musica tension]
 [pon caballo 0]
 [camara cara caballo]
+[pagina g torres/caballo-11a]
 > Once pisos de espejos. En el primero se veía divina. En el segundo, un poquito mejor.
+[quita]
 caballo(orgullo): Me encanta esta torre.
 > En el quinto ya no reconocía la sonrisa. En el octavo, el espejo se empezó a mover antes que ella.
 caballo(miedo): Yo no hice eso.
@@ -89,7 +99,9 @@ caballo(orgullo): Amiga. Hazte a un lado. Es una orden.
 [pon caballo 0]
 [camara lejos]
 > Rompió los once pisos. Setenta y siete años de mala suerte, calculó. Le pareció un precio razonable.
+[pagina g torres/caballo-11b]
 > Despertó con el pelo hecho un desastre. Buscó un espejo por costumbre. Luego buscó una ventana.
+[quita]
 [camara cara caballo]
 caballo(sorpresa): ¿Siempre ha estado ahí esa montaña?
 [sonido desbloquea]

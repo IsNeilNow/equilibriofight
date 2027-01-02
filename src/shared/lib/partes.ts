@@ -2,16 +2,16 @@ import type { CharacterId } from '../../features/characters/types';
 
 /**
  * El juego se reparte en tres .zip que caben en cualquier envío. El segundo lleva los dibujos de los cinco que se desbloquean y los otros
- * colores de todos (`<luchador>-tintes.js`); el tercero, las voces de la historia, las torres, el Infierno y los encuentros. Cada uno trae su
+ * colores de todos (`<luchador>-tintes.js`); el tercero, las viñetas y las voces de la historia, las torres, el Infierno y los encuentros. Cada uno trae su
  * marca (parte-2.js, parte-3.js). Lo normal es descomprimir los tres en el mismo sitio; si cada uno quedó en su carpeta, JUGAR.html
- * también los encuentra. Sin la segunda no hay con qué pintar a cinco peleadores; sin la tercera se puede jugar, pero la historia no habla.
+ * también los encuentra. Sin la segunda no hay con qué pintar a cinco peleadores; sin la tercera se puede jugar, pero la historia va sin voces ni viñetas.
  */
 export type Part = 2 | 3;
 export const PART_TWO: readonly CharacterId[] = ['mono', 'tigre', 'ajolote', 'rana', 'pulpo'];
 /** Todas las voces menos las de la pelea, que hacen falta desde el principio. */
 export const isPartThreeSound = (pack: string): boolean => pack.startsWith('v-') && pack !== 'v-pelea';
 /** Las tres partes tienen que ser de la misma entrega: es la versión de package.json. */
-export const RELEASE = '3.0.0';
+export const RELEASE = '3.1.0';
 /** Aviso de que uno de los otros .zip no está por ningún lado; `detail` dice cuál. */
 export const MISSING_PART = 'equilibrio:falta-una-parte';
 

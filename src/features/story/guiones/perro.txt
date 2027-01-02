@@ -4,56 +4,63 @@
 [pon chico=perro -0.5 chico "Zac, cachorro"]
 [pon pulga=perro 0.7 chico tono:30 "Pulga"]
 [camara lejos]
+[pagina g perro/camiones]
 > Zac no fue a la escuela. La escuela le quedaba enfrente de la banqueta donde dormía, y desde ahí se aprendió los números: por los camiones.
-[camara dos]
+[pagina ab perro/medio-pan perro/coladera]
 pulga(alegre): ¿Qué hay de cenar, Zac?
 chico(orgullo): Medio pan. Y te apuesto tu mitad a que cacho esta moneda con los ojos cerrados.
 pulga(duda): ¿Y si pierdes?
 chico(orgullo): Yo nunca pierdo.
-[objeto moneda "Tin. Tin. Tin. Se fue por la coladera."]
+> Tin. Tin. Tin. Se fue por la coladera.
 [gag trombon]
 chico(pena): ...Ten. Cómetelo todo. Yo ya cené.
 [quita]
-[camara cara chico]
 [lamina perro origen]
-> No había cenado. En la banqueta eran seis cachorros. Él no era el más grande ni el más listo. Era el que se ponía del lado de afuera cuando llovía.
-[objeto cascabel "Un cascabel. Pulga lo traía en el collar."]
+> No había cenado.
+[pagina ba perro/cascabel perro/duermen]
 > Pulga era el más chico. Le pusieron un cascabel para no perderlo. Mientras sonara, todos podían dormir.
-[quita]
+> En la banqueta eran seis. Zac no era el más grande ni el más listo. Era el que se ponía del lado de afuera cuando llovía.
 [negro]
 [lugar calle noche nieve]
 [musica tension]
 [pon chico=perro 0 chico "Zac"]
 [camara cerca chico]
+[pagina ab perro/calentura perro/junta-monedas]
 > Una noche de enero, el cascabel empezó a sonar muy seguido. Pulga estaba temblando.
-@Pulga: Tengo frío, Zac.
-chico(miedo): Es calentura. Aguántame. Orita vuelvo con la medicina.
+@Pulga(triste): Tengo frío, Zac. Y tengo calor.
+chico(miedo): Eso es calentura. No pasa nada, ¿eh? No pasa nada. Tú aguántame. Orita vengo con la medicina, te lo juro por esta.
 > Juntó las monedas de los seis. Le faltaba la mitad. Y en el callejón de atrás había una pelea con apuestas.
-[camara cara chico]
+[pagina g perro/callejon]
+@El de las apuestas(risa): ¿Y tú qué traes, mi rey? Aquí no se juega con monedas de a peso.
 chico(serio): Doble o nada. Me apuesto a mí.
 [lugar gimnasio noche chispas]
 [musica gimnasio]
 [pon chico=perro -0.8 chico herido "Zac"]
 [pon grande=oso 1 grande canas "Un grandulón"]
-[camara dos]
 [ataca chico grande hp encaja]
 [tiembla]
-> Le llevaba cuarenta kilos. Zac se cayó nueve veces. A la décima se cayó el otro.
+[pagina d perro/nueve-veces perro/decima]
+> Le llevaba cuarenta kilos. Zac se cayó nueve veces.
+> A la décima se cayó el otro.
+[quita]
 [cae grande]
 [sonido campana]
 chico(grita): ¡GANÉ! ¡¿QUIÉN TIENE MI DINERO?!
 [silencio]
 [camara cara chico]
-> Nadie. El de las apuestas se había ido en el tercer asalto.
+[pagina g perro/sin-pagar]
+> Nadie. El de las apuestas se había ido en el tercer asalto, con la caja y con las monedas de los seis.
 [negro]
 [lugar calle amanecer nieve]
 [musica tristeza]
 [pon chico=perro 0 chico herido "Zac"]
 [camara lejos]
-> Corrió hasta que se le acabó la calle. En la banqueta ya no había nadie. Solo el cascabel, a media nieve.
-[objeto cascabel "Ya no sonaba."]
+[pagina d perro/corre-nieve perro/banqueta-vacia]
+> Corrió hasta que se le acabó la calle.
+> En la banqueta ya no había nadie. Solo el cascabel, a media nieve. Ya no sonaba.
 chico(llora): ¿Pulga?
 [silencio]
+[pagina g perro/toca-puertas]
 > Buscó tres inviernos. Tocó en todas las puertas, por si alguien lo había recogido. De ahí le quedó la costumbre de tocar puertas. Y la de apostar todo a la izquierda, a ver si algún día le devolvían lo que perdió.
 [quita]
 [titulo "Zac"]
@@ -63,19 +70,16 @@ chico(llora): ¿Pulga?
 [lugar bangkok recuerdo lluvia]
 [musica gimnasio]
 [pon chico=perro -0.8 chico "Zac, cachorro"]
-@Primera academia: ¿Y tu filosofía?
-[signo chico duda]
-chico(duda): ¿Mi qué?
-[sonido puerta]
-@Segunda academia: Te falta filosofía.
-[sonido puerta]
-@Tercera academia: Vuelve cuando entiendas el vacío.
-chico(enojo): ¡Tengo el estómago vacío!
+[pagina t perro/primera-p perro/segunda-p perro/tercera-p]
+@Primera academia: ¿Y tu filosofía, muchacho?
+@Segunda academia: Qué pena, hijo. Te falta filosofía.
+@Tercera academia(calma): Vuelve cuando entiendas el vacío.
+chico(enojo): ¡Tengo el estómago vacío! ¿Ese no cuenta?
 [gag redoble]
 [sonido puerta]
+[pagina g perro/papelito]
 > Cuarta. Quinta. Sexta. En la séptima ni le abrieron: le pasaron un papelito por debajo.
-[objeto papel "«Le falta filosofía.»"]
-chico(triste): ...Hasta se tomaron la molestia de escribirlo.
+chico(triste): ...Hasta se tomaron la molestia de escribirlo. Y yo que ni sé leer.
 [quita]
 [lugar gimnasio noche chispas]
 [titulo "Años después, en una azotea"]
@@ -83,23 +87,28 @@ chico(triste): ...Hasta se tomaron la molestia de escribirlo.
 [hace perro lp]
 [hace perro hp]
 [sonido campana]
-perro(harto): Izquierda. Derecha. Izquierda. Y la renta, que también pega.
+[pagina g perro/renta]
+perro(harto): Izquierda. Derecha. Izquierda. Y la renta, que también pega y ni avisa la desgraciada.
+[quita]
 [entra ajolote 1.4]
-ajolote(alegre): ¡Campeón! ¡Te traigo la oportunidad de tu vida!
+ajolote(alegre): ¡Campeón! ¡Mi rey! ¡Te traigo la oportunidad de tu vida!
 perro(harto): La semana pasada la oportunidad de mi vida era vender licuadoras.
+[pagina d perro/licuadoras perro/caballo-saluda]
 ajolote(orgullo): ¡Y vendimos una!
-perro(harto): Me la compré yo.
-[gag trombon]
-ajolote(duda): ¿Y la renta?
-perro(pena): Se la aposté a un caballo.
+perro(harto): Me la compré yo. ¡Y ni luz tengo!
+ajolote(duda): Bueno, compadre, ¿y lo de la renta?
+perro(pena): Este... se la aposté a un caballo.
 ajolote(sorpresa): ¿Y perdió?
-perro(harto): Era caballo de exposición. Se paró a saludar.
+perro(harto): No, pues es que era caballo de exposición. Iba ganando, ¿eh? Iba ganando. Y se paró a saludar.
+[quita]
 [gag redoble]
 [objeto carta "Torneo del Equilibrio. El que gane escribe cómo amanece el mundo. Se admite a cualquiera que llegue."]
 [camara cara perro]
 perro(sorpresa): ...«A cualquiera que llegue».
 [quita]
-ajolote: Mira la letra chiquita: no piden diploma. Pero hay que calentar, ¿no?
+ajolote: Camarón que se duerme, pone un puesto. Lee la letra chiquita: no piden diploma.
+perro(duda): ¿«Di-plo-ma» es como la filosofía?
+ajolote(risa): Es la filosofía con marco. ¡Pero primero se calienta!
 [camara dos]
 perro(grita): ¡Suena la campana, pez!
 ajolote(grita): ¡SOY ANFIBIO!
@@ -108,11 +117,13 @@ ajolote(grita): ¡SOY ANFIBIO!
 [lugar gimnasio noche chispas]
 [pon perro -0.8]
 [pon ajolote 0.9 herido]
-ajolote(picaro): Izquierda, derecha, izquierda... ¿No tienes otra?
-perro(orgullo): No la he necesitado.
+ajolote(picaro): Izquierda, derecha, izquierda... Mi rey, ¿no te sabes otra?
+perro(orgullo): No he necesitado, pues.
 ajolote: ¿Y si te preguntan la filosofía?
-perro: Que me pregunten en el quinto asalto.
-> Empacó dos calcetines, un pan y los guantes. Dejó la llave del gimnasio debajo de una maceta sin planta.
+perro(rie): ¡Que me pregunten en el quinto asalto! Para ese rato ya ni ellos se acuerdan.
+ajolote(calma): Oiga, campeón. Cuídese allá. Se lo digo en serio, y yo casi nunca.
+[pagina g perro/maceta]
+> Empacó dos calcetines de distinto color, un pan y los guantes. Dejó la llave del gimnasio debajo de una maceta sin planta, por si alguien llegaba.
 
 === El examen | Dojang de la nieve
 [motivo "Es la octava puerta de su vida. Si no se la abren, quiere que sea por malo y no por tonto." "Lucy no pregunta filosofías. Pregunta con los pies, y quiere ver qué contesta."]
@@ -120,12 +131,14 @@ perro: Que me pregunten en el quinto asalto.
 [musica dojang]
 [pon gato 1.1]
 [entra perro -1.5]
-perro: Ocho. Esta es la puerta número ocho.
+[pagina g perro/octava]
+perro: Ocho. Esta es la puerta número ocho. Y si es la mala, ya ni le sigo, neta.
+[quita]
 gato: No es una puerta. Es una entrada.
-perro: ¿Cuál es la diferencia?
+perro(duda): ¿Y cuál es la diferencia?
 gato: Que no se cierra.
 [camara cara perro]
-perro(miedo): ...No me gusta. ¿Dónde está la trampa?
+perro(miedo): ...No, no, no. Eso no me gusta. ¿Dónde está la trampa?
 gato: Hay que quitarse los zapatos.
 [gag disco]
 perro(grita): ¡LO SABÍA!
@@ -140,15 +153,16 @@ gato: Te enseño lo que sé yo.
 [pon perro -0.8]
 [pon gato 0.9 herido]
 gato: Pegas como si la puerta siguiera cerrada.
-perro: Es que nunca se sabe. ¿Y todos esos libros? ¿Ya los leíste?
+perro: Pues es que uno nunca sabe. Oye, ¿y todos esos libros? ¿Ya te los echaste?
 gato: Casi todos.
 perro(sorpresa): ¿Y a poco traen algo adentro?
 [gag grillos]
-gato(picaro): Gente. Te caerían bien.
-gato: ¿Cenaste?
-perro(sorpresa): ...¿Eso es parte del examen?
-gato(picaro): Es la pregunta más importante.
-> Hubo sopa. Zac lavó los platos sin que nadie se lo pidiera y no supo dónde poner las manos.
+gato(picaro): Gente. Te caerían bien. ¿Cenaste?
+perro(sorpresa): ¿Eso es del examen?
+gato: Es la única pregunta.
+[pagina ab perro/sopa perro/lava-platos]
+> Hubo sopa. Zac repitió tres veces y pidió perdón cuatro.
+> Luego lavó los platos sin que nadie se lo pidiera, y ya sin platos no supo dónde poner las manos.
 
 === Montaña rusa | Palestra de Olimpia
 [motivo "Nadie lo abraza desde que era cachorro. Prefiere mil golpes a uno de esos." "Adán extraña a sus hijos. Reconoce a un cachorro perdido cuando lo tiene enfrente, aunque traiga guantes."]
@@ -156,37 +170,40 @@ gato(picaro): Es la pregunta más importante.
 [musica palestra]
 [pon oso 1.2]
 [entra perro -1.5]
-perro: Oye, grandote. ¿Aquí se puede pegar en la cara?
-oso(serio): No.
-perro: ¿En la panza?
-oso: No.
-perro: ¿Patadas?
+[pagina g perro/no-no-no]
+perro(alegre): ¡Oye, grandote! Una duda: aquí se vale pegar en la cara, ¿verdad?
+oso: En la cara no, mijo.
+perro: Ah. ¿Y en la panza?
+oso: En la panza tampoco. Es donde va la comida.
+perro: Patadas sí, me imagino.
 [espera 0.6]
-oso: No.
+oso(calma): Patadas no.
 perro(grita): ¿¡ENTONCES QUÉ SE PUEDE!?
+[quita]
 [gag grillos]
 [camara cara oso]
-oso(alegre): Abrazar.
+oso(alegre): Abrazar, mijo. Abrazar.
 [fondo flores oso]
 [signo perro alma]
 [camara cara perro]
 [fondo nada]
 perro(miedo): ...A mí no me abraza nadie.
 [camara dos]
-oso: Hoy sí.
+oso: Hoy sí. Y quítese la gorra, que estamos en casa ajena.
+perro(duda): ¡Pero si no traigo gorra!
 --- oso palestra gigante
 [lugar palestra atardecer polvo]
 [pon perro -0.7 herido]
 [pon oso 0.8 herido]
-perro(enojo): Suéltame ya.
-oso: No.
-perro: Ya acabó la pelea, mano.
-oso(amor): Lo sé.
-[camara cara perro]
+[pagina d perro/abrazo-oso perro/ultimo-abrazo]
+perro(enojo): Ya estuvo, ya. Suéltame.
+oso(calma): No, mijo.
+perro(duda): Oye, ya acabó la pelea, mano. ¡Ya perdiste!
+oso(amor): Ya sé. Ya perdí. Ahí quédese.
 [silencio]
-> Pasó un minuto. Luego otro. Nadie lo había abrazado desde antes de la primera puerta.
-perro(llora): ...Si le cuentas a alguien, te rompo el hocico.
-oso(calma): No se puede pegar en la cara.
+> Pasó un minuto. Luego otro. Nadie lo había abrazado desde la banqueta.
+perro(llora): ...Si le cuentas a alguien, te rompo el hocico. ¿Oíste?
+oso(calma): En la cara no se puede.
 [gag redoble]
 
 === Huesos y arroz | Bangkok
@@ -195,31 +212,34 @@ oso(calma): No se puede pegar en la cara.
 [musica bangkok]
 [pon cuervo 1.2]
 [entra perro -1.4]
-perro(alegre): ¡Pajarito! ¿Hay arroz?
-cuervo(harto): Vete. Hoy no.
-perro: Uy, qué genio. ¿Quién se murió?
+[pagina g perro/peor-dia]
+perro(alegre): ¡Pajarito! ¡Huele a arroz hasta la esquina! Te apuesto un taco a que hay de más.
+cuervo: Hoy no.
+perro(rie): Uy, qué genio. ¿Pues quién se murió?
 [silencio]
-[camara cara cuervo]
-cuervo: Hoy hace diez años.
+cuervo: Cinco. Hoy hace diez años.
+[quita]
 [camara cara perro]
-perro(pena): ...Perdón. Soy un bruto.
+perro(pena): ...Híjole. Perdón. Soy un bruto. Neta soy un bruto.
 [musica bangkok]
 [camara dos]
-cuervo: La sombra va a venir esta noche. Viene cada año. Se come lo que siento.
-perro: ¿Y qué hacemos?
+cuervo: Esta noche viene la sombra. Ha venido nueve veces. Se cobra con lo que uno siente.
+perro: ¿Y qué se hace?
 cuervo: No sentir.
-perro: Nah. Eso me sale fatal. Yo sé hacer otra cosa: cansarte hasta que te duermas parado.
+perro: Nah. A mí eso me sale fatal. Yo me sé otra: nos damos en la torre hasta que te duermas parado. Te apuesto el arroz.
 [vineta cuervo:mirada perro:grito cuervo:grito "¡ÓRALE, PAJARITO!"]
 --- cuervo bangkok unico
 [lugar bangkok amanecer lluvia]
 [pon perro -0.8 herido]
 [pon cuervo 0.8 herido]
-cuervo(sorpresa): No vino.
+cuervo(sorpresa): Las seis. No vino.
 perro(picaro): Le dio flojera. Está lloviendo.
-cuervo: Es el primer año que no viene.
-perro: Pues el otro me hablas y nos volvemos a dar en la torre.
-[camara cara cuervo]
-cuervo: ...Hay arroz.
+cuervo: Nueve años puntual. Y hoy no vino.
+perro: Pues el otro año me hablas y nos volvemos a dar. Yo pongo la cara.
+[pagina g perro/arroz-dos]
+cuervo: Te debo una noche. Anotado.
+perro(alegre): ¡No, hombre, qué anotado ni qué nada! Sírveme arroz.
+cuervo(calma): ...Ese nunca se anota.
 perro(rie): ¡Eso sí es filosofía!
 
 === Doble turno | La estepa
@@ -229,37 +249,37 @@ perro(rie): ¡Eso sí es filosofía!
 [pon caballo 1]
 [pon mono 2.2]
 [entra perro -1.5]
+[pagina g perro/perdidos]
 caballo(orgullo): O sea, tu postura me ofende.
-perro(alegre): ¡Gracias!
+perro(alegre): ¡Gracias, güera!
 [gag grillos]
-caballo(harto): No era un cumplido.
-mono(picaro): Te lo traduzco, perrito: dice que te paras como refrigerador.
+caballo(harto): Ay, no. No era un cumplido.
+mono(picaro): Te traduzco, perrito: dice que te paras como refrigerador.
 perro(orgullo): De dos puertas.
-[gag redoble]
-perro: ¿Ustedes dos son pareja de comedia?
-[camara cara caballo]
-caballo(harto): Nos perdimos. Y traigo tacones. Él dijo que conocía el camino.
-mono(alegre): ¡Y lo conozco! Es ese en el que estamos perdidos. ¿Cuál es la prisa?
+[quita]
+perro(duda): Oigan, ¿y ustedes qué? ¿Son de un chou, o así andan?
+caballo(enojo): Estamos perdidos. Con tacones. Porque aquí el señor literal juró que conocía el camino.
+mono(alegre): ¡Y lo conozco, cara! Es este. En el que estamos perdidos. ¿Cuál es la prisa?
 [signo caballo nube]
 [camara dos]
-perro: Hacemos una apuesta. Les gano y me siguen. Yo siempre llego.
-caballo(harto): Yo no sigo a nadie. A mí me siguen.
-mono: ¿Aunque no sepas adónde, perrito?
+perro: A ver, apuesta. Si les gano, me siguen. Yo siempre llego. Tarde, pero llego.
+caballo(harto): Yo no sigo a nadie. Obvio. A mí me siguen.
+mono(duda): ¿Y aunque no sepas adónde, perrito?
 perro(orgullo): Sobre todo entonces.
 --- mono+caballo estepa
 [lugar estepa atardecer polvo]
 [pon perro -1]
 [pon caballo 0.8 herido]
 [pon mono 1.9 herido]
-mono: Bueno, jefe. ¿Para dónde?
+[pagina g perro/para-alla]
+mono(alegre): Tá bom, jefe. ¿Para dónde?
 perro: Para allá.
-caballo: ¿Por qué para allá?
+caballo(duda): ¿Y por qué para allá?
 perro: Porque para acá ya fuimos.
 [gag grillos]
-[silencio]
-caballo(sorpresa): Es... o sea, tiene razón. Qué horror.
+caballo(sorpresa): Es... o sea, tiene razón. Ay, qué horror. Tiene razón.
 [camara cara perro]
-perro(orgullo): ¿Ven? Y sin diploma.
+perro(orgullo): ¿Ven? ¡Y sin diploma!
 
 === La cuarta puerta | Patio del Tai Chi
 [motivo "Pam Pam lo vio llorar bajo la lluvia y no le abrió. Eso Zac no lo ha podido soltar." "Pam Pam ya no se perdona la ventana. Quiere abrir la puerta, aunque sea para que le peguen."]
@@ -270,32 +290,34 @@ perro(orgullo): ¿Ven? Y sin diploma.
 [camara cara perro]
 perro(serio): Yo conozco este lugar.
 [camara dos]
-panda: Sí. Fue la cuarta.
-perro: Usted estaba ahí. Con su té. Me vio por la ventana.
-panda(pena): Te vi.
+panda: Sí, joven. Fue la cuarta.
+[pagina ab perro/ventana-panda perro/no-abrio]
+perro(enojo): Usted estaba ahí. Con su tecito. Me vio por la ventana.
+panda(pena): Le vi.
 perro(grita): ¡Estaba lloviendo!
 [silencio]
-[camara cara panda]
-panda: Me dije que alguien más te abriría. Me lo he dicho cada noche desde entonces. No funciona.
+panda(triste): Disculpe que no me disculpe todavía. No me alcanza la palabra. Me dije que alguien más le abriría. Me lo he dicho cada noche desde entonces. No funciona.
+[quita]
 [musica templo]
 [camara dos]
-perro: ¿Y qué quiere? ¿Que lo perdone?
-panda: No. Quiero abrirte. Aunque sea para que me pegues adentro.
+perro: ¿Y qué quiere? ¿Que le diga que no pasa nada? ¡Pues sí pasa!
+panda: No, joven. Quiero abrirle. Aunque sea para que me pegue adentro. Con permiso: pase usted.
 --- panda templo furia
 [lugar templo atardecer petalos]
 [pon perro -0.8 herido]
 [pon panda 0.8 herido]
-perro: Oiga... ¿qué era eso de la filosofía? De verdad. Nunca me explicaron.
-panda: Es preguntarse por qué hace uno las cosas.
-perro(duda): ¿Nomás?
+perro(duda): Oiga, don... ¿y qué era eso de la filosofía? La neta. Nunca me explicaron.
+panda: Es preguntarse por qué hace uno lo que hace.
+perro(sorpresa): ¿Nomás?
 panda: Nomás.
-[camara cara perro]
-perro: Yo pego para que me abran.
+[pagina g perro/por-que-pega]
+perro(triste): ...Yo pego para que me abran.
 [silencio]
 perro(triste): Una vez toqué todas las puertas de una ciudad. Buscaba a un chiquito con un cascabel.
-panda(serio): ¿Lo encontraste?
-perro: No. Pero aprendí a tocar fuerte.
-panda: Ahí la tienes. Siempre la tuviste.
+panda(serio): ¿Lo encontró?
+perro: Nel. Pero aprendí a tocar fuerte.
+panda(calma): Entonces ahí la tiene, joven. Filosofía. Siempre la tuvo. Éramos nosotros los que no sabíamos leerla.
+[quita]
 [objeto te "El té sabía a pasto. Se lo tomó todo."]
 
 === La octava puerta | El callejón
@@ -308,13 +330,14 @@ eco: ¿Y tu filosofía?
 perro(harto): Ah, no. Otro.
 eco: Te falta. Te falta. Te falta. Te van a cerrar esta también.
 perro: ¿Tú eres los siete papelitos o qué?
+[pagina g perro/se-quedo]
 eco: Soy el que se quedó en la banqueta. Tú entraste a comer sopa y me dejaste aquí.
-[camara cara perro]
 [silencio]
 perro(sorpresa): ...Híjole. Tienes razón.
+[quita]
 eco(sorpresa): ¿Qué?
 [camara dos]
-perro: Te dejé afuera. Ven. Vamos a pelear y luego entras. Hay arroz, sopa y tacos.
+perro: Te dejé afuera, carnal. Qué mala onda. Ven. Nos damos tantito y luego entras. Hay arroz, hay sopa y hay tacos.
 [aura perro]
 perro(grita): ¡PERO PRIMERO TE GANO!
 --- perro~ gimnasio luz:tinta
@@ -322,6 +345,7 @@ perro(grita): ¡PERO PRIMERO TE GANO!
 [musica gimnasio]
 [pon perro 0 herido]
 [camara cerca perro]
+[pagina g perro/entra-sombra]
 > La sombra no se deshizo. Se le pegó a los pies, chiquita, como la de cualquiera.
 perro: Eso. Límpiate las patas.
 
@@ -330,12 +354,11 @@ perro: Eso. Límpiate las patas.
 [lugar calle noche lluvia]
 [musica tristeza]
 [pon perro 0]
-[objeto carta "«Desalojo. Tiene quince días.» El sello decía: Casa de la Marea."]
-[camara cara perro]
-perro(sorpresa): ...El casero es el viejo.
-[silencio]
-@Un chamaco: ¿Nos vamos a tener que ir, profe?
-perro: Nadie se va a ningún lado. Váyanse a dormir. Y cierren bien, que se mete el agua.
+[pagina ab perro/desalojo perro/chamacos]
+perro(sorpresa): «De-sa-lo-jo». Quince días. ...El casero es el viejo del torneo.
+@Un chamaco(pena): ¿Nos vamos a tener que ir, profe?
+perro(alegre): ¿Ir adónde? Nombre, es propaganda. Ya duérmanse. Y cierren bien, que se mete el agua.
+> Eran veinte. Ninguno le creyó. Todos hicieron como que se dormían.
 [quita]
 [camara bajo perro]
 perro: Siete me cerraron la puerta. Este me quiere quitar la única que abrí.
@@ -348,23 +371,25 @@ perro(grita): ¡Subo la izquierda, viejo! ¡La izquierda y la renta!
 [musica tatami]
 [pon pulpo 1.4]
 [entra perro -1.4]
-pulpo: Dime, muchacho: ¿cuál es tu doctrina?
-perro(orgullo): Izquierda, derecha, izquierda.
+pulpo: Se rasca usted la oreja cuando miente y el guante cuando tiene miedo. Hoy el guante. Dígame, joven: ¿cuál es su doctrina?
+perro(orgullo): ¡Izquierda, derecha, izquierda!
 pulpo: Eso no es una doctrina.
-perro: Pregúnteme otra vez en el quinto asalto.
+perro(rie): Pues pregúnteme otra vez en el quinto asalto, a ver.
 [camara cara pulpo]
-pulpo: Las siete academias me mandaron tu nombre, ¿sabías? Para advertirme.
-perro: ¿Y qué les dijo?
+pulpo: Las siete academias me mandaron su nombre. Para advertirme.
+perro(duda): ¿Y qué les dijo?
+[pagina g perro/cualquiera]
 pulpo: Que pusieran en la invitación: «a cualquiera que llegue».
 [camara cara perro]
 perro(sorpresa): ...¿Lo puso por mí?
-pulpo(grita): ¡Lo puse para ver si llegabas! ¡Guardia arriba!
+[quita]
+pulpo(grita): ¡Lo puse para ver si llegaba! ¡Guardia arriba!
 --- pulpo tatami +1
 [lugar tatami amanecer]
 [pon perro -0.8 herido]
 [pon pulpo 0.9 herido]
 > El Maestro no se levantó a la cuenta de diez. Zac contó hasta veinte, por si acaso.
-pulpo: Ganaste, muchacho. Te toca la última hoja. Lo que pongas ahí, amanece cierto.
+pulpo: Ganó usted, joven. Le toca la última hoja. Lo que ponga ahí amanece cierto.
 perro(duda): ¿Lo que sea? ¿Aunque tenga faltas?
 pulpo(harto): Aunque tenga faltas.
 [camara cara perro]
@@ -379,11 +404,13 @@ pulpo(harto): Aunque tenga faltas.
 [camara bajo perro]
 @Anunciador(grita): ¡DE PIE TODOS! ¡SU MAJESTAD ZAC PRIMERO, EMPERADOR DE TODAS LAS PUERTAS!
 perro(orgullo): Siéntense, siéntense. Bueno, no. Párense otra vez. Qué bonito se siente.
+[pagina g perro/palacio]
 > Tenía siete palacios, uno por academia. Apostaba todas las tardes, y todas las tardes ganaba.
 [entra panda 1.5]
 [camara dos]
 perro(alegre): Te apuesto el palacio a que cae cara.
 [objeto moneda "Cayó cruz."]
+[quita]
 panda(miedo): Ganó otra vez, majestad.
 perro(duda): ...Pero si cayó cruz.
 panda(miedo): Qué cara tan bonita tiene esa cruz, majestad.
@@ -394,13 +421,16 @@ panda(miedo): Qué cara tan bonita tiene esa cruz, majestad.
 [musica tristeza]
 [pon perro -0.6]
 [camara lejos]
+[pagina ab perro/puertas-vacias perro/afuera]
 > Mandó abrir todas las puertas del mundo, a ver si detrás de alguna sonaba un cascabel. Las abrieron todas. Detrás de cada una había alguien haciéndole una reverencia.
+> Volvió a la calle de siempre, a ver si ahí. Nada.
 [camara cara perro]
 perro(triste): ¿Y Pulga?
 @Anunciador(calma): ¿Quién, majestad?
 [silencio]
 > Había pedido que nadie le cerrara una puerta. No pidió que hubiera alguien adentro.
 [camara lejos]
+[pagina g perro/afuera]
 > Zac Primero reinó cincuenta años. En las noches de lluvia salía sin corona y se sentaba en la banqueta, del lado de afuera. Por si acaso.
 [titulo "Final I: El deseo"]
 
@@ -412,7 +442,9 @@ perro(triste): ¿Y Pulga?
 [camara bajo perro]
 @Anunciador(grita): ¡DE PIE TODOS! ¡SU MAJESTAD ZAC PRIMERO, EMPERADOR DE TODAS LAS PUERTAS!
 perro(orgullo): Siéntense, siéntense. Bueno, no. Párense otra vez. Qué bonito se siente.
+[pagina g perro/sirven-sopa]
 > Tenía siete palacios, uno por academia. Los siete maestros le servían la sopa.
+[quita]
 [entra panda 1.5]
 [camara dos]
 panda(miedo): ¿Está rica, majestad?
@@ -430,30 +462,34 @@ perro(triste): ...Aquí nadie me va a decir que suba la izquierda.
 [musica tristeza]
 [pon perro 1]
 [pon chico=panda -1 chico tono:60 "Un chamaco"]
+[pagina g perro/octava-puesta]
 > Una noche salió a caminar. Su palacio tenía murallas, guardias y una puerta enorme. Estaba cerrada.
 perro(duda): ¿Qué haces afuera? Está lloviendo.
 chico(triste): No me dejaron entrar. Dicen que me falta corona.
 [silencio]
 [camara cara perro]
 > La octava puerta la había puesto él.
-perro(triste): No manches. Me volví academia.
+perro(triste): No manches. ...Me volví academia.
+[quita]
 [camara dos]
 perro(calma): Ten, detenme la corona. Y hazte tantito para atrás.
 [ataca perro perro hp]
 [sonido bone]
 [tiembla]
 [destello]
+[pagina g perro/rompe-puerta]
+> La tumbó de una izquierda. Con la puerta se cayó el palacio, y con el palacio, el mundo.
 [lugar tatami amanecer]
 [musica tatami]
 [pon perro -0.8 herido]
 [pon pulpo 0.9 herido]
 [camara dos]
-pulpo: Quinto asalto. ¿Cuál es tu doctrina?
+pulpo: Quinto asalto. ¿Cuál es su doctrina?
 [camara cara perro]
 perro(orgullo): Que nadie se quede afuera.
 [silencio]
 pulpo: Escríbela.
-perro(pena): Ya escribí una vez y me salió un palacio. Esta mejor la hago.
+perro(pena): Ya escribí una vez y me salió un palacio. Esta mejor la hago. Y usted me echa la mano con la renta, ¿no?
 [objeto pergamino "Vendió la caja. Regaló el papel."]
 [negro]
 [lugar gimnasio atardecer chispas]
@@ -467,7 +503,8 @@ chico: Señor, yo no sé nada de filosofía.
 [camara cara perro]
 perro(alegre): ¿Cenaste?
 chico: No.
-perro(rie): Pues ahí está. Primera lección.
+[pagina g perro/primera-leccion]
+perro(rie): Pues ahí está. Primera lección: siéntate.
 [lugar club atardecer]
 [musica esperanza]
 [pon perro 0]
@@ -475,12 +512,13 @@ perro(rie): Pues ahí está. Primera lección.
 [pon gato 1.6]
 [camara lejos]
 > Los sábados los lleva al club de la cobra en la pared. Junto al mural hay una pirámide de colores.
+[pagina g perro/piramide]
 chico: ¿Por qué el equilibrio está hasta arriba, profe?
-perro: Porque no te puedes subir de un brinco. Mira: abajo está el bienestar. Que estés sano. Que hayas cenado.
-[camara cara perro]
-perro: Luego la familia. Luego la escuela. Luego el trabajo. Y ya cuando todo eso aguanta... arriba te cabe un pie.
+perro: Porque no te puedes subir de un brinco. Mira: hasta abajo está el bienestar. Que estés sano. Que hayas cenado.
+perro: Luego la familia. Luego la escuela, que yo me la salté y mira. Luego el trabajo. Y ya cuando todo eso aguanta... arriba te cabe un pie.
 chico: ¿Nomás uno?
-perro: Por eso se llama equilibrio.
+perro: Uno. Por eso se llama equilibrio.
+[quita]
 [camara cara gato]
 gato(picaro): ¿Quién te explicó eso?
 [camara cara perro]
@@ -502,6 +540,7 @@ cuervo(harto): Ya, déjate. Te toca los jueves.
 [gag redoble]
 [quita]
 [camara lejos]
+[pagina g perro/cartel]
 > El cartel de la entrada está escrito a mano y tiene dos faltas de ortografía: «Aquí se biene a pegar vien».
 [titulo "Zac: fin"]
 [negro]
@@ -521,29 +560,30 @@ perro(duda): ...¿Una qué?
 [musica tatami]
 [pon perro -0.8 herido]
 [pon pulpo 0.9 herido]
-[camara dos]
 pulpo: El pincel, muchacho. Lo que escribas, amanece cierto.
+[pagina ab perro/moneda-pincel perro/copia]
 perro(duda): ¿Puedo traer a alguien de regreso?
 [silencio]
-pulpo(serio): Puedes escribir a alguien igualito. Que se ría igual. Que te diga lo mismo.
-[camara cara perro]
+pulpo(serio): Puede escribir a alguien igualito. Que se ría igual. Que le diga lo mismo.
 perro(triste): Ah. Una copia.
 > Le dio vueltas al pincel, como se le dan vueltas a una moneda. Era la apuesta más fácil de su vida.
-perro(harto): Nah. Ya no le voy a apostar a él. Con una vez tuve.
+perro(harto): Nah. A Pulga ya no lo apuesto. Con una vez tuve.
 [negro]
 [lugar gimnasio atardecer chispas]
 [musica gimnasio]
 [pon perro -1]
 [camara lejos]
 > Volvió a la azotea sin premio y sin un peso. Debía tres meses de renta. Y alguien había pagado seis.
-[objeto carta "«Pagado. Para el profe que deja la puerta abierta.»"]
-perro(duda): ¿Quién fue?
+[pagina g perro/pagado]
+perro(duda): «Para el profe que deja la puerta a-bier-ta.» ¿Y este quién es?
 [quita]
 @Un chamaco: Un señor, profe. Dice que si aquí duermen niños de la calle. Que él fue uno.
 [camara cara perro]
 [silencio]
 [sonido desbloquea]
+[pagina g perro/escalera-tin]
 > Abajo, en la escalera, sonó algo. Tin. Tin. Tin.
+[quita]
 [signo perro alerta]
 [camara dos]
 [entra pulga=perro 1.4 tono:30 "Un hombre de traje"]
@@ -551,16 +591,18 @@ pulga(pena): Buenas. Disculpe el ruido. Es una maña que tengo. Traigo cascabel 
 [camara cara perro]
 perro(miedo): ...¿Por qué?
 [camara cara pulga]
+[pagina ab perro/senora-recoge perro/perreras]
 pulga: Para que mi hermano me encontrara. Tuve calentura una noche, y una señora me recogió de la banqueta. Me llevó al hospital de la otra ciudad. Cuando pude volver, ya no estaban.
-[silencio]
 pulga: Fui a todas las perreras. Me decían: «aquí vino uno a preguntar lo mismo. Olía a pan».
 [camara cara perro]
+[pagina g perro/reencuentro]
 perro(llora): Yo aposté tu medicina.
 [silencio]
 pulga(sorpresa): ...¿Zac?
-perro(llora): La aposté. Gané, Pulga, te juro que gané, pero se fueron con el dinero y llegué tarde. Llegué bien tarde.
+perro(llora): La aposté. Y gané, Pulga, te lo juro por esta, gané, pero se fueron con el dinero y llegué tarde. Llegué bien tarde.
 [camara dos]
 pulga(llora): Veinte años tarde, menso.
+[quita]
 [va pulga -0.2]
 [fondo flores]
 [silencio]
@@ -576,14 +618,15 @@ pulga(rie): Me debes una moneda. Dijiste que la cachabas con los ojos cerrados.
 [pon pulga=perro 1.3 tono:30 "Pulga"]
 [pon chico=panda -1.3 chico tono:60 "Un chamaco"]
 [camara lejos]
+[pagina g perro/veintiuno]
 > Ahora son veintiún chamacos y dos profes. Uno enseña la izquierda. El otro, los números.
+[quita]
 chico(duda): Profe, ¿por qué hay un cascabel en la puerta, si nunca se cierra?
 [camara cara perro]
 perro(calma): Para saber cuándo llegan. Y porque así todos podemos dormir.
-[objeto moneda "Zac cerró los ojos. La aventó. La cachó."]
-[camara cara pulga]
+[pagina g perro/la-cacho]
+> Zac cerró los ojos. La aventó. Y la cachó.
 pulga(sorpresa): ¡No es cierto!
-[camara cara perro]
 perro(orgullo): Te dije. Yo nunca pierdo.
 [quita]
 [titulo "Final III: La verdad"]

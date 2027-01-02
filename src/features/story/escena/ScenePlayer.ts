@@ -1,10 +1,13 @@
 import { loadFaces } from '../../../shared/lib/caras';
 import { audio } from '../../audio/audioEngine';
 import type { CharacterId } from '../../characters/types';
-import type { Casting, Gag, Moment, PropId, Step, VinetaPanel } from '../cronicas/tipos';
+import { showsOnStage, type Casting, type Gag, type Moment, type PropId, type Step, type VinetaPanel } from '../cronicas/tipos';
 import { emotionOf, SIGN_OF, volumeOf, type Emotion, type SignId, type Volume } from '../emociones';
+import { personOf } from '../gente';
 import { voiceKey, whoSays } from '../voces';
+import { fetchPanels, packOf, panelReady, panelUrl } from '../../../shared/lib/historietas';
 import type { Director } from './Director';
+import type { ComicPage } from './Pagina';
 
 export interface Line {
   readonly id: number;
@@ -17,10 +20,14 @@ export interface Line {
   /** Signo de historieta junto a la cara; solo si el guion marcó la emoción. */
   readonly sign: SignId | null;
   readonly speaker: Casting | null;
-  /** Voces fuera de cuadro y narrador van sin retrato. */
+  /** Personaje secundario con dibujo propio. */
+  readonly person: string | null;
+  /** El narrador y las voces que no se sabe de quién son van sin retrato. */
   readonly portrait: boolean;
   /** Lo que dura su grabación; 0 = sin voz. */
   readonly seconds: number;
+  /** Cuándo empezó a sonar (reloj de `performance`): nadie le quita la palabra antes de que acabe. */
+  readonly since: number;
 }
 export interface SceneView {
   readonly line: Line | null;
@@ -34,6 +41,10 @@ export interface SceneView {
   readonly world: { readonly id: CharacterId; readonly title: string } | null;
   /** Lámina a pantalla completa: la conversación sigue encima. */
   readonly plate: { readonly id: CharacterId; readonly moment: Moment } | null;
+  /** Página de historieta: sus viñetas se descubren con cada cosa que se dice. */
+  readonly comic: ComicPage | null;
+  /** Está esperando un clic sin que nadie hable. */
+  readonly waiting: boolean;
   readonly covered: boolean;
   readonly flash: number;
   readonly log: readonly Line[];
@@ -51,14 +62,19 @@ const SHEET_MS = 3400;
 const WORLD_MS = 7000;
 /** Lo que se deja ver una lámina antes de que alguien hable. */
 const PLATE_MS = 2200;
-/** Si la grabación no llegó en este tiempo, la línea sale sin voz. */
-const VOICE_WAIT_MS = 500;
+/** Lo que se mira una página antes de que alguien hable, y cada viñeta nueva. */
+const PAGE_LOOK_MS = 1250;
+const PANEL_LOOK_MS = 620;
+/** Lo que tarda en quitarse la página cuando algo pasa en el escenario. */
+const PAGE_OFF_MS = 320;
+/** Cuánto se espera a la grabación antes de mostrar el texto. Si llega después, la línea la adopta. */
+const VOICE_WAIT_MS = 1600;
 /** Pasos que se preparan con el telón cerrado. */
 const SETUP: ReadonlySet<Step['do']> = new Set<Step['do']>(['musica', 'silencio', 'camara', 'aura']);
 
 /** Recorre los pasos de una escena: manda al director, espera a quien lee y publica qué texto toca. */
 export class ScenePlayer {
-  private view: SceneView = { line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null, covered: true, flash: 0, log: [], done: false };
+  private view: SceneView = { line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null, comic: null, waiting: false, covered: true, flash: 0, log: [], done: false };
   private readonly listeners = new Set<() => void>();
   private resume: (() => void) | null = null;
   private stopped = false;
@@ -68,8 +84,9 @@ export class ScenePlayer {
   private wasCovered = false;
   private cast = new Map<string, Casting>();
 
-  constructor(private readonly director: Director, private readonly steps: readonly Step[], private readonly onDone: () => void, private readonly chronicle: string | null = null) {
+  constructor(private readonly director: Director, private readonly steps: readonly Step[], private readonly onDone: () => void, private readonly chronicle: string | null = null, /** Las historias avanzan con clic: nada que se lea se va solo. */ private readonly byClick: () => boolean = () => false) {
     if (chronicle) audio.warmStory(chronicle);
+    fetchPanels(['gente', ...new Set(steps.flatMap((s) => (s.do === 'pagina' ? s.panels.map(packOf) : [])))]);
   }
 
   readonly subscribe = (listener: () => void): (() => void) => { this.listeners.add(listener); return () => this.listeners.delete(listener); };
@@ -87,7 +104,7 @@ export class ScenePlayer {
   async play(): Promise<void> {
     for (let i = 0; i < this.steps.length && !this.stopped;) { await this.free(); if (!this.stopped) i = await this.perform(i); }
     await this.free();
-    if (!this.stopped) { this.patch({ covered: true, line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null }); await this.pause(COVER_MS, false); }
+    if (!this.stopped) { this.patch({ covered: true, line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null, comic: null }); await this.pause(COVER_MS, false); }
     await this.free();
     if (!this.stopped) this.finish();
   }
@@ -97,7 +114,7 @@ export class ScenePlayer {
     audio.hushLine();
     this.resume?.();
     this.hold(false);
-    this.patch({ done: true, line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null });
+    this.patch({ done: true, line: null, prop: null, title: null, page: null, sheet: null, world: null, plate: null, comic: null });
     this.onDone();
   }
 
@@ -112,20 +129,31 @@ export class ScenePlayer {
     });
   }
 
+  /** Algo que se lee o se mira: corre su tiempo o, si las historias avanzan con clic, espera a quien lee. */
+  private async look(ms: number): Promise<void> {
+    if (!this.byClick()) { await this.pause(ms); return; }
+    this.patch({ waiting: true });
+    await this.pause(null);
+    this.patch({ waiting: false });
+  }
+
   /** Ejecuta el paso `i` y devuelve el índice del siguiente. */
   private async perform(i: number): Promise<number> {
     const step = this.steps[i]!;
     const { director } = this;
+    // Lo que pasa en el escenario se tiene que ver: la página se quita sola.
+    if (this.view.comic && showsOnStage(step)) { this.patch({ line: null, comic: null, covered: this.wasCovered }); await this.pause(PAGE_OFF_MS, false); if (this.stopped) return i + 1; }
     switch (step.do) {
       case 'lugar': return this.openScene(i);
       case 'viaja': await this.travel(step); break;
       case 'dice': case 'narra': await this.say(step); break;
-      case 'objeto': audio.effect('mapa', { gain: 0.6 }); this.patch({ line: null, prop: { id: step.prop, text: step.text } }); await this.pause(PROP_MS); break;
-      case 'quita': this.patch({ prop: null, ...(this.view.plate && { plate: null, covered: this.wasCovered }) }); break;
+      case 'objeto': audio.effect('mapa', { gain: 0.6 }); this.patch({ line: null, prop: { id: step.prop, text: step.text } }); if (step.text) await this.look(Math.max(PROP_MS, 2400 + step.text.length * 62)); else await this.pause(1500); break;
+      case 'quita': this.patch({ prop: null, ...((this.view.plate || this.view.comic) && { plate: null, comic: null, covered: this.wasCovered }) }); break;
+      case 'pagina': await this.openPage(step); break;
       case 'lamina':
         // El telón queda bajado detrás: al quitarla no se asoma la escena de antes.
-        if (!this.view.plate) this.wasCovered = this.view.covered;
-        this.patch({ line: null, prop: null, plate: { id: step.id, moment: step.moment }, covered: true });
+        if (!this.view.plate && !this.view.comic) this.wasCovered = this.view.covered;
+        this.patch({ line: null, prop: null, comic: null, plate: { id: step.id, moment: step.moment }, covered: true });
         audio.effect('mapa', { gain: 0.5 });
         await this.pause(PLATE_MS);
         break;
@@ -133,7 +161,7 @@ export class ScenePlayer {
         this.patch({ line: null, prop: null, page: { panels: step.panels, text: step.text } });
         // Un golpe por recuadro, como quien pasa la página de un tirón.
         [0, 0.24, 0.48].forEach((delay, k) => audio.blows.play('hit-heavy', { gain: 0.5 + k * 0.2, rate: 0.72 + k * 0.1, delay }));
-        await this.pause(PAGE_MS);
+        await this.look(PAGE_MS);
         this.patch({ page: null, flash: this.view.flash + 1 });
         break;
       case 'escribe':
@@ -141,18 +169,19 @@ export class ScenePlayer {
         audio.effect('mapa', { gain: 0.6 });
         // Un brochazo cada tres letras, mientras la frase aparece.
         for (let k = 0; k * 3 < step.text.length; k++) audio.effect('pincel', { gain: 0.3, rate: 0.9 + (k % 4) * 0.09, delay: 0.55 + (k * 3 * BRUSH_LETTER_MS) / 1000 });
-        await this.pause(550 + step.text.length * BRUSH_LETTER_MS + SHEET_MS);
+        await this.pause(550 + step.text.length * BRUSH_LETTER_MS + (this.byClick() ? 400 : SHEET_MS));
+        if (this.byClick()) await this.look(0);
         this.patch({ sheet: null });
         break;
       case 'mundo':
         // Detrás de la lámina se baja el telón: cuando se quite ya empezó otro lugar.
-        this.patch({ covered: true, line: null, prop: null, title: null, sheet: null, world: { id: step.id, title: step.text }, flash: this.view.flash + 1 });
+        this.patch({ covered: true, line: null, prop: null, title: null, sheet: null, comic: null, world: { id: step.id, title: step.text }, flash: this.view.flash + 1 });
         audio.effect('gong', { gain: 0.9 });
         await this.pause(WORLD_MS);
         this.patch({ world: null });
         break;
       case 'titulo': this.patch({ line: null, prop: null, title: step.text }); await this.pause(TITLE_MS); this.patch({ title: null }); break;
-      case 'negro': this.patch({ covered: true, line: null, prop: null, plate: null }); await this.pause(700); break;
+      case 'negro': this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(700); break;
       case 'espera': this.patch({ line: null }); await this.pause(step.seconds * 1000); break;
       case 'destello': this.patch({ flash: this.view.flash + 1 }); break;
       case 'tiembla': director.jolt(0.16); audio.blows.play('fall', { rate: 0.6 }); break;
@@ -212,7 +241,7 @@ export class ScenePlayer {
   /** Plano de viaje con telón: el viajero viene desde el fondo del lugar. */
   private async travel({ cast, stage, mood, weather }: Extract<Step, { do: 'viaja' }>): Promise<void> {
     const { director } = this;
-    if (!this.view.covered || this.view.plate) { this.patch({ covered: true, line: null, prop: null, plate: null }); await this.pause(COVER_MS, false); }
+    if (!this.view.covered || this.view.plate || this.view.comic) { this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(COVER_MS, false); }
     if (this.stopped) return;
     const ready = director.place(stage, mood, weather, [cast]);
     void audio.ambience(stage);
@@ -232,11 +261,36 @@ export class ScenePlayer {
     if (actor) audio.cry(actor.id, 'ataque', { gain: 0.6, rate: voiceRate(actor), delay: 0.08 });
   }
 
+  private readonly drawn = (id: CharacterId, name: string): Casting => ({ slot: id, id, x: this.chronicle?.endsWith(id) ? -1 : 1, walks: false, runs: false, size: 'normal', ink: false, hurt: false, back: false, hue: 0, gray: false, name });
+  private pages = 0;
+  /** Cuántas cosas se han dicho con esta página abierta: la primera viñeta ya está a la vista cuando alguien habla. */
+  private told = 0;
+  /** Abre una página. Si a esta copia le faltan las viñetas, la escena sigue en su lugar de siempre. */
+  private async openPage({ layout, panels }: Extract<Step, { do: 'pagina' }>): Promise<void> {
+    const urls = await Promise.all(panels.map(panelUrl));
+    if (this.stopped || urls.some((url) => url === null)) return;
+    await Promise.all(urls.map((url) => panelReady(url!)));
+    if (this.stopped) return;
+    if (!this.view.plate && !this.view.comic) this.wasCovered = this.view.covered;
+    this.told = 0;
+    this.patch({ line: null, prop: null, title: null, plate: null, comic: { id: ++this.pages, layout, urls: urls as string[], shown: 1 }, covered: true });
+    audio.effect('mapa', { gain: 0.5 });
+    await this.pause(PAGE_LOOK_MS);
+  }
+  /** Con cada cosa que se dice se descubre la viñeta que sigue. */
+  private async turnPanel(): Promise<void> {
+    const { comic } = this.view;
+    if (!comic || this.told++ === 0 || comic.shown >= comic.urls.length) return;
+    this.patch({ line: null, comic: { ...comic, shown: comic.shown + 1 } });
+    audio.effect('mapa', { gain: 0.34, rate: 1.16 });
+    await this.pause(PANEL_LOOK_MS);
+  }
+
   /** Baja el telón, monta el lugar con su reparto y lo levanta cuando los dibujos están listos. */
   private async openScene(i: number): Promise<number> {
     const place = this.steps[i]!;
     if (place.do !== 'lugar') return i + 1;
-    if (!this.view.covered || this.view.plate) { this.patch({ covered: true, line: null, prop: null, plate: null }); await this.pause(COVER_MS, false); }
+    if (!this.view.covered || this.view.plate || this.view.comic) { this.patch({ covered: true, line: null, prop: null, plate: null, comic: null }); await this.pause(COVER_MS, false); }
     if (this.stopped) return i + 1;
     const company: Casting[] = [];
     for (let j = i + 1; j < this.steps.length && this.steps[j]!.do !== 'lugar' && this.steps[j]!.do !== 'viaja'; j++) { const step = this.steps[j]!; if (step.do === 'actor') company.push(step.cast); }
@@ -274,19 +328,31 @@ export class ScenePlayer {
   }
 
   private async say(step: Extract<Step, { do: 'dice' | 'narra' }>): Promise<void> {
-    const speaker = step.do === 'dice' && step.slot !== null ? this.cast.get(step.slot) ?? null : null;
+    await this.turnPanel();
+    if (this.stopped) return;
+    const actor = step.do === 'dice' && step.slot !== null ? this.cast.get(step.slot) ?? null : null;
+    // En una página habla también quien no está en el escenario: solo hace falta su retrato.
+    const speaker = actor ?? (step.do === 'dice' && step.slot !== null ? this.drawn(step.slot as CharacterId, step.name) : null);
     const marked = step.do === 'dice' && step.tone !== 'normal';
     const emotion = step.do === 'dice' ? emotionOf(step.tone, step.text, speaker?.id ?? 'panda', speaker?.hurt) : 'calma';
     const tone = volumeOf(emotion);
-    const sign = marked && speaker ? SIGN_OF[emotion] ?? null : null;
-    const seconds = this.chronicle ? await Promise.race([audio.line(this.chronicle, voiceKey(whoSays(step), step.text)), new Promise<number>((resolve) => { window.setTimeout(() => resolve(0), VOICE_WAIT_MS); })]) : 0;
+    const person = step.do === 'dice' ? personOf(step.name) : null;
+    const sign = marked && (speaker || person) ? SIGN_OF[emotion] ?? null : null;
+    const voice = this.chronicle ? audio.line(this.chronicle, voiceKey(whoSays(step), step.text)) : Promise.resolve(0);
+    const seconds = await Promise.race([voice, new Promise<number>((resolve) => { window.setTimeout(() => resolve(0), VOICE_WAIT_MS); })]);
     if (this.stopped) return;
-    const line: Line = { seconds, id: ++this.lineId, name: step.do === 'dice' ? step.name : null, text: step.text, tone, emotion, sign, speaker, portrait: speaker !== null };
-    this.director.speak(speaker?.slot ?? null, emotion, step.text.length);
+    const line: Line = { seconds, since: performance.now(), id: ++this.lineId, name: step.do === 'dice' ? step.name : null, text: step.text, tone, emotion, sign, speaker, person, portrait: speaker !== null || person !== null };
+    this.director.speak(actor?.slot ?? null, emotion, step.text.length);
     if (sign) audio.effect('pop', { gain: 0.45 });
     if (seconds > 0) this.director.talkFor(seconds);
     else if (speaker && tone !== 'normal') audio.cry(speaker.id, tone === 'triste' ? 'dolor' : 'ataque', { gain: tone === 'triste' ? 0.35 : 0.6, rate: voiceRate(speaker) });
     this.patch({ line, log: [...this.view.log, line] });
+    // Una voz que tardó en cargar también se escucha completa.
+    if (seconds === 0) void voice.then((late) => {
+      if (late <= 0 || this.stopped || this.view.line?.id !== line.id) return;
+      this.director.talkFor(late);
+      this.patch({ line: { ...line, seconds: late, since: performance.now() } });
+    });
     await this.pause(null);
     audio.hushLine();
     this.director.hush();

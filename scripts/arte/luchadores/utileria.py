@@ -97,16 +97,6 @@ def valla(tipo):
     for i in range(12): x=-1.1+.2*i; e.caja(V(x,.25+r.uniform(-.012,.012),0),V(.092,.25,.02),marco(V(r.normal(0,.012),1,0),V(0,0,1)),'madera' if tipo=='madera' else ('azul','oro','rojo','verde')[i%4],e.grupo(),red=.008,fold=.006,fq=24)
     for y in(.13,.40): e.caja(V(0,y,.035),V(1.3,.032,.016),I3,'madera2',e.grupo(),red=.006,fold=.004,fq=26); [e.elip(V(-1.1+.2*i,y,.055),V(.012,.012,.01),I3,'hierro',e.grupo()) for i in range(12)]
   im,_=tinta.dibuja(e,int(2.4*PX*4),int(.62*PX*4),PX*4,0.,.25,detalle=1.2,semilla=3); cv2.imwrite(f'{SAL}/valla-{tipo}.png',(np.clip(X.reduce_(im,2),0,1)*255).astype(np.uint8))
-FEST=[K_(Z['victoria']),K_(h=.95,pecho=(0,8,4),cab=(0,10,0),mn=(.34,.58,.05),cn=(1.,.1,.1),dn=(0,1.,0),mf=(-.34,.56,.05),cf=(-1.,.1,.1),df=(0,1.,0),pn=(.15,.1,-.05),pf=(-.15,.1,.05)),K_(h=.95,pecho=(0,4,-4),cab=(20,6,6),mn=(.22,.16,.20),cn=(1.,-.5,0),dn=(0,1.,.2),mf=(-.36,.60,.0),cf=(-1.,.1,.1),df=(0,1.,0),pn=(.15,.1,-.05),pf=(-.15,.1,.05)),K_(h=.95,pecho=(0,-6,0),cab=(-24,0,0),mn=(.10,.22,.26),cn=(1.,-.4,0),dn=(-.3,1.,.2),mf=(-.10,.24,.28),cf=(-1.,-.4,0),df=(.3,1.,.2),pn=(.15,.1,-.05),pf=(-.15,.1,.05))]
-def gente():
-  """Aficionados de espaldas, de medio cuerpo."""
-  k=0
-  for i,n in enumerate(Vv.IDS):
-    if n=='pulpo': continue
-    for j in range(3):
-      P=K.pz(n,FEST[(i+j)%4]); P['vuelta']=np.float64(-136+[-26,10,34][j]); e,f=Vv.crea(n,P,'normal',manos=P['man']); H=int(276*1.6)//2*2; sc=230*1.6/1.22; cy=float(f.Ch[1])+.35; W=int(310*1.6)//2*2; im,_=tinta.dibuja(e,W*2,H*2,sc*2,float(f.Ch[0]),cy,detalle=1.2,suave=0.,semilla=j); cv2.imwrite(f'{SAL}/gente-{k:02d}.png',(np.clip(X.reduce_(im,2),0,1)*255).astype(np.uint8)); k+=1
-  return k
 if __name__=='__main__':
-  if 'gente' in sys.argv[1:] or len(sys.argv)<2: print('gente',gente())
   [valla(t) for t in('piedra','madera','color') if 'valla' in sys.argv[1:] or len(sys.argv)<2]
   m={n:utiles(n) for n in U if len(sys.argv)<2 or n in sys.argv[1:]}; _f=SAL+'/util.json'; m={**(json.load(open(_f)) if os.path.exists(_f) else {}),**m}; json.dump(m,open(SAL+'/util.json','w')); print(m)

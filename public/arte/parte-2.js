@@ -1,1 +1,1 @@
-window.__parte2='3.0.0';
+window.__parte2='3.1.0';

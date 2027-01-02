@@ -3,7 +3,9 @@
 [musica recuerdo]
 [pon oso 0]
 [camara lejos]
+[pagina g torres/oso-5a]
 > Soñó con un almacén de cinco pisos donde estaba todo lo que alguien había perdido. Paraguas. Dientes. Un domingo entero.
+[quita]
 oso(alegre): Qué bonito. ¿Puedo pasar?
 @El encargado(calma): Pase. Pero se sale con una sola cosa.
 [camara cara oso]
@@ -27,13 +29,17 @@ oso(calma): Yo también hacía eso.
 [camara cerca oso]
 > Salió con las manos vacías. El encargado le preguntó si no había encontrado nada.
 oso(alegre): Sí. Me encontré con hambre.
+[pagina g torres/oso-5b]
 > Despertó. Sacó la foto de cuatro, la vio y la volvió a guardar. Era la única cosa que nunca había sido de otro.
+[quita]
 === 9 | La nieve que hablaba | tope:tigre | ¿Qué le dirías a tu hija si no tuvieras miedo?
 [lugar palestra hielo nieve]
 [musica tristeza]
 [pon oso 0]
 [camara cerca oso]
+[pagina g torres/oso-9a]
 > En esta torre la nieve repetía lo que uno pensaba. Era muy incómodo.
+[quita]
 @La nieve: Ya creció. Ya no se va a acordar.
 oso(triste): Yo no dije eso.
 @La nieve: Lo pensaste fuerte.
@@ -50,13 +56,15 @@ tigre(serio): Alto. ¿Contraseña?
 oso(llora): Bruna, perdón. Me fui para que no aprendieras a ser como yo. Y aprendiste a que tu papá se va.
 [silencio]
 [camara cara tigre]
-tigre(calma): ...Esa no era. Pero pásale, grandote.
+tigre(calma): ...Esa no era. Pero pase, grandote.
 --- final
 [lugar palestra amanecer nieve]
 [musica recuerdo]
 [pon oso 0]
 [camara lejos]
+[pagina g torres/oso-9b]
 > Despertó y buscó un lápiz. Se le rompieron tres. Con el cuarto escribió lo de la contraseña, completito, antes de que se le quitara el valor.
+[quita]
 > No la mandó. Pero tampoco la rompió. En él, eso era avanzar nueve pisos.
 === 11 | El hombre más fuerte | tope:rana | ¿Para qué sirve ser fuerte?
 [lugar palestra tinta nieve]
@@ -67,7 +75,9 @@ tigre(calma): ...Esa no era. Pero pásale, grandote.
 @Alguien: Tú que puedes.
 @Alguien más: Tú que puedes.
 [camara cara oso]
+[pagina g torres/oso-11a]
 > Cargó con todo. Siempre decía que sí. Era más fácil que decir a dónde iba.
+[quita]
 oso(harto): Me tengo que ir a mi casa.
 @Alguien: ¿Con todo eso?
 --- cima
@@ -91,4 +101,6 @@ oso(amor): Para que se duerman encima y no se caigan.
 > Despertó ligero. Se asustó y se tocó los brazos, a ver si todavía los traía.
 oso(alegre): Aquí están.
 [sonido desbloquea]
+[pagina g torres/oso-11b]
 > Vacíos. Que es como tienen que estar para abrazar a alguien.
+[quita]

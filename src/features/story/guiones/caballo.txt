@@ -3,33 +3,35 @@
 [musica palestra]
 [pon caballo 0 "Tatti, 20 años"]
 [camara bajo caballo]
+[pagina ab caballo/tarjeta-precio caballo/cinco-peinan]
 > Tatti nació con precio. Lo tenía escrito en una tarjeta, junto a su nombre, y tenía más ceros que letras.
-[hace caballo taunt]
-[sonido ovacion]
 > Era una yegua de exposición: de la casa más cara, de la línea más fina. Le peinaban la crin cuatro personas. Una quinta supervisaba a las otras cuatro.
-caballo(orgullo): O sea, no es presumir. Es informar.
+caballo(orgullo): O sea, no es presumir. Es informar. Más arriba la trenza, gracias.
 [gag redoble]
 [lugar palestra atardecer]
 [musica recuerdo]
 [pon caballo -0.8 "Tatti"]
 [pon hermana=caballo 1 tono:13 "Naran"]
 [camara dos]
+[pagina ba caballo/saluda-izq caballo/vuelta-juntas]
 > Tenía una hermana. Mismos ojos, misma risa, mismo salto. Pero Naran saludaba con la izquierda, y en la casa eso se llamaba «defecto».
 hermana(alegre): ¿Me enseñas la vuelta de la final?
 caballo(orgullo): Obvio. Tú haces lo que yo diga, en el orden que yo diga, y te sale divino.
 hermana(rie): Qué mandona eres.
-caballo: Alguien tiene que mandar bien.
-[camara cara hermana]
-hermana(amor): Cuando seas famosa, ¿les vas a decir que soy tu hermana?
-[camara cara caballo]
-caballo(alegre): Ay, por favor. En el primer minuto.
+caballo: Ay, pues alguien tiene que mandar bien.
+> La vuelta de la final, por cierto, la había inventado Naran. Una tarde, jugando. Nadie lo anotó.
+[pagina g caballo/primer-minuto]
+hermana(amor): Oye. Cuando seas famosa, ¿les vas a decir que soy tu hermana?
+caballo(alegre): Ay, por favor. Literal en el primer minuto.
 [negro]
 [lugar palestra oro polvo]
 [musica palestra]
 [pon caballo -0.4 "Tatti"]
 [camara lejos]
+[pagina g caballo/gala]
 > La noche de la gala había cámaras, listones y gente con copas. Tatti brilló como nunca. Todo el mundo la estaba mirando.
-@Juez: ¡Qué ejemplar! ¿Y aquella del fondo, la que saluda al revés? ¿Viene con usted?
+[pagina g caballo/no-la-conozco]
+@Juez(alegre): ¡Qué ejemplar! Una maravilla. ¿Y aquella del fondo, la que saluda al revés? ¿Viene con usted?
 [silencio]
 [camara cara caballo]
 [signo caballo gota]
@@ -44,11 +46,12 @@ caballo(orgullo): ...No. No la conozco.
 [musica tristeza]
 [pon caballo -0.6 "Tatti"]
 [camara cerca caballo]
-> Cuando llegó a la casa, había una cama vacía y una nota escrita con letra de zurda.
-[objeto papel "«Estuviste divina. Me fui a caminar.»"]
+[pagina ab caballo/cama-vacia caballo/camino-bosque]
+> Cuando llegó a la casa, había una cama vacía y una nota escrita con letra de zurda. «Estuviste divina. Me fui a caminar.»
 > El camino terminaba en el bosque.
 [camara cara caballo]
 [silencio]
+[pagina g caballo/espejo]
 > Tatti se vio en el espejo un buen rato. Se acomodó la crin. Le dijo a todo el mundo que su hermana estaba de viaje.
 [quita]
 [titulo "Tatti"]
@@ -62,45 +65,47 @@ caballo(orgullo): ...No. No la conozco.
 [espera 1]
 [sonido ovacion]
 @Juez: Hermoso. Impecable. Nueve punto ocho.
-caballo(harto): ¿Punto ocho? Perdón, ¿y los otros dos décimos?
-@Juez: Es que se ve hermoso, muchacha. Pero vacío. Siguiente.
+caballo(harto): ¿Punto ocho? Perdón. ¿Y mis otros dos décimos? Los quiero.
+@Juez(calma): Es que se ve hermoso, muchacha. Pero vacío. Siguiente.
 [camara cara caballo]
 [silencio]
+[pagina g caballo/entierra]
 > Esa noche enterró la medalla en la hierba. No muy hondo. Por si cambiaba de opinión.
 [lugar estepa amanecer polvo]
 [musica estepa]
 [titulo "Diez años después"]
 [pon caballo -1.1]
 [entra tigre 1.4]
-tigre(serio): ¿Usted es la que manda aquí?
-caballo(orgullo): Por fin alguien con criterio. Sí. Límpiate las botas antes de pisar mi estepa.
-tigre: Busco algo rápido.
-caballo: Yo soy lo más rápido que hay. ¿Qué perdiste?
-tigre: Mi sombra.
-[camara cara caballo]
+tigre(serio): ¿Quién manda aquí?
+caballo(orgullo): Ay, por fin alguien con criterio. Yo. Límpiate las botas antes de pisar mi estepa.
+tigre: No se traen botas.
+caballo(harto): Pues los pies. Literal, lo que traigas. ¿Qué buscas?
+tigre: Algo rápido.
+caballo: O sea, yo. ¿Qué perdiste?
+tigre: La sombra.
 caballo(risa): Ay, no. ¿Es en serio?
-tigre(serio): Mira el suelo.
-[signo caballo alerta]
-[camara suelo]
+[pagina g caballo/sin-sombra]
+tigre(serio): Mire el suelo.
 > El sol le daba de frente. Detrás de Ryder no había nada.
 caballo(miedo): ...Qué horror. O sea, qué horror.
-[camara dos]
+[quita]
 caballo(serio): Corres conmigo. Si me alcanzas, te creo. Y no es una pregunta.
 --- tigre estepa contrarreloj
 [lugar estepa dia polvo]
 [pon caballo -0.8]
 [pon tigre 0.9 herido]
-tigre: Das órdenes todo el tiempo. ¿A quién perdiste?
+tigre: Manda mucho. ¿A quién perdió?
 caballo(enojo): ¿Perdón?
-tigre(calma): En la guerra, los que más mandan son los que una vez no llegaron.
+tigre(calma): En la guerra, el que más manda es el que una vez no llegó.
 [silencio]
-[camara cara caballo]
 caballo(orgullo): Yo estoy perfecta. Gracias.
-[camara dos]
-tigre: Mi sombra se fue hacia el mar. Todas van hacia el mar.
+[pagina g caballo/corren-mar]
+tigre: La sombra se fue al mar. Todas van al mar.
+caballo(duda): ¿Todas? ¿Hasta las... hasta las que saludan?
+tigre(serio): Todas.
 [objeto carta "Torneo del Equilibrio, en la casa de la marea. El que gane escribe cómo amanece el mundo."]
 caballo(duda): ¿Hay código de vestimenta?
-tigre(serio): No creo.
+tigre(serio): Negativo.
 caballo(harto): Pues mal.
 
 === El que se ríe del viento | Ladera de Bahía
@@ -109,34 +114,35 @@ caballo(harto): Pues mal.
 [musica roda]
 [pon mono 1.1]
 [entra caballo -1.5]
-mono(alegre): ¡Uy! ¡Qué postura! ¿Te planchan con todo y ropa?
-[signo caballo vena]
-caballo(harto): Necesito un barco. Hoy. Con aire acondicionado.
-mono(orgullo): El barco es de mi tío. No sabe que se lo voy a prestar a nadie.
-[gag redoble]
+[pagina g caballo/plancha]
+mono(alegre): ¡Opa! ¡Qué postura! ¿Te planchan con todo y ropa, moça?
+caballo(harto): Ay, no. Necesito un barco. Hoy. Con aire acondicionado.
+mono(orgullo): El barco es de mi tío. Él no sabe que se lo presto a nadie.
+[quita]
 caballo: Tu guardia es un desastre. Tus pies nunca están donde deben. Párate bien. Es una orden.
-mono(risa): ¿Y dónde deben estar?
-[camara cara caballo]
+mono(risa): ¿Y dónde deben estar, cara?
 caballo: ...En la línea. Obvio.
 mono(duda): ¿Y quién dibujó la línea?
-[gag grillos]
-[hace mono hk]
+[silencio]
+caballo(duda): ...
 mono(rie): ¡A ver, señorita de vitrina! ¡Persígueme sin despeinarte!
 --- mono roda
 [lugar roda atardecer petalos]
 [pon caballo -0.8]
 [pon mono 0.8 herido]
-mono: Te saliste de la línea. ¡Tres veces!
-caballo(harto): Ya lo sé.
+[pagina g caballo/la-linea]
+mono(risa): ¡Te saliste de la línea! ¡Tres veces!
+caballo(harto): Ya sé. No me lo digas.
 mono: ¿Y te dolió?
-caballo(pena): ...Me divertí. Qué oso. Que nadie se entere.
-mono(alegre): ¿Ves? Nadie te estaba calificando. Yo ni estaba viendo, me estaba comiendo un coco.
-[camara cara caballo]
-caballo(sorpresa): ¿Cómo que no me estabas viendo?
+caballo(pena): ...Me divertí. Ay, qué oso. Que nadie se entere.
+[pagina g caballo/coco]
+mono(alegre): ¿Ves? Nadie te estaba calificando. Yo ni te estaba viendo, irmã: me estaba comiendo un coco.
+caballo(enojo): ¿Cómo que no me estabas viendo?
 [gag trombon]
 [camara dos]
 caballo(serio): ¿A qué hora sale el barco?
 mono(picaro): Cuando aprendas a aplaudirle a otro.
+[pagina g caballo/aplaude-otro]
 > Tardó dos días. Marc dijo que era un récord, pero no dijo de qué.
 
 === La que no conocía | El bosque
@@ -147,19 +153,18 @@ mono(picaro): Cuando aprendas a aplaudirle a otro.
 [pon hermana=caballo 2.6 tono:13 atras "Naran"]
 > En casa todos creían que Naran estaba de viaje. Tatti era la única que sabía hasta dónde había llegado.
 caballo(grita): ¡Naran! ¡Ya estuvo! ¡Nos vamos a la casa y es una orden!
-hermana: Hola. Ven. Aquí todos me conocen.
-[camara cara caballo]
-[silencio]
-caballo(miedo): Levanta la mano, Naran. La que usas para saludar.
-[camara cara hermana]
-hermana: ¿Cuál quieres?
+[pagina g caballo/reflejo-naran]
+hermana(calma): Hola. Ven. Aquí todos me conocen.
+caballo(miedo): A ver. Levanta la mano, Naran. La que usas para saludar.
+hermana(calma): ¿Cuál quieres?
 > Naran nunca hubiera preguntado.
+[quita]
 [destello]
 [sale hermana]
 [entra cuervo 1.2]
 cuervo: No era ella.
 caballo(grita): ¡La dejaste ir!
-cuervo: Llevo diez años persiguiendo eso. Si lo alcanzas enojada, te usa.
+cuervo: Diez años detrás de eso. Si lo alcanzas enojada, cobra él.
 caballo(enojo): Quítate. A mí nadie me dice que no.
 cuervo: No.
 --- cuervo bosque luz:noche
@@ -167,15 +172,16 @@ cuervo: No.
 [pon caballo -0.8 herido]
 [pon cuervo 0.9 herido]
 [camara cara caballo]
+[pagina ba caballo/correr-correcto caballo/corrio-otro-lado]
 caballo(triste): La primera vez que vi salir esa cosa del bosque, corrí. Soy la más rápida del mundo y corrí para el otro lado.
 cuervo: Tenías miedo.
-caballo(llora): ¡Tenía piernas!
+caballo(llora): ¡Tenía piernas! ¡Literal es lo único que tengo!
 [silencio]
-[camara dos]
 caballo(pena): ...Si le cuentas a alguien que lloré, te demando.
-cuervo: Lo que se traga no lo mastica. A los míos los encontré enteros. Tarde, pero enteros.
-caballo(duda): ¿Dices que Naran...?
-cuervo: Digo que corras otra vez. Hacia el lado correcto.
+[quita]
+cuervo: Lo que se traga no lo mastica. A los míos los encontré enteros. Tarde. Enteros.
+caballo(duda): ¿O sea que Naran...?
+cuervo: Corre otra vez. Hacia el otro lado.
 
 === El muro de Olimpia | Palestra de Olimpia
 [motivo "Toda la vida le dijeron que su patada es bonita. Quiere saber, de una vez, si además sirve." "Adán encontró su medalla y no se la quiere devolver hasta que se la gane otra vez."]
@@ -183,37 +189,35 @@ cuervo: Digo que corras otra vez. Hacia el lado correcto.
 [musica palestra]
 [pon oso 1.2]
 [entra caballo -1.5]
-oso: Aquí te dieron una medalla.
+oso: Pásele, mija. Aquí le dieron a usted una medalla.
 caballo(orgullo): La enterré. No combinaba con nada.
-oso(alegre): Lo sé. La desenterré yo. La guardé con mis cosas.
+oso(alegre): Ya sé. La desenterré yo. La tengo con mis cosas.
 caballo(duda): ¿Qué cosas?
-oso(orgullo): Tres cucharas. Un cinturón. Una silla. La foto de mi familia. Y tu medalla.
-[gag grillos]
-[objeto medalla "Nueve punto ocho."]
-[camara cara caballo]
-caballo(harto): Tengo un cuarto lleno de esas. Quédatela.
-oso(serio): Yo cuido mis cosas porque son poquitas. ¿Tú sabes cuántas tienes?
+[pagina g caballo/mis-cosas]
+oso(orgullo): Tres cucharas. Un cinturón. Una silla. La foto de mi familia. Y su medalla, mire. Le quité la tierrita.
+caballo(harto): Ay, tengo un cuarto lleno de esas. Quédatela.
+oso(serio): Yo cuido mis cosas porque son poquitas. ¿Usted sabe cuántas tiene?
 [silencio]
 caballo(pena): ...No.
 [quita]
 [camara dos]
-oso: Dicen que tu patada es bonita. ¿Mueve cosas?
+oso: Dicen que su patada es muy bonita, mija. ¿Y mueve cosas?
 caballo(orgullo): ¿Qué cosas?
 oso(alegre): A mí.
 --- oso palestra gigante
 [lugar palestra noche polvo]
 [pon caballo -0.8]
 [pon oso 1.2 herido]
-oso: Me moviste. Cuatro pasos.
-caballo: Cinco. Yo los conté.
-oso: Entonces no era coreografía.
+[pagina g caballo/cinco-pasos]
+oso(sorpresa): Me movió, mija. Cuatro pasos.
+caballo: Cinco. Los conté.
+oso(alegre): Cinco. Pues entonces no era coreografía.
 [camara cara caballo]
 [silencio]
 > Diez años esperando que un juez se lo dijera. Se lo dijo un oso con olor a miel.
+[pagina g caballo/ella-mejor]
 caballo(amor): Gracias. O sea... gracias.
-[camara dos]
-oso: ¿Quién más de tu familia patea así?
-[camara cara caballo]
+oso: ¿Y quién más en su casa patea así?
 caballo(triste): Mi hermana. Ella lo hace mejor.
 > Era la primera vez que lo decía en voz alta. Se oyó raro. Se oyó bien.
 
@@ -224,16 +228,16 @@ caballo(triste): Mi hermana. Ella lo hace mejor.
 [pon ajolote 1.1]
 [pon perro 2.2]
 [entra caballo -1.5]
+[pagina g caballo/hermanos-desastre]
 ajolote(grita): ¡RESPETABLE PÚBLICO! ¡Esta noche, la Reina de la Estepa contra... LOS HERMANOS DESASTRE!
-perro(harto): Me dijeron que había de comer.
-[gag grillos]
+perro(harto): A mí me dijeron que había de comer.
 caballo(harto): Ay, no. ¿Quién decoró aquí?
-ajolote(orgullo): La empresa. La empresa soy yo. Y a la empresa le falló un luchador.
-perro: Es un ratito, flaca. Aposté que te dura tres minutos.
+ajolote(orgullo): La empresa, reina. La empresa soy yo. Y a la empresa se le enfermó un luchador.
+[quita]
+perro(alegre): Es un ratito, güera. Aposté que no duran ni tres minutos.
 caballo(enojo): ¿Quién? ¿Yo?
-perro(pena): No. Yo.
-[gag redoble]
-ajolote(harto): Cállate, Hermano Desastre.
+perro(pena): No, pues... nosotros.
+ajolote(harto): ¡Cállese, Hermano Desastre!
 [camara cara caballo]
 [hace caballo taunt]
 caballo(orgullo): Las luces, más arriba. La música, más fuerte. Y ustedes dos, en fila. Que se vean parejos.
@@ -243,15 +247,17 @@ caballo(orgullo): Las luces, más arriba. La música, más fuerte. Y ustedes dos
 [pon ajolote 0.8 herido]
 [pon perro 1.9 herido]
 [sonido ovacion]
-ajolote: ¿Oyes eso, reina? No están calificando. Están gritando.
-caballo(sorpresa): Pero si estoy toda despeinada.
+ajolote: ¿Oye eso, reina? No están calificando. Están gritando.
+caballo(sorpresa): Pero si literal estoy toda despeinada.
 perro(alegre): Por eso gritan.
 [silencio]
 [camara cara ajolote]
-ajolote(serio): Ahora sí, en serio. Al sur del canal vi pasar una burbuja negra con una muchacha dormida adentro. Tenía tu misma cara. Iba hacia el mar.
+[pagina g caballo/burbuja]
+ajolote(serio): Oiga. Sin micrófono. Al sur del canal vi pasar una burbuja negra con una muchacha dormida adentro. Tenía su misma cara. Iba para el mar.
 [camara cara caballo]
 caballo(grita): ¿Hace cuánto?
-ajolote: Si te vas corriendo... tú sí llegas.
+ajolote(calma): Si se va corriendo... usted sí llega.
+[pagina g caballo/deja-capa]
 > Dejó la capa, los listones y tres mil pesos de tratamiento para la crin. No volteó a ver quién la estaba mirando.
 
 === La montaña no corre | Patio del Tai Chi
@@ -261,25 +267,23 @@ ajolote: Si te vas corriendo... tú sí llegas.
 [pon panda 1]
 [entra caballo -1.6]
 caballo(grita): ¡Hágase a un lado! ¡Traigo prisa! ¡Es una orden!
-panda(calma): Buenas tardes. Yo fui el juez, ¿sabes? El del nueve punto ocho.
-[camara cara caballo]
-[silencio]
+panda(calma): Buenas tardes, señorita. Disculpe que no me quite. Yo fui el juez aquella tarde. El del nueve punto ocho.
 caballo(enojo): Usted.
-panda: Escribí «hermoso y vacío». Lo escribí porque te vi buscar a alguien entre el público antes de saltar. Y luego hiciste como que no buscabas a nadie.
-[camara cara caballo]
+[pagina g caballo/buscabas]
+panda: Escribí «hermoso y vacío». Lo escribí porque la vi buscar a alguien entre el público antes de saltar. Y luego hizo como que no buscaba a nadie.
 caballo(triste): ...Se había ido esa semana.
-panda(pena): Debí preguntarte. En vez de eso, te puse un número.
-[musica templo]
-[camara dos]
-caballo(serio): Muévase, maestro. Por favor.
-panda: Esa palabra no te la conocía. Ven. Necesito saber si sabes detenerte.
+panda(pena): Debí preguntarle. En vez de eso, le puse un número.
+[quita]
+caballo(serio): Muévase, maestro. ...Por favor.
+panda: Esa palabra no se la conocía. Venga. Necesito saber si sabe usted detenerse.
 --- panda templo resiste
 [lugar templo noche petalos]
 [pon caballo -0.8 herido]
 [pon panda 0.9]
-panda: Aguantaste. No corriste.
+[pagina g caballo/aguanta-montana]
+panda: Aguantó usted. No corrió.
 caballo: Casi.
-panda: Casi es la palabra más bonita que conozco. Ve por tu hermana.
+panda(alegre): «Casi» es la palabra más bonita que conozco. Vaya por su hermana, señorita.
 
 === Hacia el otro lado | El muelle
 [motivo "Detrás de esa sombra está Naran. Esta vez no se va a ir corriendo." "Es la Tatti que dijo «no la conozco». Sabe que si la empuja tantito, lo va a volver a decir."]
@@ -287,7 +291,8 @@ panda: Casi es la palabra más bonita que conozco. Ve por tu hermana.
 [musica acabalo]
 [pon caballo -1.3]
 [pon eco=caballo 1.4 sombra "La de la vitrina"]
-eco(orgullo): Mírate. Despeinada. Llena de lodo. ¿Quién te va a querer así?
+[pagina g caballo/de-la-vitrina]
+eco(orgullo): Ay, mírate. O sea, mírate. Despeinada. Llena de lodo. ¿Quién te va a querer así?
 caballo(serio): ¿Dónde está Naran?
 eco: ¿Quién? No la conozco.
 [silencio]
@@ -297,6 +302,7 @@ caballo(triste): ...Así me oí.
 eco: Así te aplaudieron.
 [aura caballo]
 [camara dos]
+[pagina g caballo/es-mi-hermana]
 caballo(grita): ¡Es mi hermana! ¡Es zurda! ¡Y es mejor que yo!
 --- caballo~ muelle viento luz:tinta
 [lugar muelle amanecer]
@@ -313,6 +319,7 @@ caballo(pena): No. Nadie. Nada más yo.
 [silencio]
 [camara dos]
 hermana(calma): Ah. Bueno.
+[pagina g caballo/dos-pasos-atras]
 > No lo dijo enojada. Eso fue lo peor. Levantó la izquierda, se despidió del mar, y caminó dos pasos atrás de ella, como siempre.
 
 === Sin parpadear | La casa de la marea
@@ -321,15 +328,13 @@ hermana(calma): Ah. Bueno.
 [musica alianza]
 [pon caballo -0.7]
 [pon rana 1]
-rana(serio): Dicen que eres la más rápida.
-caballo(orgullo): Dicen, no. Soy.
-[camara cara rana]
-rana: Yo soy el más lento. Llego cuando ya barrieron. ¿Sabes qué se ve desde atrás?
-[camara cara caballo]
-caballo(duda): ¿Qué?
-rana(serio): Quién volteó.
-[silencio]
-> Nunca había volteado. Esa mañana ensayó tres veces cuando nadie la veía.
+[pagina ab caballo/quien-volteo caballo/ensaya-voltear]
+rana: Dicen que la más rápida.
+caballo(orgullo): Dicen, no. Soy. Obvio.
+rana: Yo, el más lento. Llego cuando ya barrieron.
+caballo(harto): Ay, qué horror. ¿Y qué haces atrás?
+rana(serio): Como. Y veo quién volteó.
+> Nunca había volteado. Esa mañana ensayó tres veces, cuando nadie la veía.
 [camara dos]
 [titulo "Alianza: la primera y el último"]
 [negro]
@@ -338,15 +343,15 @@ rana(serio): Quién volteó.
 [musica tatami]
 [pon pulpo 1.4]
 [entra caballo -1.4]
-pulpo(picaro): He visto tu arte en mil exhibiciones. Aplaudí. Luego me dormí.
-[signo caballo vena]
-caballo(orgullo): Entonces no parpadee. Y siéntese derecho.
-pulpo(duda): Interesante. Mandas a todos para que nadie note que tienes miedo de que dejen de verte. ¿Desde cuándo?
+[pagina d caballo/andre-duerme caballo/miedo-dejen]
+pulpo(picaro): He visto su arte en mil exhibiciones. Aplaudí. Luego me dormí.
+caballo(orgullo): Pues hoy no parpadee. Y siéntese derecho.
+pulpo: Da usted la orden y luego revisa quién la está mirando. En ese orden. ¿Desde cuándo tiene miedo de que dejen de verla?
 [camara cara caballo]
 [silencio]
 caballo(enojo): Su tinta se llevó a mi hermana.
-[camara cara pulpo]
-pulpo(pena): ...Mi tinta se está llevando a todos. Creí que si reunía a los mejores, alguno podría cerrarla. O romperme.
+[quita]
+pulpo(pena): ...Se está llevando a todos. Creí que si reunía a los mejores, alguno podría cerrarla. O romperme.
 caballo(serio): Le ofrezco lo segundo.
 [camara dos]
 pulpo: La velocidad sin peso es solo viento.
@@ -359,10 +364,10 @@ caballo(grita): ¡Pregúntele a las montañas qué les hizo el viento!
 pulpo: No la vi.
 caballo(orgullo): Se la perdió.
 [objeto hoja "La última hoja estaba en blanco. Olía a encierro."]
-pulpo: Te toca escribir cómo amanece.
+pulpo: Le toca a usted escribir cómo amanece.
 [quita]
 [camara cara caballo]
-caballo(serio): Los jueces me quitaron dos décimos y a mi hermana la llamaron «defecto». Ya sé qué sobra.
+caballo(serio): Los jueces me quitaron dos décimos y a mi hermana la llamaron «defecto». O sea, ya sé qué sobra.
 [escribe caballo "Que ya no haya jueces. Que mande yo"]
 
 === FIN I | La generala
@@ -373,9 +378,11 @@ caballo(serio): Los jueces me quitaron dos décimos y a mi hermana la llamaron �
 [pon perro 1.1]
 [pon oso -2.4]
 [camara bajo caballo]
+[pagina g caballo/generala]
 > Amaneció rojo, que es un color que le queda muy bien. Ya no había jueces. Había una sola opinión, y era la suya.
 caballo(grita): ¡Más derechos! ¡Más parejos! ¡Y el que no brille, que se vaya para atrás!
 [camara lejos]
+[pagina g caballo/estatuas]
 > Ganó en la mañana, al mediodía y en la noche. Mandó hacer estatuas. Mandó hacer espejos. Prohibió que alguien le diera la espalda.
 [lugar estepa guerra brasas]
 [musica tristeza]
@@ -384,6 +391,7 @@ caballo(grita): ¡Más derechos! ¡Más parejos! ¡Y el que no brille, que se va
 [camara dos]
 hermana(serio): Generala. Cayó el flanco izquierdo.
 [camara cara caballo]
+[pagina g caballo/soldado-izq]
 > La soldado saludó. Con la izquierda.
 caballo(duda): ...¿Nos conocemos?
 [silencio]
@@ -391,6 +399,7 @@ caballo(duda): ...¿Nos conocemos?
 hermana(calma): No, mi generala. No me conoce.
 [sale hermana]
 [camara lejos]
+[pagina g caballo/apaga-antorchas]
 > En ese mundo todos la miran. Es obligatorio. Hay noches en que manda apagar las antorchas, para ver si así se acuerda de a quién estaba buscando entre el público.
 [titulo "Final I: El deseo"]
 
@@ -403,10 +412,12 @@ hermana(calma): No, mi generala. No me conoce.
 [pon cuervo 2.4]
 [pon oso -2.4]
 [camara lejos]
+[pagina g caballo/generala]
 > Amaneció rojo. Nadie aplaudía. Todos tenían las manos ocupadas.
 [ataca caballo perro hk cae]
 [camara bajo caballo]
 caballo(grita): ¡ESTO! ¡ESTO SÍ ES UN COMBATE!
+[quita]
 > Ganó en la mañana, al mediodía y en la noche. Fue generala, fue leyenda, fue la mejor de todas. Y al otro día había que ganar otra vez.
 [lugar estepa guerra brasas]
 [musica tension]
@@ -423,11 +434,12 @@ hermana: Usted, mi generala. Usted quitó a todos los demás.
 > Pam Pam se lo había preguntado en su patio: si sabía detenerse.
 [camara bajo caballo]
 [silencio]
+[pagina g caballo/alto]
 caballo(grita): ¡ALTO!
 > Había dado diez mil órdenes en su vida. Fue la primera que le costó trabajo.
 [camara dos]
 hermana(duda): ¿Y ahora qué hacemos?
-caballo(amor): Ahora me saludas. Con la izquierda.
+caballo(amor): Ahora me saludas. Con la izquierda. Es una orden. ...Es un favor.
 [destello]
 [lugar tatami amanecer]
 [musica tatami]
@@ -444,15 +456,18 @@ caballo(harto): Esto necesita aire. Huele a señor.
 [musica victoria]
 [pon caballo -0.5]
 [entra hermana=caballo 1.2 tono:13 "Naran"]
+[pagina g caballo/estandarte]
 > Ató el Pergamino a su estandarte. El viento lo lee cada día y se lleva un poco de tinta. La estepa está más verde.
 hermana: Vinieron de la academia. Que si puedes escribirles la primera página del manual.
 caballo(orgullo): Obvio que puedo. ¿Qué decía?
+[pagina g caballo/manual]
 hermana: «Exhibición».
 [camara cara caballo]
 caballo: Táchalo.
 hermana: ¿Y qué ponemos?
 [hace caballo end1]
 caballo(serio): «Corre hacia lo que te da miedo».
+[quita]
 hermana(picaro): Suena a coreografía.
 [signo caballo vena]
 [gag redoble]
@@ -471,6 +486,7 @@ caballo: Alguien que sí estaba mirando.
 hermana(duda): Oye... ¿por qué tu sombra sigue corriendo si tú ya te paraste?
 [silencio]
 [camara cara caballo]
+[pagina g caballo/sombra-corre]
 > Iba derechita, en línea recta, rumbo al mar. Ni siquiera volteó.
 caballo(miedo): Porque se la llevan.
 [titulo "La marea recuerda"]
@@ -481,32 +497,36 @@ caballo(miedo): Porque se la llevan.
 [pon caballo -0.8 herido]
 [pon pulpo 1 herido]
 [camara dos]
+[pagina g caballo/mancha-mano]
 > Tachó la frase antes de que se secara. Le quedó una mancha en la mano. No se la limpió.
-pulpo(sorpresa): ¿No quieres un mundo donde todos te miren?
-[camara cara caballo]
+pulpo(sorpresa): ¿No quiere un mundo donde todos la miren?
 caballo(triste): Ya tuve uno. Estaba llenísimo. Y la única que me estaba viendo a mí, a mí de verdad, me estaba saludando desde el fondo.
+pulpo(calma): Entonces ya sabe qué se le debe.
 [silencio]
-pulpo(calma): Entonces ya sabes qué se te debe.
 caballo: No. Ya sé qué debo.
 [negro]
 [lugar palestra oro polvo]
 [musica palestra]
 [pon caballo 0]
 [camara lejos]
+[pagina g caballo/llega-lodo]
 > Volvió a la gala. La misma: las cámaras, los listones, la gente con copas. Llegó despeinada y con lodo hasta las rodillas. Se hizo un silencio carísimo.
 @Juez(sorpresa): ¡Tatti! ¡Querida! ¿Qué le pasó a tu crin?
 caballo(serio): Cállese y siéntese. Es una orden.
 [gag disco]
 [camara bajo caballo]
+[quita]
 caballo(serio): Hace diez años usted me hizo una pregunta y yo le contesté una mentira. Me aplaudieron mucho.
 [silencio]
 [camara cara caballo]
+[pagina g caballo/se-llama-naran]
 caballo(llora): La del fondo es mi hermana. Se llama Naran. Saluda con la izquierda. Me enseñó a reírme, y la vuelta de la final, la que a ustedes les encanta, es de ella.
 [silencio]
 [camara lejos]
 > Nadie aplaudió. Nadie supo si tenía que hacerlo. Hacía mucho que Tatti no oía un silencio tan bonito.
 [entra hermana=caballo 1.6 tono:13 "Naran"]
 [camara cara hermana]
+[pagina g caballo/abrazo-hermanas]
 hermana(llora): Dijiste que en el primer minuto.
 [camara cara caballo]
 caballo(llora): Se me hizo tardísimo. Perdóname.
@@ -519,6 +539,7 @@ caballo(rie): ¿Verdad que sí?
 [pon caballo -2.2]
 [pon hermana=caballo 0.4 tono:13 "Naran"]
 [camara lejos]
+[pagina g caballo/feria-todos]
 > Ahora hay una exposición cada verano, en plena estepa. Entran los zurdos, los chaparros, los que cojean y los que nadie compró. La organiza Tatti, a gritos.
 caballo(grita): ¡Esa luz, más arriba! ¡Más! ¡Que se vea ELLA, no yo!
 [camara cara hermana]

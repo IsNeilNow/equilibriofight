@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { LinePace, paceOf, REST_MS } from '../escena/ritmo';
+import { LinePace, paceOf, restMs } from '../escena/ritmo';
 
 /** Corre una línea en automático y dice en qué milisegundo avanza. */
 function run(letters: number, seconds: number, voice = seconds): number {
@@ -12,11 +12,11 @@ function run(letters: number, seconds: number, voice = seconds): number {
 describe('ritmo de los diálogos', () => {
   it('en automático nunca corta la voz, ni con frases cortas dichas despacio', () => {
     for (const [letters, seconds] of [[10, 4], [60, 6], [84, 6], [200, 12]] as const) {
-      expect(run(letters, seconds)).toBeGreaterThanOrEqual(seconds * 1000 + REST_MS - 100);
-      expect(run(letters, seconds)).toBeLessThan(seconds * 1000 + REST_MS + 200);
+      expect(run(letters, seconds)).toBeGreaterThanOrEqual(seconds * 1000 + restMs(letters) - 100);
+      expect(run(letters, seconds)).toBeLessThan(seconds * 1000 + restMs(letters) + 200);
     }
   });
-  it('espera también a una voz que llegó tarde', () => { expect(run(20, 0, 3.5)).toBeGreaterThanOrEqual(3500 + REST_MS - 100); });
+  it('espera también a una voz que llegó tarde', () => { expect(run(20, 0, 3.5)).toBeGreaterThanOrEqual(3500 + restMs(20) - 100); });
   it('si el audio se atora, sigue', () => { const pace = new LinePace(20, 2); let t = 0; while (!pace.tick(50, 1, true, true)) t += 50; expect(t).toBeLessThan(8000); });
   it('un clic casi al final deja acabar la palabra; el segundo la corta', () => {
     const pace = new LinePace(20, 3);

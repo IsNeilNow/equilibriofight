@@ -71,9 +71,16 @@ export type Step =
   | { readonly do: 'mundo'; readonly id: CharacterId; readonly text: string }
   /** Lámina a pantalla completa mientras siguen hablando: se queda hasta `quita`, el telón u otro lugar. */
   | { readonly do: 'lamina'; readonly id: CharacterId; readonly moment: Moment }
+  /** Página de historieta: cada cosa que se dice descubre la viñeta que sigue. Se queda hasta `quita`, el telón, otro lugar u otra página. */
+  | { readonly do: 'pagina'; readonly layout: LayoutId; readonly panels: readonly string[] }
   | { readonly do: 'narra'; readonly text: string }
   /** `slot` null = voz fuera de cuadro. */
   | { readonly do: 'dice'; readonly slot: Slot | null; readonly name: string; readonly tone: Tone; readonly text: string };
+
+/** Acomodos de página, y de qué forma es cada hueco: G pantalla completa, D casi cuadrada, A ancha, B alta, R tira. */
+export const LAYOUTS = { g: ['G'], d: ['D', 'D'], ab: ['A', 'B'], ba: ['B', 'A'], t: ['B', 'B', 'B'], i: ['D', 'R', 'R'], e: ['R', 'R', 'D'], c: ['R', 'R', 'R', 'R'] } as const;
+export type LayoutId = keyof typeof LAYOUTS;
+export type PanelShape = (typeof LAYOUTS)[LayoutId][number];
 
 export const PLANOS = ['mirada', 'grito', 'dolor'] as const;
 export interface VinetaPanel { readonly id: CharacterId; readonly shot: (typeof PLANOS)[number] }
@@ -133,3 +140,7 @@ export interface TowerTale {
   readonly summit: readonly Step[];
   readonly end: readonly Step[];
 }
+
+const STAGED: ReadonlySet<Step['do']> = new Set(['ataca', 'cae', 'va', 'corre', 'salta', 'hace', 'zukon', 'objeto', 'vineta']);
+/** Pasos que ocurren en el escenario: si hay una página de historieta abierta, la cierran. */
+export const showsOnStage = (step: Step): boolean => STAGED.has(step.do) || (step.do === 'actor' && step.cast.walks);

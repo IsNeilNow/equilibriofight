@@ -3,7 +3,9 @@
 [musica recuerdo]
 [pon gato 0]
 [camara lejos]
+[pagina g torres/gato-5a]
 > Lucy se quedó dormida leyendo. Soñó con una biblioteca de cinco pisos donde nevaba adentro y los libros respondían.
+[quita]
 [camara cara gato]
 @Un libro(harto): Llevas tres meses en la página cuarenta. ¿Qué pasa en la cuarenta y uno?
 gato(pena): No sé. Me da miedo que se muera alguien.
@@ -24,7 +26,9 @@ gato(miedo): No. Démelo.
 [pon gato 0]
 [camara cerca gato]
 > Despertó con el libro en la cara. Le dio vuelta a la página cuarenta.
+[pagina g torres/gato-5b]
 > Sí se moría alguien. Lloró a gusto, con té. Luego se lo volvió a empezar, y la persona estaba viva otra vez, en la página uno, sin saber nada.
+[quita]
 gato(alegre): ...Con razón me gustan.
 === 9 | El dojang de los que se fueron | tope:perro | ¿Y si un día no viene nadie?
 [lugar dojang niebla ninguno]
@@ -35,7 +39,9 @@ gato(alegre): ...Con razón me gustan.
 [camara cara gato]
 gato(duda): ¿Buenos días?
 > Le contestó el eco. Se oía igualito a ella, pero sin ganas.
+[pagina g torres/gato-9a]
 > Había una escalera que ayer no estaba. En cada escalón, un zapato que no hacía par con el anterior.
+[quita]
 gato(serio): Entonces voy por ellos.
 --- cima
 [lugar gimnasio noche nieve]
@@ -54,7 +60,9 @@ gato(pena): ...Ya estoy aquí. ¿Peleamos?
 [pon gato 0]
 [camara lejos]
 > Despertó antes que el sol. Era lunes. Se asomó.
+[pagina g torres/gato-9b]
 > Había once pares de zapatos en la entrada, todos chuecos, uno metido adentro de otro.
+[quita]
 gato(amor): Los van a perder.
 > No los acomodó. Se quedó viéndolos un ratito.
 === 11 | Cuatrocientos escalones | tope:caballo | ¿A quién cuidas cuando te cuidas?
@@ -62,7 +70,9 @@ gato(amor): Los van a perder.
 [musica tension]
 [pon gato 0]
 [camara lejos]
+[pagina g torres/gato-11a]
 > Esta torre no tenía puerta. Tenía escalones: cuatrocientos trece. En cada uno había una Lucy, sentada, sobándose una caída.
+[quita]
 [camara cerca gato]
 @Una Lucy de la escalera(triste): ¿Te vas a quedar conmigo?
 gato: No puedo. Voy a proteger la academia.
@@ -86,7 +96,9 @@ gato(calma): No. Pero tampoco se ha caído porque lo esté viendo yo.
 [pon gato 0]
 [camara cerca gato]
 > Bajó los cuatrocientos trece escalones. En cada uno se sentó un momento, junto a la que estaba.
+[pagina g torres/gato-11b]
 > Despertó tarde. Por primera vez en su vida, tarde. El techo seguía ahí.
+[quita]
 gato(sorpresa): ...Cinco minutos más.
 [sonido desbloquea]
 > La torre se deshizo en nieve. Cada copo se tardó lo suyo en caer, y ninguno pidió perdón.

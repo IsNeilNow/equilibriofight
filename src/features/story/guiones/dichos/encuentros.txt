@@ -7,7 +7,7 @@ gato: ¿Hoy también vengo en la libreta?
 cuervo: Me debes un par de lentes.
 gato: Se te cayeron a ti.
 == gato panda
-panda: Llegas a tiempo. El té está a punto de enfriarse.
+panda: Llega a tiempo. El té está a punto de enfriarse.
 gato: ¿Y si primero peleamos?
 panda: Entonces sí se enfría.
 
@@ -42,7 +42,7 @@ gato: Para cuando termine contigo.
 gato: Tu sombra. ¿Es la tuya?
 mono: Ya la revisé, chula. Paga renta.
 == gato tigre
-tigre: No te oí llegar.
+tigre: No se oyó cuando llegó.
 gato: Yo tampoco a ti. Vamos empatados.
 
 gato: ¿Terminaste el libro que te presté?
@@ -62,18 +62,18 @@ rana: Eso no se hace.
 gato: ¿Empujas para abrir o para castigarte?
 rana: Hoy, para desayunar a tiempo.
 == gato pulpo
-pulpo: Interesante. Limpias los lentes cuando tienes miedo.
+pulpo: Interesante. Limpia usted los lentes cuando tiene miedo.
 gato: Y usted pregunta cuando lo tiene.
 
 gato: ¿A qué distancia está, Maestro?
-pulpo: Dímelo tú.
+pulpo: Dígamelo usted.
 gato: A un paso.
 == cuervo panda
-panda: Traes la mano cerrada, muchacho.
+panda: Trae la mano cerrada, joven.
 cuervo: Así la necesito.
 
 cuervo: Usted nunca me ha hecho nada.
-panda: ¿Y eso te incomoda?
+panda: ¿Y eso le incomoda?
 cuervo: No sé dónde apuntarlo.
 == cuervo caballo
 caballo: ¿Siempre te vistes de funeral?
@@ -103,7 +103,7 @@ mono: ¡Ahí está! ¡Yo la vi!
 cuervo: Falta un reloj en mi casa.
 mono: Qué raro. Son las ocho y cuarto.
 == cuervo tigre
-tigre: ¿Sigo en tu lista?
+tigre: ¿Sigo en su lista?
 cuervo: Hasta arriba. Siéntate.
 
 cuervo: ¿Ya duermes acostado?
@@ -125,20 +125,20 @@ rana: Mídelo tú. Yo soy el camino.
 pulpo: Kla. Sorn. Nok. Pichai. Mali.
 cuervo: Bien. Ahora defiéndase.
 
-pulpo: ¿Qué harías si un día se te acaba la lista?
+pulpo: ¿Qué haría si un día se le acaba la lista?
 cuervo: Hoy no es ese día, viejo.
 == panda caballo
 caballo: ¿Y hoy qué calificación me pone?
 panda: Hoy no traje lápiz.
 
-panda: Más despacio, muchacha.
+panda: Más despacio, señorita.
 caballo: Maestro, eso NO está en mi vocabulario.
 == panda perro
 perro: ¡Buenas! ¿Está abierto?
-panda: Para ti, siempre.
+panda: Para usted, siempre.
 perro: Entonces pégueme sin pena.
 
-panda: ¿Ya encontraste tu filosofía?
+panda: ¿Ya encontró su filosofía?
 perro: Sí. La dejé en el otro pantalón.
 == panda oso
 oso: Primo.
@@ -150,12 +150,12 @@ panda: Qué detalle. ¿Qué le pasó a la otra?
 oso: Se llamaba Ming.
 == panda mono
 mono: ¡Abuelo Pam Pam! ¿Hoy sí llega al tercero?
-panda: Pórtate bien y no lo averiguas.
+panda: Con permiso. Pórtese bien y no lo averigua.
 
-panda: ¿Entrenaste esta semana?
+panda: ¿Entrenó esta semana?
 mono: Pensé en hacerlo. Fue agotador.
 == panda tigre
-panda: ¿Dormiste, muchacho?
+panda: ¿Durmió, joven?
 tigre: Tres horas, maestro. Seguidas.
 panda: Eso merece un té.
 
@@ -180,7 +180,7 @@ panda: Treinta años de cartas, viejo.
 pulpo: Las contesté todas.
 panda: Pero no las mandó.
 
-pulpo: Le falta azúcar a tu guardia.
+pulpo: Le falta azúcar a su guardia.
 panda: Y a usted le sobra a su té.
 == caballo perro
 perro: Le aposté a un caballo como tú.
@@ -207,7 +207,7 @@ caballo: Límpiate las botas, sargento.
 tigre: Vienen limpias, comandante.
 caballo: ...Comandante. Me gusta.
 
-tigre: Miraste atrás antes de entrar.
+tigre: Miró atrás antes de entrar.
 caballo: Obvio. Alguien me dijo que lo hiciera.
 == caballo ajolote
 caballo: Tanta lentejuela, por favor.
@@ -222,7 +222,7 @@ rana: Para eso salgo. Para taparla o para darla.
 rana: ¿Hoy sí volteaste?
 caballo: Dos veces. No te emociones.
 == caballo pulpo
-pulpo: ¿Para quién te arreglaste hoy?
+pulpo: ¿Para quién se arregló hoy?
 caballo: Para mí. ...¿Está bien esa respuesta?
 pulpo: Excelente.
 
@@ -261,11 +261,11 @@ rana: Para nada. Para empujarlo.
 perro: Yo invito la cena si pierdo.
 rana: Voy a necesitar que traigas a tu familia.
 == perro pulpo
-pulpo: ¿Por qué apuestas lo que no tienes?
+pulpo: ¿Por qué apuesta lo que no tiene?
 perro: Porque lo que tengo ya lo aposté.
 
 perro: No me pregunte cosas, Maestro.
-pulpo: ¿Por qué te molesta que te pregunten?
+pulpo: ¿Por qué le molesta que le pregunten?
 perro: ¿Ve? ¡Ya empezó!
 == oso mono
 oso: Cuida tus manos. Yo cuido mis cosas.
@@ -275,11 +275,11 @@ mono: ¡Agárrame si puedes!
 oso: La vez pasada pude.
 mono: Por eso lo digo de más lejos.
 == oso tigre
-tigre: ¿Ya mandaste la carta?
+tigre: ¿Ya mandó la carta?
 oso: Ya compré el lápiz.
 
 oso: ¿Extrañas tu casa?
-tigre: Ya regresé. Te toca a ti.
+tigre: Ya regresé. Le toca a usted.
 == oso ajolote
 oso: Señora máscara. Estoy en la fila nueve.
 ajolote: ¡Compadre, hoy estás arriba del ring!
@@ -294,13 +294,13 @@ oso: Eres lo único que no se rompe.
 oso: Traje mi plato.
 rana: Me caes muy bien.
 == oso pulpo
-pulpo: ¿A qué lugar estás tratando de no llegar?
+pulpo: ¿A qué lugar está tratando de no llegar?
 oso: Hoy, al suelo.
 
 oso: Ocho brazos y ninguno abrazando.
 pulpo: Estoy en terapia, Adán. Despacio.
 == mono tigre
-tigre: Estás haciendo ruido otra vez.
+tigre: Hace ruido otra vez.
 mono: ¡Es mi personalidad, sargento!
 
 mono: ¿Tú nunca te diviertes?
@@ -319,7 +319,7 @@ rana: Es músculo.
 rana: Tienes todo el talento y ninguna gana.
 mono: Y aun así llegué a la final, qué injusto.
 == mono pulpo
-pulpo: ¿Qué tapas con tanta música?
+pulpo: ¿Qué tapa usted con tanta música?
 mono: El silencio, Mestre. ¿Qué, no lo oye?
 
 mono: Un, dos...
@@ -330,19 +330,19 @@ ajolote: ¡Mi sargento Susurros! ¡Un grito para la afición!
 tigre: Buenas noches.
 ajolote: ¡Bravo! ¡Mejoró muchísimo!
 
-tigre: ¿Te duele hoy?
+tigre: ¿Le duele hoy?
 ajolote: Un montón. Gracias por preguntar.
 == tigre rana
 rana: Tu río ya llegó, soldado.
-tigre: Confirmado. Con todo y tu pez.
+tigre: Confirmado. Con todo y su pez.
 
 tigre: No vine a pelear.
 rana: Yo tampoco. ¿Quién empieza?
 == tigre pulpo
-pulpo: Contaste las salidas al entrar.
+pulpo: Contó usted las salidas al entrar.
 tigre: Tres. Y usted está parado enfrente de una.
 
-pulpo: ¿Qué oyes cuando nadie habla?
+pulpo: ¿Qué oye cuando nadie habla?
 tigre: Once nombres. Ya no me molestan.
 == ajolote rana
 rana: No soy un jitomate.
@@ -351,17 +351,17 @@ ajolote: ¡Y yo no soy un pez! ¡A luchar, hermano!
 ajolote: ¡Tú cargas la puerta y yo nado!
 rana: Hoy la puerta eres tú.
 == ajolote pulpo
-pulpo: Haces reír para que no te pregunten.
+pulpo: Hace reír para que no le pregunten.
 ajolote: ¡Ay, jefe! ¿Ya trajo su máscara de ocho agujeros?
 
 ajolote: ¿Le gustó mi entrada?
-pulpo: Incorrecta. Exagerada. Peligrosa. ¿La puedes repetir?
+pulpo: Incorrecta. Exagerada. Peligrosa. ¿La puede repetir?
 == rana pulpo
 rana: Hoy sí avíseme.
-pulpo: Te voy a golpear con la tercera de la izquierda.
+pulpo: La voy a golpear con la tercera de la izquierda.
 rana: Gracias.
 
-pulpo: ¿Por qué te importan tanto los jóvenes?
+pulpo: ¿Por qué le importan tanto los jóvenes?
 rana: Porque a mí un viejo me enseñó el sol.
 == gato gato
 gato: Tú también cuentas las caídas, ¿verdad?

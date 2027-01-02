@@ -4,13 +4,13 @@
 [pon chico=mono -0.8 chico "Marc, 8 años"]
 [pon abuelo=mono 0.9 canas "Mestre Tainha"]
 [camara dos]
+[pagina ab mono/tres-meses-m mono/que-lastima]
 > A los demás niños una patada les costaba tres meses. Marc la veía una vez y ya la tenía.
-[hace chico hk]
 chico(orgullo): ¿Así, abuelo?
 abuelo(serio): Así. Qué lástima.
 chico(duda): ¿Lástima de qué?
 [camara cara abuelo]
-abuelo: De que te salga. Al que le sale todo, nadie le enseña a intentar.
+abuelo: De que te salga. Al que le sale todo, menino, nadie le enseña a intentar.
 [gag grillos]
 [camara cara chico]
 chico(picaro): ¿Entonces ya me puedo ir a jugar?
@@ -20,30 +20,32 @@ chico(picaro): ¿Entonces ya me puedo ir a jugar?
 [titulo "Quince años después, en un yate que no es suyo"]
 [pon mono 0]
 [camara bajo mono]
-> Creció guapo, rápido y sin una sola preocupación. Aprendió que la gente rica deja las ventanas abiertas, y que una fiesta sabe mejor cuando la paga otro.
-[objeto reloj "Un reloj de oro. Dos. Cinco. Todos daban la hora de otra persona."]
-mono(risa): ¡Música! ¡Más música! ¡Yo no invito, pero sírvanse!
+[pagina ab mono/fiesta-yate mono/ventanas-abiertas]
+> Creció guapo, rápido y sin una sola preocupación. Aprendió que una fiesta sabe mejor cuando la paga otro.
+> Y que la gente rica deja las ventanas abiertas.
+[pagina g mono/relojes]
+mono(risa): ¡Música! ¡Más música! ¡Yo no invito, pero sírvanse, irmãos!
+> Un reloj de oro. Dos. Cinco. Todos daban la hora de otra persona.
 [quita]
 [camara dos]
 [entra ajolote 1.6]
 ajolote(serio): Compadre. Te mandó buscar tu abuelo. Dice que hoy sí te enseña el tercer golpe.
-[camara cara mono]
 > El tercer golpe. Llevaba quince años prometiéndoselo. Nunca le había dicho cuál era.
-mono(alegre): Dile que mañana. ¿Cuál es la prisa?
-ajolote(duda): Me lo dijo muy serio.
-mono(rie): Siempre lo dice muy serio. ¡La última y voy!
-[silencio]
-[negro]
+mono(alegre): Calma. Dile que mañana, tá bom? ¿Cuál es la prisa?
+ajolote(duda): Me lo dijo muy serio. Ni chiste me hizo.
+mono(rie): ¡Siempre lo dice muy serio, cara! ¡La última y voy!
+[pagina g mono/seis-ultimas]
 > Fueron seis últimas.
 [lugar roda amanecer petalos]
 [musica tristeza]
 [pon mono -0.6]
 [camara lejos]
+[pagina ab mono/corre-alba mono/silla-vacia]
 > Llegó con el sol, con pan, y con una disculpa muy chistosa que venía ensayando.
 mono(alegre): ¡Viejo! ¡Ya vine! ¡Enséñame ese...!
 [silencio]
 [camara cara mono]
-[objeto nota "El berimbau estaba afinado. Recargado en la silla. Esperando."]
+> El berimbau estaba afinado. Recargado en la silla. Esperando.
 [lamina mono origen]
 > Mestre Tainha se había quedado dormido viendo el camino.
 [espera 1]
@@ -53,6 +55,7 @@ mono(alegre): ¡Viejo! ¡Ya vine! ¡Enséñame ese...!
 [musica roda]
 [pon mono 0]
 [camara lejos]
+[pagina ab mono/velorio mono/nadie-pregunta]
 > Le hizo el velorio más alegre de la costa. Tres días de tambores. Marc bailó más que nadie, y todos dijeron lo mismo: «qué fuerte es, qué bien está».
 [camara cara mono]
 [silencio]
@@ -65,7 +68,10 @@ mono(alegre): ¡Viejo! ¡Ya vine! ¡Enséñame ese...!
 [musica recuerdo]
 [pon abuelo=mono 0.9 canas "Mestre Tainha"]
 [pon chico=mono -0.9 chico "Marc, 8 años"]
+[pagina d mono/capataz-mira mono/capataz-voltea]
 > La capoeira nació escondida. Cuando el capataz miraba, estaban bailando.
+> Cuando no miraba, no.
+[pagina g mono/dice-agachate]
 abuelo: ¿Qué oyes?
 chico: El berimbau.
 abuelo: ¿Y qué dice?
@@ -73,8 +79,7 @@ chico(duda): ¿Toin?
 [hace abuelo hk]
 [cae chico]
 abuelo(rie): Dice: «agáchate».
-[objeto nota "El berimbau del abuelo. Una sola cuerda."]
-abuelo: El día que no lo oigas, corre.
+abuelo(serio): El día que no lo oigas, corre.
 [quita]
 [lugar roda dia petalos]
 [musica roda]
@@ -82,33 +87,29 @@ abuelo: El día que no lo oigas, corre.
 [pon mono -0.8]
 [entra ajolote 1.3]
 ajolote(sorpresa): ¡Compadre! ¿Por qué no hay música?
-mono: Porque amaneció así. Mira.
-[hace mono lp]
-[silencio]
-[espera 1.5]
-[camara cara mono]
-mono(miedo): El berimbau del abuelo. Le pego y no suena.
+[pagina g mono/no-suena]
+mono(miedo): Amaneció así, cara. El berimbau del viejo. Le pego y no suena.
 ajolote: ¿Se rompió?
 mono: No. Se lo robaron. El sonido. Nomás el sonido.
-ajolote(duda): ¿Y pusiste denuncia?
+ajolote(duda): ¿Y pusiste denuncia, mi rey?
 mono(harto): Sí. No se oyó nada.
-[gag trombon]
-[camara dos]
-[musica roda]
-ajolote: Anoche pasó por aquí alguien muy oscuro que no pagó entrada.
-mono: ¿Hacia dónde?
-ajolote: Hacia el torneo. Dicen que el que gane le cambia la letra al mundo, compadre. ¿Echamos la última?
+[gag redoble]
+[pagina g mono/oscuro-sin-pagar]
+ajolote(serio): Anoche pasó por la arena uno muy oscuro, que no pagó entrada. Caminaba como tú. Pero sin bailar.
+mono(duda): ¿Y para dónde iba?
+ajolote: Para el torneo. Dicen que el que gane le cambia la letra al mundo. Camarón que no baila... ¿Echamos la última?
+[quita]
 mono(picaro): La penúltima. La última trae mala suerte.
 --- ajolote roda
 [lugar roda atardecer petalos]
 [pon mono -0.8]
 [pon ajolote 0.8 herido]
-ajolote: Peleas raro sin música.
+ajolote: Peleas bien raro sin música, compadre.
 mono: Me falta el piso.
 ajolote: ¿Y si la recuperas?
-mono: Entonces hago una fiesta que no se acaba nunca. La paga el que pierda.
+mono(alegre): Entonces hago una fiesta que no se acaba nunca. La paga el que pierda.
 ajolote(duda): ¿Y si tienes que entrenar?
-mono(rie): No digas groserías, comadre.
+mono(rie): Comadre, por favor. Hay niños leyendo.
 > Se echó el berimbau mudo al hombro y silbó hasta la salida del pueblo. El silbido también se fue apagando.
 
 === Uno, dos, uno, dos | La estepa
@@ -117,19 +118,18 @@ mono(rie): No digas groserías, comadre.
 [musica estepa]
 [pon caballo 1.2]
 [entra mono -1.5]
-mono(alegre): ¡Qué bonito trotas! ¡Pum, pum, pum, pum!
+mono(alegre): ¡Opa! ¡Qué bonito trotas! ¡Pum, pum, pum, pum!
 caballo(harto): O sea, no es música. Es entrenamiento. ¿Quién te dejó pasar?
-mono: La reja. Estaba abierta después de que la abrí.
-[camara cara caballo]
-caballo(orgullo): Cuatro tiempos. Siempre iguales. Eso se llama disciplina. Deberías intentarlo.
+mono: La reja, moça. Estaba abierta después de que la abrí.
+caballo(orgullo): Cuatro tiempos. Siempre iguales. Eso se llama disciplina. Inténtalo.
 mono(picaro): Eso se llama metrónomo. ¿Nunca metes uno chueco?
-caballo(duda): ¿Para qué?
-[camara dos]
-mono: Para que la vida no sepa por dónde vas. Ándale: tú pones el pum y yo pongo lo demás.
+caballo(duda): ¿Chueco? Ay, no. ¿Para qué?
+mono: Para que la vida no sepa por dónde vas. Anda: tú pones el pum y yo pongo lo demás.
 --- caballo estepa viento
 [lugar estepa atardecer polvo]
 [pon mono -0.8]
 [pon caballo 0.9 herido]
+[pagina ab mono/chueco mono/casco-suena]
 caballo(enojo): Me hiciste perder la cuenta.
 mono(picaro): ¡De nada!
 [camara cara caballo]
@@ -148,29 +148,24 @@ mono(pena): ...¡Eso, FLACA!
 [musica gimnasio]
 [pon perro 1.1]
 [entra mono -1.4]
-mono(alegre): ¡Buenas! ¿Tocan aquí?
-perro(orgullo): Tocamos caras.
-[gag redoble]
-mono: ¿Y ese costal? ¿Me dejas pegarle? Tiene un sonido precioso.
-[camara cara perro]
-perro(duda): A ver si entendí. ¿Vienes a mi gimnasio a oír mi costal?
+mono(alegre): ¡Boa noite! ¿Aquí tocan?
+perro(orgullo): Aquí tocamos caras.
+mono: ¿Y ese costal? ¿Me dejas pegarle? Tiene un sonido precioso, cara.
+perro(duda): A ver, a ver, a ver. ¿Viniste a mi gimnasio... a oír mi costal?
 mono(alegre): ¡Y tus zapatos! Rechinan en mi bemol.
-[signo perro duda]
-[sonido mover]
-perro(sorpresa): ...No manches. Sí rechinan.
-[camara dos]
-perro(picaro): ...Me caes bien. Te voy a pegar.
+perro(sorpresa): ¿En mi qué? ...No manches. Sí rechinan.
+perro(picaro): Me caes bien, chango. Te voy a pegar.
 mono(alegre): ¡Con ritmo, por favor!
 --- perro gimnasio
 [lugar gimnasio noche chispas]
 [pon mono -0.8 herido]
 [pon perro 0.8 herido]
+[pagina ba mono/quince-anos mono/costal-vals]
 perro: Izquierda, derecha, izquierda...
 mono: Es un vals.
 perro(duda): ¿Un qué?
-mono: Peleas en vals. Tres tiempos. Por eso nadie te entiende.
-[camara cara perro]
-perro(amor): ¿Soy... elegante?
+mono: Peleas en vals, irmão. Tres tiempos. Por eso nadie te entiende.
+perro(amor): ¿O sea que soy... e-le-gan-te?
 [fondo flores perro]
 [fondo nada]
 mono: Eres un baile de quince años con guantes.
@@ -183,28 +178,23 @@ mono: Eres un baile de quince años con guantes.
 [musica bangkok]
 [pon cuervo 1.2]
 [entra mono -1.5]
-mono(alegre): ¿Aquí no se ríe nadie?
-cuervo(serio): No.
+mono(alegre): ¡Boa noite, Bangkok! ¿Aquí no se ríe nadie?
+cuervo: No.
 mono: ¿Ni tantito?
 cuervo: No.
-[hace mono end1]
-[espera 1]
+[gag disco]
 mono: ¿Ni con eso?
-[gag grillos]
-[camara cara cuervo]
-cuervo: Mi hermano Kla se habría reído.
 [silencio]
-[camara cara mono]
-mono: ...Mi abuelo también se fue. Yo estaba en una fiesta. Muy buena, por cierto.
-[musica bangkok]
-[camara dos]
-cuervo: ¿Y por qué sigues sonriendo?
-mono: Porque es la última cosa que me enseñó que todavía no me roban.
+cuervo: Mi hermano Kla se habría reído.
+mono(pena): ...Mi abuelo también se fue. Yo estaba en una fiesta. Muy buena, por cierto.
+cuervo(duda): ¿Y por qué sigues sonriendo?
+mono(triste): Porque es lo último que me enseñó y todavía no me lo roban.
 cuervo: Enséñame.
 --- cuervo bangkok
 [lugar bangkok noche lluvia]
 [pon mono -0.8]
 [pon cuervo 0.8 herido]
+[pagina g mono/ensena-sonrisa]
 mono: Va de nuevo. Se levantan las esquinas del pico.
 cuervo: Así.
 [gag disco]
@@ -215,8 +205,10 @@ mono(miedo): Parece que te duele una muela.
 cuervo(rie): ...
 mono(grita): ¡AHÍ! ¡AHÍ ESTÁ! ¡La vi!
 cuervo(enojo): No viste nada.
-mono(picaro): Tranquilo, no le digo a nadie. Nomás a todos.
+mono(picaro): Calma, calma, no le digo a nadie. Nomás a todos.
+cuervo: Anotado.
 [signo cuervo vena]
+[pagina g mono/lluvia-oye]
 > Tercer sonido: la lluvia. Siempre había estado ahí. Hacía falta callarse.
 
 === El silencio amable | Terrazas de arroz
@@ -224,33 +216,32 @@ mono(picaro): Tranquilo, no le digo a nadie. Nomás a todos.
 [lugar arrozal noche petalos]
 [musica arrozal]
 [entra mono -1.4]
+[pagina g mono/grita-hola]
 mono(grita): ¡HOLAAA! ¿HAY ALGUIEN?
-@Voz entre la hierba: Baja la voz. Se oye a tres kilómetros.
+@Voz entre la hierba: Silencio. Se oye a tres kilómetros.
 [entra tigre 1.3]
-mono(alegre): ¡Un soldado! ¿Y la fiesta dónde es?
-tigre(serio): No hay fiesta.
-[gag redoble]
-[camara cara mono]
+mono(alegre): ¡Opa, un soldado! ¿Y la fiesta dónde es?
+tigre(serio): Negativo. No hay fiesta.
 mono: Uf. Aquí está más callado que mi berimbau.
-tigre: Siéntate. No te muevas. Escucha.
-mono(duda): ¿Qué cosa?
-[camara dos]
-tigre: Lo que llevas todo el día tapando.
+tigre: Siéntese. Quieto. Escuche.
+mono(duda): ¿Qué cosa, cara?
+tigre: Lo que lleva todo el día tapando.
 [silencio]
-mono(miedo): ...Vamos a pelear, ¿no?
-tigre(serio): Como quieras. Pero callado.
+mono(miedo): ...¿Y si mejor peleamos?
+tigre(serio): Enterado. Callado.
 --- tigre arrozal luz:noche contrarreloj
 [lugar arrozal noche petalos]
 [pon mono -0.8]
 [pon tigre 0.8 herido]
 [camara cara mono]
 [silencio]
+[pagina d mono/quieto mono/pescar]
 > Se quedó quieto. Tres minutos enteros, un récord. Y entonces, debajo de las ranas, lo oyó.
-@Mestre Tainha: Agáchate.
+@Mestre Tainha(calma): Agáchate, menino.
 [hace mono dlk]
 [camara dos]
-tigre: ¿Lo oíste?
-mono: Estaba bajito. Como cuando me despertaba para ir a pescar.
+tigre: ¿Contacto?
+mono(llora): Estaba bajito. Como cuando me despertaba para ir a pescar.
 > Cuarto sonido: ninguno. El más importante. El que va en medio.
 
 === Percusión pesada | Palestra de Olimpia
@@ -261,14 +252,13 @@ mono: Estaba bajito. Como cuando me despertaba para ir a pescar.
 [pon panda 2.2]
 [entra mono -1.6]
 mono(alegre): ¡Un bombo! ¡Y otro bombo!
-oso(serio): Soy oso.
-[gag grillos]
-panda(calma): Yo soy panda, pero entiendo la confusión.
-mono: Les explico. Traigo un casco, un costal, lluvia y un silencio. Me falta lo grave.
-oso(duda): ¿Qué hacemos?
-mono: Caerse. Muy fuerte. Los dos.
+oso(serio): Soy oso, joven.
+panda(calma): Yo soy panda, para servirle. Pero entiendo la confusión.
+mono: Les explico, irmãos. Traigo un casco, un costal, lluvia y un silencio. Me falta lo grave.
+oso(duda): ¿Y nosotros en qué le ayudamos?
+mono(alegre): Caerse. Muy fuerte. Los dos.
 [camara cara panda]
-panda(duda): ¿En qué orden?
+panda(duda): Con gusto. ¿En qué orden le acomoda?
 --- oso+panda palestra
 [lugar palestra atardecer polvo]
 [pon mono -0.9]
@@ -276,10 +266,11 @@ panda(duda): ¿En qué orden?
 [pon panda 1.9 herido]
 [sonido fall]
 [tiembla]
+[pagina g mono/dos-bombos]
 mono(grita): ¡OTRA VEZ!
 [sonido fall]
 [tiembla]
-oso: ¿Suena bien?
+oso(alegre): ¿Y suena bonito?
 [camara cara mono]
 mono(alegre): Suena... a que todo va a estar bien.
 panda(amor): Es lo más bonito que han dicho de mi peso.
@@ -291,6 +282,7 @@ panda(amor): Es lo más bonito que han dicho de mi peso.
 [musica acabalo]
 [pon mono -1.2]
 [pon eco=mono 1.2 sombra "El callado"]
+[pagina d mono/toca-apaga mono/si-estas-bien]
 > La sombra tenía el berimbau bueno. Tocaba, y donde tocaba se apagaban las ventanas.
 eco: Cállate. Descansa. Llevas toda la vida haciendo reír para que no pregunten.
 [camara cara mono]
@@ -302,13 +294,14 @@ mono(llora): ...No. No estoy bien. Le dije «mañana». Me estaba esperando y le
 mono: Qué raro. Lo dije y no se cayó el mundo.
 [aura mono]
 [camara dos]
+[pagina g mono/cinco-sonidos]
 mono: Casco. Costal. Lluvia. Silencio. Tierra. ¡Y un, dos...!
 --- mono~ roda luz:tinta
 [lugar roda atardecer petalos]
 [musica roda]
 [pon mono 0]
 [camara cerca mono]
-[objeto nota "Toin."]
+[pagina g mono/toin]
 @Mestre Tainha: ¿Qué oyes?
 mono(rie): «Agáchate».
 @Mestre Tainha: ¿Y luego?
@@ -320,16 +313,16 @@ mono: «Levántate».
 [musica muelle]
 [pon mono -0.6]
 [pon rana 1.2]
-rana(duda): ¿Por qué cargas un tambor sin cuero?
-[camara cara mono]
-[musica tristeza]
-mono: Era de mi abuelo. Se le olvidó el tercer golpe. A él, ¿te imaginas? Lo escribió en un papel para no olvidarlo, y el papel se lo tragó.
-[camara cara rana]
-rana: ¿Y lo quieres recuperar?
-mono: No. Quiero que él me oiga hacerlo mal. Se ponía furioso. Se le quitaba lo triste.
-[camara dos]
+[pagina g mono/tambor-sin-cuero]
+rana: Ese tambor no tiene cuero.
+mono: Era de mi abuelo. Se le olvidó el tercer golpe. ¡A él, imagínate! Lo escribió en un papel para no olvidarlo, y el papel se lo tragó.
+rana: ¿Lo quieres de vuelta?
+mono(pena): No, cara. Quiero que él me oiga hacerlo mal. Se ponía furioso. Se le quitaba lo triste.
+[silencio]
+rana: Toma. Está caliente. Come.
+[pagina g mono/sombra-aplaude]
 > En el agua, junto al barco, la sombra de Marc aplaudió. Justo a tiempo.
-rana: ¿Oíste eso?
+rana(serio): ¿Oíste?
 mono(picaro): Yo oigo todo, señor panza. Menos lo que viene pegado a mí.
 [negro]
 [viaja mono pasillo]
@@ -340,16 +333,15 @@ mono(picaro): Yo oigo todo, señor panza. Menos lo que viene pegado a mí.
 pulpo(harto): Esto es un torneo de combate, no una fiesta.
 mono: Mestre, usted tiene ocho brazos y ninguno lleva el ritmo.
 [signo pulpo vena]
-pulpo(harto): ¿Y tu guardia? No veo tu guardia.
+pulpo(harto): Cuatro chistes desde la puerta. Ninguno le llegó a los ojos. ¿Y su guardia? No veo su guardia.
 mono(picaro): Es que se está moviendo.
-pulpo(duda): Interesante. Ganas todo sin esforzarte. ¿Qué crees que pase el día que te esfuerces y no te salga?
-[silencio]
+[pagina d mono/silencio-andre mono/viejo-toca-andre]
+pulpo(duda): Gana usted todo sin esforzarse. ¿Qué cree que pase el día que se esfuerce y no le salga?
 mono(harto): Mestre, estaba yo tan contento.
-[camara cara pulpo]
 pulpo: Hace mucho, un viejo vino a tocarme esa cosa de una cuerda. No le entendí. Escribí su técnica y lo dejé ir.
-[camara cara mono]
-mono: ¿Un viejo que se reía al final de cada frase?
+mono(sorpresa): ¿Un viejo que se reía al final de cada frase?
 pulpo: Me dijo: «Cuando la entienda, mi nieto se la explica».
+[quita]
 [silencio]
 [camara dos]
 mono(grita): ¡PUES PRIMERA LECCIÓN, MESTRE!
@@ -361,7 +353,7 @@ mono(grita): ¡PUES PRIMERA LECCIÓN, MESTRE!
 pulpo: ¿Así?
 mono: Un poquito antes. Pero así.
 [objeto hoja "La última hoja. En blanco."]
-pulpo: Escribe cómo quieres que amanezca.
+pulpo: Escriba cómo quiere que amanezca.
 mono(picaro): ¿Se puede con música?
 [camara cara mono]
 > Se rio. Luego dejó de reírse. Luego escribió muy rápido, para no arrepentirse.
@@ -374,6 +366,7 @@ mono(picaro): ¿Se puede con música?
 [pon mono -0.7]
 [pon abuelo=mono 0.8 canas "Mestre Tainha"]
 [camara lejos]
+[pagina g mono/siempre-temprano]
 > No se acabó. Ni esa noche ni la siguiente. Había música, había comida, y todos los relojes marcaban la misma hora: temprano.
 abuelo(alegre): ¡Un, dos! ¡Un, dos! ¡Un, dos!
 [camara cara mono]
@@ -384,6 +377,7 @@ mono(alegre): ¡Eso, viejo!
 [pon mono -0.7]
 [pon abuelo=mono 0.8 canas "Mestre Tainha"]
 [camara dos]
+[pagina g mono/perdon-sordo]
 mono(duda): Oye, abuelo. Perdón por lo del otro día. Por no venir.
 abuelo(alegre): ¡Un, dos! ¡Un, dos!
 mono: Te lo digo en serio. Me esperaste toda la noche.
@@ -394,6 +388,7 @@ abuelo(alegre): ¡Un, dos! ¡Un, dos!
 mono(triste): ...Bueno. Mañana te lo digo.
 [camara lejos]
 [musica roda]
+[pagina g mono/voltea-camino]
 > En ese mundo no hay mañana. Marc baila hasta adelante, con cinco relojes en cada brazo. Es el que mejor baila. Es el único que de vez en cuando voltea a ver el camino.
 [titulo "Final I: El deseo"]
 
@@ -406,15 +401,18 @@ mono(triste): ...Bueno. Mañana te lo digo.
 [pon perro -2.2]
 [pon oso 2.4]
 [camara lejos]
+[pagina g mono/siempre-temprano]
 abuelo(alegre): ¡Un, dos! ¡Un, dos! ¡Un, dos!
 [camara cara mono]
 mono(llora): Abuelo.
 [camara dos]
 abuelo(alegre): ¡No llores, chamaco! ¡Aquí no se puede! ¡Un, dos! ¡Un, dos!
+[pagina g mono/duele-todo]
 > Bailaron tres días. Bailaron tres meses. Nadie se cansaba, porque nadie tenía permiso.
 perro(risa): ¡Me duele todo! ¡Qué divertido!
 oso(risa): ¡No me puedo sentar! ¡Qué divertido!
 [camara cara mono]
+[quita]
 mono(duda): Abuelo... ¿y el tercer golpe?
 [camara cara abuelo]
 abuelo(alegre): ¡No hay! ¡Un, dos! ¡Un, dos!
@@ -426,6 +424,7 @@ abuelo(duda): ¿La qué?
 mono(triste): Te escribí sin lo triste. Y sin lo triste no eres tú.
 [hace mono lp]
 [silencio]
+[pagina d mono/detiene-cuerda mono/entre-dos-tres]
 > Detuvo la cuerda con la mano. El mundo entero se calló.
 [camara dos]
 abuelo(calma): ...Ahí. ¿La oyes?
@@ -437,7 +436,7 @@ abuelo(amor): Ahí voy a estar, chamaco. Entre el dos y el tres.
 [pon mono -0.7 herido]
 [pon pulpo 0.9 herido]
 [camara dos]
-pulpo(duda): ¿Qué escribiste?
+pulpo(duda): ¿Qué escribió?
 mono(calma): Mucho ruido. Ya lo borré.
 [objeto pergamino "Un pergamino vale muchos tambores."]
 mono: Se lo cambio.
@@ -450,6 +449,7 @@ mono: Por algo que suene.
 [pon pulpo 1.2]
 [entra perro -2]
 [entra caballo 2.6]
+[pagina g mono/ocho-tambores]
 > Cambió el Pergamino por tambores y los repartió en el puerto. Le sobró uno. Se lo dio a un señor con ocho brazos.
 [hace pulpo end1]
 [sonido fall]
@@ -457,6 +457,7 @@ mono: ¡Mestre! ¡Son cuatro tambores, no una mudanza!
 pulpo(orgullo): ¡Estoy improvisando!
 [gag trombon]
 [camara cara mono]
+[quita]
 mono(rie): Va mejorando.
 caballo(pena): Pum, pum. Pausa.
 perro(alegre): ¿Es mi turno del vals?
@@ -468,7 +469,8 @@ perro(orgullo): Un, dos, tres. Un, dos, tres. Un, dos...
 [fondo nada]
 mono(rie): ¡El tercero siempre es mío!
 [camara lejos]
-[objeto nota "En la roda siempre queda un hueco. Es para el que falta."]
+[pagina g mono/hueco-roda]
+> En la roda siempre queda un hueco. Es para el que falta.
 > Cada tarde hay roda frente al mar. Cuando el capataz mira, siguen bailando.
 [titulo "Marc: fin"]
 [negro]
@@ -481,6 +483,7 @@ mono(rie): ¡Un, dos...!
 [gag grillos]
 mono(miedo): ...Ese no fui yo.
 [camara lejos]
+[pagina g mono/tres-del-agua]
 > La voz venía del agua. Y había entrado a tiempo.
 [titulo "La marea recuerda"]
 
@@ -491,20 +494,15 @@ mono(miedo): ...Ese no fui yo.
 [pon pulpo 0.9 herido]
 [camara dos]
 mono(picaro): ¿Y si mejor me da la hoja que escribió mi abuelo? La del tercer golpe. Me la debe.
-pulpo(serio): La tengo. La he leído mil veces. ¿Estás seguro?
+pulpo(serio): La tengo. La he leído mil veces. Se agarra usted la muñeca. ¿Está seguro?
 mono(alegre): Mestre, yo estoy seguro de todo.
 [silencio]
 [camara cara pulpo]
+[pagina d mono/hoja-no-hay mono/quince-vueltas]
 pulpo(pena): «Tercer golpe: no hay».
-[gag disco]
-[camara cara mono]
-mono(sorpresa): ...¿Qué?
-[musica tristeza]
-[camara cara pulpo]
 pulpo: «No hay tercer golpe. Al niño le sale todo a la primera, y si no le debo nada, no regresa. Le dije que mañana se lo enseño. Vino. Le volví a decir que mañana. Ya van quince años. Qué bonito es que venga».
-[silencio]
-[camara cara mono]
 > Marc abrió la boca para decir algo chistoso. No le salió. Era la primera cosa en la vida que no le salía.
+[quita]
 mono(llora): Yo creía que me estaba esperando para enseñarme.
 [camara dos]
 pulpo(calma): Te estaba esperando. Nada más.
@@ -528,6 +526,7 @@ mono(harto): No me sale.
 [silencio]
 mono(rie): ¡No me sale, viejo! ¡Mira! ¡No me sale!
 [camara lejos]
+[pagina g mono/no-me-sale]
 > Lo intentó trescientas veces. Se cayó trescientas. Nadie lo estaba viendo. Fue la primera noche de su vida en que se esforzó, y le dolía todo, y no se quería ir.
 [negro]
 [lugar roda amanecer petalos]
@@ -535,6 +534,7 @@ mono(rie): ¡No me sale, viejo! ¡Mira! ¡No me sale!
 [pon mono -0.8]
 [pon chico=mono 0.9 chico "Un niño del puerto"]
 [camara dos]
+[pagina ba mono/nino-ve mono/ensena-uno]
 chico(duda): ¿Por qué se cae tanto, señor?
 mono(orgullo): Estoy ensayando.
 chico: ¿Y me enseña?
@@ -544,6 +544,7 @@ chico: ¿Y me enseña?
 chico(alegre): ¿Y el tercero?
 [silencio]
 [camara cara mono]
+[quita]
 > Marc volteó a ver el camino, la silla, la cuerda afinada.
 mono(amor): Mañana.
 [negro]
@@ -563,6 +564,8 @@ mono(picaro): Los sigo robando, comadre. Nada más que ahora sí veo la hora.
 [camara lejos]
 [sonido desbloquea]
 [lamina mono verdad]
+> Aprendió a ver la hora a los treinta y uno.
+[pagina g mono/cinco-punto]
 > Todas las tardes, a las cinco en punto, el mejor capoeirista de la costa se sienta en una silla vieja a ver el camino. Nunca ha llegado tarde. El niño tampoco.
 [titulo "Final III: La verdad"]
 [espera 1]

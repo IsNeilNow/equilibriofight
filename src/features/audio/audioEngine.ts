@@ -32,6 +32,8 @@ const LINE_GAIN = 2.3;
 const LINE_DUCK = 0.3;
 const FADE = 0.7;
 const MAX_VOICES = 26;
+/** Cuántos segundos más se queda abajo la música después de una frase. */
+const TALK_HOLD = 1.1;
 /** Las cuatro de una pelea: la del lugar, la última ronda, el remate y la victoria. */
 const SONGS_KEPT = 4;
 /** Diálogos descodificados y paquetes de voces de la historia que se conservan. */
@@ -63,6 +65,7 @@ export class AudioEngine {
   private duck!: GainNode;
   private effects!: GainNode;
   private voices!: GainNode;
+  private talk!: GainNode;
   private ambient!: GainNode;
   private volumes: Volumes = { music: 0.5, effects: 0.8, voice: 0.8 };
   private readonly buffers = new Map<string, Promise<AudioBuffer | null>>();
@@ -123,6 +126,15 @@ export class AudioEngine {
     this.ambient = bus(this.effects);
     this.ambient.gain.value = 0.3;
     this.voices = bus(limiter);
+    // Lo que se platica va por su propio camino: se empareja (ni gritos que revienten ni frases que se pierdan) y suena siempre por encima de la música.
+    const even = context.createDynamicsCompressor();
+    even.threshold.value = -26;
+    even.knee.value = 10;
+    even.ratio.value = 3;
+    even.attack.value = 0.004;
+    even.release.value = 0.22;
+    even.connect(limiter);
+    this.talk = bus(even);
     this.setVolumes(this.volumes);
     document.addEventListener('visibilitychange', () => { if (this.awake) void (document.hidden ? context.suspend() : context.resume()); });
     return context;
@@ -134,6 +146,7 @@ export class AudioEngine {
     this.music.gain.value = volumes.music ** 1.4 * 0.75;
     this.effects.gain.value = volumes.effects ** 1.4 * 1.05;
     this.voices.gain.value = volumes.voice ** 1.4 * 1.1;
+    this.talk.gain.value = volumes.voice ** 1.4 * 1.15;
   }
 
   private load(key: string): Promise<AudioBuffer | null> {
@@ -249,11 +262,11 @@ export class AudioEngine {
   private warmUp(amount: number): void { this.heat = Math.min(1, this.heat + amount); this.mix(); }
 
   /** La música se agacha un momento para que se oiga el golpe grande. */
-  private dip(depth: number, seconds: number): void {
+  private dip(depth: number, seconds: number, back = 0.35): void {
     const t = this.context!.currentTime;
     this.duck.gain.cancelScheduledValues(t);
     this.duck.gain.setTargetAtTime(depth, t, 0.02);
-    this.duck.gain.setTargetAtTime(1, t + seconds, 0.35);
+    this.duck.gain.setTargetAtTime(1, t + seconds, back);
   }
 
   /** Sonido del lugar: lluvia, viento, mar, gente. */
@@ -395,7 +408,7 @@ export class AudioEngine {
     level.gain.value = gain;
     const pan = context.createStereoPanner();
     pan.pan.value = Math.max(-0.5, Math.min(0.5, x / 8));
-    source.connect(level).connect(pan).connect(this.voices);
+    source.connect(level).connect(pan).connect(channel === 'escena' ? this.talk : this.voices);
     if (channel === 'escena') {
       if (!this.ear) { this.ear = context.createAnalyser(); this.ear.fftSize = 512; }
       source.connect(this.ear);
@@ -421,8 +434,8 @@ export class AudioEngine {
   /** Diálogo de la historia. Resuelve con la duración para mover la boca y avanzar solo. */
   async line(chronicle: string, key: string): Promise<number> {
     const seconds = await this.speak('escena', `v-${chronicle}`, key, { gain: LINE_GAIN });
-    // La música deja sitio a quien habla.
-    if (seconds > 0) this.dip(LINE_DUCK, Math.max(0.2, seconds - 0.2));
+    // La música se queda abajo mientras dura la plática, también en el respiro entre una frase y la que sigue.
+    if (seconds > 0) this.dip(LINE_DUCK, seconds + TALK_HOLD, 0.7);
     return seconds;
   }
   private lineEnds = 0;

@@ -5,6 +5,8 @@ import { audio } from '../../audio/audioEngine';
 import { POSE_METRICS, type PoseId } from '../../animation/laminas';
 import type { Casting } from '../cronicas/tipos';
 import type { Emotion, SignId, Volume } from '../emociones';
+import { panelUrl } from '../../../shared/lib/historietas';
+import { faceOf } from '../gente';
 import { SIGNS_SVG } from '../signos';
 
 /** Lado de las caras dibujadas, en píxeles. */
@@ -73,6 +75,39 @@ export function Bust({ cast, emotion, tone, sign, letter, talking }: BustProps) 
         {missing && <Still cast={cast} tone={tone} filter={filter} />}
       </div>
       {sign && <i key={`${sign}-${emotion}`} className="bust__sign" style={{ left: `${(head[0] / SIDE) * 100 + 30}%`, top: `${(head[1] / SIDE) * 100 - 44}%` }} dangerouslySetInnerHTML={{ __html: SIGNS_SVG[sign] }} />}
+    </figure>
+  );
+}
+
+/** Retrato de un personaje secundario: cinco caras, con la boca abierta y cerrada. */
+export function PersonBust({ person, emotion, tone, side, sign }: { readonly person: string; readonly emotion: Emotion; readonly tone: Volume; readonly side: 'izq' | 'der'; readonly sign: SignId | null }) {
+  const [urls, setUrls] = useState<readonly (string | null)[]>([]);
+  const open = useRef<HTMLImageElement>(null);
+  const face = faceOf(emotion);
+  useEffect(() => {
+    let alive = true;
+    void Promise.all([0, 1].map((mouth) => panelUrl(`gente/${person}-${face}-${mouth}`))).then((found) => { if (alive) setUrls(found); });
+    return () => { alive = false; };
+  }, [person, face]);
+  useEffect(() => {
+    let frame = 0;
+    let [level, since, wide] = [0, 0, false];
+    const step = (t: number): void => {
+      frame = requestAnimationFrame(step);
+      level += ((audio.mouth ?? 0) - level) * 0.5;
+      const next = level > (wide ? 0.16 : 0.3);
+      if (next === wide || t - since < HOLD_MS || !open.current) return;
+      wide = next;
+      since = t;
+      open.current.style.opacity = wide ? '1' : '0';
+    };
+    frame = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(frame);
+  }, [urls]);
+  return (
+    <figure className="bust" data-side={side} data-tone={tone} data-cara={emotion} aria-hidden="true">
+      <div className="bust__frame"><div className="bust__art bust__art--gente" key={face}>{urls[0] && <img src={urls[0]} alt="" draggable={false} />}{urls[1] && <img ref={open} src={urls[1]} alt="" draggable={false} style={{ opacity: 0 }} />}</div></div>
+      {sign && <i key={`${sign}-${emotion}`} className="bust__sign" style={{ left: '78%', top: '-2%' }} dangerouslySetInnerHTML={{ __html: SIGNS_SVG[sign] }} />}
     </figure>
   );
 }

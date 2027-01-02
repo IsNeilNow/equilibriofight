@@ -1,4 +1,4 @@
-"""Coloca público (dos filas que saltan) y utilería dibujada delante de cada escenario entintado."""
+"""Coloca público (dos filas que saltan) y utilería dibujada delante de cada escenario entintado. Después hay que correr cobertura.py: si no, el juego recorta lo que se salga del dibujo anterior."""
 import os,sys,json,glob,cv2,numpy as np
 from entinta_fondos import E,G,W,H,RA,ruido
 F=np.float32; ART=os.environ.get('ARTE',os.path.join(os.path.dirname(os.path.abspath(__file__)),'luchadores','juego','fondos')); SAL=os.environ.get('SALIDA',f'{RA}/src/assets/escenarios')
@@ -22,8 +22,14 @@ def pega(L,im,x,y):
 def esc(im,k): p=im.copy(); p[...,:3]*=p[...,3:]; p=cv2.resize(p,None,fx=k,fy=k,interpolation=cv2.INTER_AREA); p[...,:3]/=np.maximum(p[...,3:],1e-3); return np.clip(p,0,1)
 def guarda(L,f): o=L.copy(); o[...,:3]/=np.maximum(o[...,3:],1e-3); cv2.imwrite(f,(np.clip(o,0,1)*255+.5).astype(np.uint8),[cv2.IMWRITE_WEBP_QUALITY,80])
 def tono(im,d,s,v):
-  """Cambia el pelaje y la ropa para que el público no sean copias de los peleadores."""
+  """Varía un poco el pelaje y la ropa: el mismo vecino no sale idéntico dos veces."""
   h=cv2.cvtColor(im[...,:3],cv2.COLOR_BGR2HSV); h[...,0]=(h[...,0]+d)%360; h[...,1]*=s; h[...,2]*=v; o=im.copy(); o[...,:3]=cv2.cvtColor(h,cv2.COLOR_HSV2BGR); return o
+def neon(L):
+  """La noche de Bangkok: sombras moradas y la orilla encendida por los letreros, rosa a la izquierda, ámbar al centro y cian a la derecha."""
+  a=L[...,3]; l=(L[...,:3]@F([.114,.587,.299]))[...,None]; c=L[...,:3]*.74+l*F([.62,.24,.46])*.46; x=np.linspace(0,1,L.shape[1]); col=np.stack([np.interp(x,[0,.12,.5,.76,1],[v/255 for v in q]) for q in((170,150,110,255,255),(90,120,170,206,206),(255,255,255,110,90))],1).astype(F)
+  d=np.zeros_like(a)
+  for dx,dy in((0,7),(6,4),(-6,4)): d=np.maximum(d,a-cv2.warpAffine(a,F([[1,0,dx],[0,1,dy]]),(a.shape[1],a.shape[0])))
+  d=(G(np.clip(d,0,1),1.6)*a)[...,None]; o=L.copy(); o[...,:3]=np.clip(c*(1-d*.75)+col[None]*d*.8,0,1)*(a[...,None]>0); o[...,:3]=np.minimum(o[...,:3],a[...,None]); return o
 def publico(n):
   y,tr=PUB[n]; r=np.random.default_rng(len(n)*13+ord(n[0])); g=[lee(f) for f in sorted(glob.glob(f'{ART}/gente-*.png'))]; ult=[]
   for fila,cap in enumerate(('a','b')):
@@ -33,8 +39,8 @@ def publico(n):
       while x<b-40:
         i=int(r.integers(len(g)))
         while i//3 in ult[-3:]: i=int(r.integers(len(g)))
-        ult.append(i//3); im=esc(tono(g[i],r.choice([0,0,r.uniform(-24,24),r.uniform(150,210)]),r.uniform(.45,.95),r.uniform(.75,1.05)),k*r.uniform(.92,1.08)); im=im[:,::-1] if r.random()<.5 else im; im=gradua(im,n,.74 if fila==0 else .92,.42 if fila==0 else .30); pega(L,im,x*ESC-im.shape[1]/2,base-im.shape[0]+r.uniform(2,16)); x+=r.uniform(86,120)
-    guarda(L,f'{SAL}/{n}-publico-{cap}.webp')
+        ult.append(i//3); im=esc(tono(g[i],r.uniform(-10,10),r.uniform(.70,1.),r.uniform(.85,1.05)),k*r.uniform(.92,1.08)); im=im[:,::-1] if r.random()<.5 else im; im=gradua(im,n,.60 if fila==0 else .80,.34 if fila==0 else .22); pega(L,im,x*ESC-im.shape[1]/2,base-im.shape[0]+r.uniform(2,16)); x+=r.uniform(86,120)
+    guarda(neon(L) if n=='bangkok' else L,f'{SAL}/{n}-publico-{cap}.webp')
 def cuerda(L,p,q,col,g=8.5):
   n=60; t=np.linspace(0,1,n); x=p[0]+(q[0]-p[0])*t; y=p[1]+(q[1]-p[1])*t+np.sin(np.pi*t)*10*ESC; P=(np.stack([x,y],1)*16).astype(np.int32)
   def tira(c,w,dy=0):
@@ -65,4 +71,4 @@ def utiles(n):
 if __name__=='__main__':
   for n in (sys.argv[1].split(',') if len(sys.argv)>1 else E):
     if n in PUB: publico(n)
-    utiles(n)
+    if 'publico' not in sys.argv[2:]: utiles(n)   # `compon_fondos.py arena,roda publico` no toca la utilería

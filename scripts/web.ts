@@ -34,7 +34,7 @@ export function web(): Plugin {
     closeBundle() {
       const art = join(out, 'arte');
       rmSync(join(art, 'imagenes.js'), { force: true });
-      rmSync(join(art, 'fondos'), { recursive: true, force: true });
+      for (const folder of ['fondos', 'vinetas']) rmSync(join(art, folder), { recursive: true, force: true });
       for (const file of readdirSync(art)) {
         const text = VOLUME.test(file) || FACES.test(file) ? readFileSync(join(art, file), 'utf8') : '';
         if (VOLUME.test(file)) {
