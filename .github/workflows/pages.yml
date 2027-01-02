@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
+      url: ${{ steps.deploy.outputs.page_url || steps.otra.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -33,4 +33,11 @@ jobs:
         with:
           path: dist
       - id: deploy
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+      # A veces GitHub responde «inténtalo más tarde»: se espera un minuto y se publica de nuevo.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: otra
+        if: steps.deploy.outcome == 'failure'
         uses: actions/deploy-pages@v4
